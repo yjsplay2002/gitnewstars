@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-11-27T23:17:05Z",
+  "generatedAt": "2026-11-28T23:17:42Z",
   "videos": [
+    {
+      "id": "vid-tsur-vibemafia-how-i-vibecode-2026-ko",
+      "youtubeId": "tSUrduUGq-8",
+      "category": "usecase",
+      "title": "How I VibeCode 2026 — AI 에이전트를 감독·통제하는 방법 (모네를 SaaS로, 2시간 30분 라이브)",
+      "titleEn": "How I VibeCode 2026 - How to Supervise and Control AI Agents",
+      "descKo": "하네스 설치부터 구현 범위·기술 스택·인프라 지도·폴더 구조를 AI와 정하고 오케스트레이션으로 구현을 맡기는 과정.",
+      "descEn": "Live build: set up the harness, agree scope, stack, infra map and folder structure with the AI, then hand implementation to orchestration.",
+      "channel": "바이브마피아 | AI Native 엔지니어",
+      "publishedAt": "2026-11-27T01:43:10Z",
+      "addedAt": "2026-11-28T23:17:42Z"
+    },
+    {
+      "id": "vid-qtd2-deno-agent-harness-100b-tokens-ko",
+      "youtubeId": "qtD238B4Usk",
+      "category": "tip",
+      "title": "1,000억 토큰 이상 사용하고 깨달은 에이전트 관리 노하우 (클로드 & 코덱스)",
+      "titleEn": "What 100 Billion+ Tokens Taught Me About Managing Agents (Claude & Codex)",
+      "descKo": "지침을 길게 쓸수록 품질이 떨어지는 이유와 체크포인트·20줄 체크리스트·단계별 문서·자기 검수 금지 4가지.",
+      "descEn": "Why longer CLAUDE.md/AGENTS.md hurts, plus four fixes: checkpoints, a 20-line checklist, per-step docs and no self-review.",
+      "channel": "Deno",
+      "publishedAt": "2026-11-26T22:47:58Z",
+      "addedAt": "2026-11-28T23:17:42Z"
+    },
+    {
+      "id": "vid-s2bg-erictech-six-levels-claude-skills",
+      "youtubeId": "S2bgAvhOync",
+      "category": "tip",
+      "title": "대부분이 클로드 스킬을 잘못 씁니다 — 6단계로 고치기",
+      "titleEn": "Most People Use Claude Skills Wrong (6 Levels to Fix It)",
+      "descKo": "Skill Creator부터 코워크 녹화, 데이터·브랜드 스킬, 있을 때·없을 때 비교 테스트까지 스킬 6단계.",
+      "descEn": "Six levels of Claude skills, from Skill Creator and Cowork recording to data/brand skills and a with-and-without test.",
+      "channel": "Eric Tech",
+      "publishedAt": "2026-11-26T19:33:24Z",
+      "addedAt": "2026-11-28T23:17:42Z"
+    },
+    {
+      "id": "vid-9xae-careerhacker-agent-four-concepts-ko",
+      "youtubeId": "9xAE1XQfHS0",
+      "category": "lecture",
+      "title": "에이전트 핵심 개념 4가지, 12분이면 AI 대화에 낍니다",
+      "titleEn": "Four Core Agent Concepts in 12 Minutes: Human on the Loop, Human Attention, Evaluation, Hill Climbing",
+      "descKo": "사람이 루프 위에 있는 법, 한정된 주의 쓰는 곳, 에이전트 결과 평가와 점수 올리기 4가지 개념.",
+      "descEn": "Four concepts: staying on the loop, where to spend human attention, evaluating agent output, and hill-climbing the score.",
+      "channel": "커리어해커 알렉스",
+      "publishedAt": "2026-11-26T07:22:56Z",
+      "addedAt": "2026-11-28T23:17:42Z"
+    },
+    {
+      "id": "vid-7x83-ljgames-claude-lead-codex-junior-game-ko",
+      "youtubeId": "7x83zITsOBU",
+      "category": "usecase",
+      "title": "클로드는 팀장, 코덱스는 신입? AI 3개로 게임 만들며 정한 분업법",
+      "titleEn": "Claude as Team Lead, Codex as the Newbie? The Division of Labor I Settled On Building Games With 3 AIs",
+      "descKo": "클로드·코덱스·제미나이 성격 비교, 클로드 팀장 + CLI 분업, 2D 도트·3D 필드 4모델 비교, 구독 조합 결론.",
+      "descEn": "Compares Claude, Codex and Gemini, a Claude-as-lead plus CLI split, 2D pixel and 3D field output across four models, and a subscription mix.",
+      "channel": "LJ_GAMES",
+      "publishedAt": "2026-11-23T12:34:38Z",
+      "addedAt": "2026-11-28T23:17:42Z"
+    },
     {
       "id": "vid-gqvi-gptyeonse-anthropic-claude-code-five-habits-ko",
       "youtubeId": "gQVImTm8ChY",
@@ -86,18 +146,6 @@
       "addedAt": "2026-11-27T23:17:05Z"
     },
     {
-      "id": "vid-drgh-naver-d2-ai-agent-mcp-design-ko",
-      "youtubeId": "DRghWwm3dt8",
-      "category": "lecture",
-      "title": "운영자의 시간을 아끼는 AI 에이전트 2부 — MCP부터 Agent 설계까지",
-      "titleEn": "AI Agents That Save Operators' Time, Part 2: From MCP to Agent Design",
-      "descKo": "NAVER Engineering Day 세션: MCP 응답 설계, 모델 vs 코드 역할 나누기, 답변 설계, 주문 데이터 문의 데모.",
-      "descEn": "NAVER Engineering Day session: MCP response design, model vs code split, answer design and an order-data inquiry demo.",
-      "channel": "NAVER D2",
-      "publishedAt": "2026-11-25T06:46:15Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
       "id": "vid-pxaf-erikcupsa-vibe-code-without-getting-hacked",
       "youtubeId": "PxAFxRMz8rI",
       "category": "tip",
@@ -122,42 +170,6 @@
       "addedAt": "2026-11-26T23:13:21Z"
     },
     {
-      "id": "vid-kyel-imyeonseoda-seven-ai-delegation-ko",
-      "youtubeId": "KYE-LRNyQAg",
-      "category": "usecase",
-      "title": "AI한테 일 떠넘기는 법 7가지 — 음성 인식·메신저 답장·전화·자료 공유·녹음 전사·휴대폰 조작·결재 서명 자동화",
-      "titleEn": "7 Ways to Hand Your Work Off to AI (Must-Watch for Professionals and Office Workers)",
-      "descKo": "음성 인식(0:47), 메신저 답장(2:22), 전화(4:20), 자료 공유(8:35), 녹음 전사·분석(9:00), 휴대폰 조작(14:25), 결재·서명(19:33) 7가지를 30분에 보여 줌(챕터 기준, 설명란에 세부 설명 없음).",
-      "descEn": "A 30-minute walk through seven kinds of work to hand to AI: voice input, messenger replies, phone calls, file sharing, recording transcription, phone control, and approval and signing (Korean; summarized from the chapters only, the description has no details).",
-      "channel": "이면서다",
-      "publishedAt": "2026-11-25T09:18:07Z",
-      "addedAt": "2026-11-26T23:13:21Z"
-    },
-    {
-      "id": "vid-xjil-bostonbuilder-eight-skills-ko",
-      "youtubeId": "XJILzLeuAfg",
-      "category": "tip",
-      "title": "클로드 코드 1,000시간 써 보고 추린 스킬 8가지 — Grill Me·Ponytail·UI UX Pro Max·마케팅 스킬·Humanizer·Claude-Mem·Archify·HyperFrames와 설치 명령",
-      "titleEn": "I Used Claude Code for 1,000 Hours: the 8 'Crazy Skills' the World Is Excited About",
-      "descKo": "스킬이 무엇인지(0:34), Grill Me(2:24)부터 HyperFrames(19:19)까지 8가지를 23분에 소개하고 설명란에 GitHub 주소와 설치 명령을 정리(설명란·챕터 기준, 1,000시간은 본인 주장, 전자책·카페 홍보 포함).",
-      "descEn": "A 23-minute tour of what a skill is and eight picks from Grill Me to HyperFrames, with GitHub links and install commands in the description (Korean; summarized from the description and chapters; the 1,000 hours is the host's own claim; includes e-book and cafe promotion).",
-      "channel": "보스턴빌더 | AI 시대 생존기",
-      "publishedAt": "2026-11-25T07:00:26Z",
-      "addedAt": "2026-11-26T23:13:21Z"
-    },
-    {
-      "id": "vid-uxfx-dingco-realestate-claude-code-ko",
-      "youtubeId": "uxFxvdsrC7k",
-      "category": "usecase",
-      "title": "네이버 부동산 안 뒤지고 시세 브리핑 받는 법 — 공공데이터 실거래가 API + 클로드 코드로 부동산 AI 비서 만들기",
-      "titleEn": "Get a Price Briefing Without Digging Through Naver Real Estate: Build a Real-Estate AI Assistant With Public Data and Claude Code",
-      "descKo": "실거래가 API 신청(1:55), 송파구 대시보드(4:56), 호가 수집(5:58), 서울 25개 구 비교와 카카오맵(6:50), 호가·실거래가 차이 색 표시와 현금 필터(8:54)를 11분에 따라 하는 영상(설명란·챕터 기준, 실습 자료는 오픈채팅 입장 필요).",
-      "descEn": "An 11-minute follow-along on applying for the transaction-price API, a Songpa-gu dashboard, collecting asking prices, a 25-district Seoul comparison on Kakao Map, and coloring asking-versus-sold gaps with a cash filter (Korean; summarized from the description and chapters; practice files require joining an open chat room).",
-      "channel": "딩코의 AI 심야 아지트",
-      "publishedAt": "2026-11-24T11:15:29Z",
-      "addedAt": "2026-11-26T23:13:21Z"
-    },
-    {
       "id": "vid-mngn-kyleschool-claude-code-mcp-connectors-ko",
       "youtubeId": "MngNatzs2PU",
       "category": "lecture",
@@ -167,18 +179,6 @@
       "descEn": "A 24-minute lesson that sorts out MCP, connectors, skills and plugins, shows how to find and install an MCP and choose between CLI, API and MCP, then connects Notion and Slack in Claude Desktop and puts a trip plan into Notion and Google Calendar (summarized from the description and chapters; November 2026 screens).",
       "channel": "카일스쿨",
       "publishedAt": "2026-11-25T09:15:30Z",
-      "addedAt": "2026-11-25T23:14:56Z"
-    },
-    {
-      "id": "vid-m8nz-darrelwilson-codex-beginner-masterclass",
-      "youtubeId": "M8nzX321W8E",
-      "category": "lecture",
-      "title": "Codex 초보자 마스터클래스 — 웹과 데스크톱 앱 비교, 요금제, 프롬프트 쓰는 법부터 PDF·웹사이트·견적 계산기·워드프레스 플러그인까지",
-      "titleEn": "Codex Tutorial for Beginners | What It Costs and What You Can Build",
-      "descKo": "Codex 웹과 데스크톱 앱 비교(2:20), ChatGPT·Codex 요금제(3:35), 상세 프롬프트 쓰기(7:50), 모델·추론 수준 고르기(14:30)에 이어 브랜드 PDF, 부동산 웹사이트, 견적 계산기, 워드프레스 폼 플러그인을 만드는 과정을 31분에 보여 줌(영어, 설명란·챕터 기준, Hostinger 제휴 링크 포함).",
-      "descEn": "A 31-minute beginner course on Codex: web versus desktop app, ChatGPT and Codex plans, writing detailed prompts and choosing a model and reasoning level, then building a branded PDF, a real-estate website, a quote calculator and a WordPress contact-form plugin (English; summarized from the description and chapters; includes a Hostinger affiliate link).",
-      "channel": "Darrel Wilson",
-      "publishedAt": "2026-11-24T15:30:26Z",
       "addedAt": "2026-11-25T23:14:56Z"
     }
   ]
