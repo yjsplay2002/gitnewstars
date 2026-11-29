@@ -1,6 +1,90 @@
 {
-  "generatedAt": "2026-11-28T23:17:42Z",
+  "generatedAt": "2026-11-29T23:17:23Z",
   "videos": [
+    {
+      "id": "vid-c23z-ailabs-anthropic-fold-subagents",
+      "youtubeId": "c23zV72oegc",
+      "category": "tip",
+      "title": "앤트로픽이 '에이전트는 더 필요 없다'고 한 이유 — 서브에이전트를 메인 루프로 접는 클로드 코드 워크플로우 원칙",
+      "titleEn": "Anthropic Says You Don't Need Agents Anymore (Do This Now)",
+      "descKo": "서브에이전트는 매번 처음부터 시작하니 메인 세션이 계획과 실행을 함께 하고, 스킬·거부 규칙·열 가지 과제 회귀 테스트로 다듬는 원칙 (후원·홍보 포함).",
+      "descEn": "Turns Anthropic's agent-design article into Claude Code principles: subagents restart from scratch, so let the main session plan and do, then refine with skills, deny rules and a fixed ten-task test (includes sponsor and promotion).",
+      "channel": "AI LABS",
+      "publishedAt": "2026-11-29T15:00:27Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-swgj-mildcode-claude-code-team-settings-ko",
+      "youtubeId": "Swgj9hHdW9U",
+      "category": "tip",
+      "title": "앤트로픽 클로드 코드 팀이 직접 알려준 현시점 정석 클로드 코드 세팅",
+      "titleEn": "The Definitive Claude Code Settings Straight from the Anthropic Team",
+      "descKo": "승인 창은 자동 모드에 맡기고 CLAUDE.md 강조 문장을 정리하며, 되돌릴 수 없는 명령은 거부 목록·훅으로 막는 세팅 기준 10분 (설명란·챕터 기준, 강의 홍보 포함).",
+      "descEn": "A 10-minute guide to the Claude Code team's setup logic: hand approvals to auto mode, trim emphatic lines from CLAUDE.md, and block irreversible commands with deny rules and hooks (Korean; summarized from the description and chapters; includes course promotion).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-11-28T23:35:45Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-t3fv-jibaek-agent-four-layers-ko",
+      "youtubeId": "T3fVB2IO4Ik",
+      "category": "lecture",
+      "title": "AI 에이전트, 4층만 알면 혼자 만듭니다 — 비개발자 현장 강의",
+      "titleEn": "AI Agents: Know Just Four Layers and You Can Build One Alone (a Lecture for Non-Developers)",
+      "descKo": "1층 두뇌·2층 전기선(MCP)·3층 도구(오픈소스)·4층 하네스로 풀어 쓴 에이전트 구조와 메일·캘린더·이미지·영상 연결 사례 (설명란·챕터 기준).",
+      "descEn": "Agent structure explained as four floors (brain, MCP wiring, open-source tools, harness) with examples that connect mail, calendar, images and video (Korean; summarized from the description and chapters).",
+      "channel": "외부강사 김지백 (모두의 AI 교육)",
+      "publishedAt": "2026-11-28T09:39:48Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-gwyd-aisecret-claude-code-best-practices-ko",
+      "youtubeId": "GWydKZ8udfo",
+      "category": "tip",
+      "title": "클로드코드 사용법이 완전히 바뀌었습니다 — 11월 25일 공식 문서 기준 최신 활용 방법",
+      "titleEn": "Claude Code Usage Has Completely Changed - Latest Practices Based on the November 25 Official Docs",
+      "descKo": "'중요' 강조·'깊게 생각해' 대신 노력 수준 고르기, 짧은 CLAUDE.md, 구체적으로 말하고 인터뷰 받기, 스스로 확인할 증거 요구하기, 헤맬 때 비상 버튼 3개 (설명란·챕터 기준).",
+      "descEn": "Six habits from the updated official Claude Code best practices: no emphatic 'important', effort levels instead of 'think harder', a short CLAUDE.md, specific prompts plus an interview, demanding self-checks and evidence, and three emergency buttons (Korean; summarized from the description and chapters).",
+      "channel": "AI 비밀무기 | 직장인 AI 실전 공략",
+      "publishedAt": "2026-11-28T09:00:30Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-kyel-imyeonseoda-delegate-seven-tasks-ko",
+      "youtubeId": "KYE-LRNyQAg",
+      "category": "usecase",
+      "title": "AI한테 일 떠넘기는 법 7가지 — 전문직·직장인 필수시청",
+      "titleEn": "7 Ways to Offload Work to AI (a Must-Watch for Professionals and Office Workers)",
+      "descKo": "음성인식·메신저 답장·전화 자동화·자료공유 자동화·녹음 전사 분석·휴대폰 조작·결재 및 서명 자동화 7가지 시연 (30분, 설명란 챕터 기준).",
+      "descEn": "Seven demos of delegating work: voice input, messenger replies, phone-call automation, file-sharing automation, recording transcription and analysis, phone control, and approval and signature automation (30 minutes, Korean; summarized from the chapters).",
+      "channel": "이면서다",
+      "publishedAt": "2026-11-25T09:18:07Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-lhgd-litmus-claude-code-verification-18-runs-ko",
+      "youtubeId": "LHgDK0aCilA",
+      "category": "usecase",
+      "title": "앤트로픽이 공개한 클로드 코드 검증법, 우리 회사에도 필요할까? 18번 직접 해봤습니다",
+      "titleEn": "Does Your Company Need the Claude Code Verification Method Anthropic Published? I Ran It 18 Times",
+      "descKo": "검증 스킬·실패 3회 시 사람 호출·체크리스트를 붙여 쇼핑몰 수정 18번 실험: 정답률은 만점으로 같고 시간은 1.8~4배, 차이는 마지막 보고 (5분).",
+      "descEn": "An 18-run experiment adding Anthropic's verification setup to shop-site edits: accuracy was perfect either way, time rose 1.8-4x, and the difference was in the final report (5 minutes, Korean).",
+      "channel": "리트머스",
+      "publishedAt": "2026-11-25T09:00:11Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "vid-7i8b-peteryang-antigravity-95-percent",
+      "youtubeId": "7I8B7CQky0Y",
+      "category": "lecture",
+      "title": "17분에 배우는 구글 안티그래비티 95% — Gemini 4 Neon으로 5단계",
+      "titleEn": "Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)",
+      "descKo": "설치·모델 선택부터 Orchestrator·/grill-me 계획, /swarm·원격 제어 반복, 스킬 GitHub 공개와 주간 자동 실행까지 /video-explainer 스킬을 만들며 익히는 5단계 (구글 후원).",
+      "descEn": "Five steps from install and model choice through Orchestrator and /grill-me planning and /swarm and remote-control iteration to publishing the skill on GitHub and scheduling it weekly, built around a /video-explainer skill (sponsored by Google).",
+      "channel": "Peter Yang",
+      "publishedAt": "2026-11-24T14:00:07Z",
+      "addedAt": "2026-11-29T23:17:23Z"
+    },
     {
       "id": "vid-tsur-vibemafia-how-i-vibecode-2026-ko",
       "youtubeId": "tSUrduUGq-8",
@@ -50,30 +134,6 @@
       "addedAt": "2026-11-28T23:17:42Z"
     },
     {
-      "id": "vid-7x83-ljgames-claude-lead-codex-junior-game-ko",
-      "youtubeId": "7x83zITsOBU",
-      "category": "usecase",
-      "title": "클로드는 팀장, 코덱스는 신입? AI 3개로 게임 만들며 정한 분업법",
-      "titleEn": "Claude as Team Lead, Codex as the Newbie? The Division of Labor I Settled On Building Games With 3 AIs",
-      "descKo": "클로드·코덱스·제미나이 성격 비교, 클로드 팀장 + CLI 분업, 2D 도트·3D 필드 4모델 비교, 구독 조합 결론.",
-      "descEn": "Compares Claude, Codex and Gemini, a Claude-as-lead plus CLI split, 2D pixel and 3D field output across four models, and a subscription mix.",
-      "channel": "LJ_GAMES",
-      "publishedAt": "2026-11-23T12:34:38Z",
-      "addedAt": "2026-11-28T23:17:42Z"
-    },
-    {
-      "id": "vid-gqvi-gptyeonse-anthropic-claude-code-five-habits-ko",
-      "youtubeId": "gQVImTm8ChY",
-      "category": "tip",
-      "title": "클로드 만든 회사는 클로드 코드를 이렇게 씁니다 — 앤트로픽이 바꾼 사용법 5가지",
-      "titleEn": "This Is How the Company That Made Claude Uses Claude Code | 5 Usage Changes Anthropic Made (Free Settings Included)",
-      "descKo": "안내 파일 줄이기·자동 모드·금지 규칙·종료 코드 2 훅·팀장 클로드 5가지와 오늘 해 볼 세 가지.",
-      "descEn": "Five Claude Code habits (slimmer instruction file, auto mode, deny rules, exit-code-2 hooks, a lead Claude) plus three things to try today.",
-      "channel": "GPT 연대경영",
-      "publishedAt": "2026-11-27T09:00:13Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
       "id": "vid-mfr8-kimflip-claude-code-code-mode-ko",
       "youtubeId": "Mfr8_YSO4U4",
       "category": "tip",
@@ -83,66 +143,6 @@
       "descEn": "How one-by-one tool calls differ from bundling them in a single piece of code, plus the env var (v2.1.323+) and caveats for enabling it.",
       "channel": "김플립 - LLM 코딩",
       "publishedAt": "2026-11-27T00:00:17Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "vid-zfzv-ssaengcho-ai-office-no-code-ko",
-      "youtubeId": "ZFzvqyjJoyY",
-      "category": "usecase",
-      "title": "혼자서 팀처럼 일하는 AI 오피스, 코딩 없이 만들기",
-      "titleEn": "An AI Office That Works Like a Team of One, Built Without Coding",
-      "descKo": "이미지 한 장으로 사무실을 만들고 AI 직원 7명에게 일을 나눠 시키는 5단계 (6분).",
-      "descEn": "Five steps to make an office from one image and split work among seven AI employees, no code (6 minutes).",
-      "channel": "쌩초 컴퓨터실",
-      "publishedAt": "2026-11-27T07:30:35Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "vid-iorv-dalbee-orca-multi-agent-team-ko",
-      "youtubeId": "IoRV8nEj-2A",
-      "category": "usecase",
-      "title": "클로드, 코덱스, 안티그래비티 한 팀으로 굴리는 법 — 오르카 설치부터 오케스트레이션까지",
-      "titleEn": "How to Run Claude, Codex and Antigravity as One Team (the App I Settled On After Spending $30,000 in Tokens)",
-      "descKo": "세 에이전트를 오르카 하나에 모아 오케스트레이션 스킬로 일을 주고받게 하고 휴대폰으로 이어 쓰는 법.",
-      "descEn": "Putting three coding agents into Orca, letting an orchestration skill pass work between them, and continuing from a phone.",
-      "channel": "달비의 작업실",
-      "publishedAt": "2026-11-26T10:00:03Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "vid-dzuj-techwithtim-self-updating-agent-wiki",
-      "youtubeId": "dZ-Uj4bZBsY",
-      "category": "usecase",
-      "title": "스스로 갱신되는 지식 베이스를 가진 AI 에이전트 — 카파시의 LLM 위키 아이디어",
-      "titleEn": "Give Your AI Agent a Brain That Updates Itself",
-      "descKo": "웹 검색 결과를 위키로 쌓고 옵시디언으로 열어 보며 새로 고치는 에이전트 지식 베이스 구축.",
-      "descEn": "Building an agent knowledge base that turns web search into a wiki you can open in Obsidian and refresh.",
-      "channel": "Tech With Tim",
-      "publishedAt": "2026-11-27T13:00:28Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "vid-gwbu-ailabs-codex-beautiful-websites",
-      "youtubeId": "GWbUQIov-dU",
-      "category": "tip",
-      "title": "코덱스로 제대로 된 웹사이트를 만드는 세 가지 방법 — 모션 디자인·3D 스킬과 배포",
-      "titleEn": "3 Insane Ways To Actually Build Beautiful Websites Using Codex",
-      "descKo": "프롬프트 한 번으로는 부족한 모션 디자인·3D를 코덱스 스킬로 보강하고 Codex Sites로 배포.",
-      "descEn": "Using Codex skills to add motion design and 3D beyond a single prompt, then deploying with the Codex Sites plugin.",
-      "channel": "AI LABS",
-      "publishedAt": "2026-11-27T15:00:18Z",
-      "addedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "vid-iduh-youraiworkflow-new-antigravity-tutorial",
-      "youtubeId": "iDUhGEwyFIo",
-      "category": "lecture",
-      "title": "완전히 새로워진 구글 안티그래비티 전체 튜토리얼 — Knowledge Work·브라우저 에이전트·스웜",
-      "titleEn": "Google Antigravity Is a Whole New App Now (Full Tutorial)",
-      "descKo": "코드 없는 새 레이아웃, Gemini 4 모델 3종, 브라우저 에이전트, 오케스트레이터, 스웜까지 코드 없이 시연.",
-      "descEn": "No-code tour of the new layout, three Gemini 4 models, the browser agent, orchestrator and swarm.",
-      "channel": "Your AI Workflow",
-      "publishedAt": "2026-11-27T09:30:28Z",
       "addedAt": "2026-11-27T23:17:05Z"
     },
     {
@@ -158,16 +158,16 @@
       "addedAt": "2026-11-27T23:17:05Z"
     },
     {
-      "id": "vid-yv0g-mildcode-addy-osmani-spec-workflow-ko",
-      "youtubeId": "yv0Gzjkkkc4",
-      "category": "tip",
-      "title": "상위 0.1% 바이브코딩 노하우 — Addy Osmani식 워크플로우: 스펙 먼저, 규칙 파일, 스킬, 테스트 절차로 검수량 줄이기",
-      "titleEn": "Top 0.1% Vibe Coding Know-How from a Claude Code Engineer",
-      "descKo": "고쳐 달라고 할수록 다른 곳이 망가지는 이유, 코드보다 스펙부터 쓰는 이유(3:22), 판단 기준 세 가지(5:50), 규칙 파일(8:14)·스킬(8:45), 기준대로 끝났는지 확인하는 검수(13:41)를 15분에 설명(설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "A 15-minute talk on why fixes keep breaking other things, why to write the spec before code, three judgment criteria outside the spec, rule files and skills, and reviewing by criteria instead of reading all the code (Korean; summarized from the description and chapters; includes course promotion).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-11-26T10:55:13Z",
-      "addedAt": "2026-11-26T23:13:21Z"
+      "id": "vid-iorv-dalbee-orca-multi-agent-team-ko",
+      "youtubeId": "IoRV8nEj-2A",
+      "category": "usecase",
+      "title": "클로드, 코덱스, 안티그래비티 한 팀으로 굴리는 법 — 오르카 설치부터 오케스트레이션까지",
+      "titleEn": "How to Run Claude, Codex and Antigravity as One Team (the App I Settled On After Spending $30,000 in Tokens)",
+      "descKo": "세 에이전트를 오르카 하나에 모아 오케스트레이션 스킬로 일을 주고받게 하고 휴대폰으로 이어 쓰는 법.",
+      "descEn": "Putting three coding agents into Orca, letting an orchestration skill pass work between them, and continuing from a phone.",
+      "channel": "달비의 작업실",
+      "publishedAt": "2026-11-26T10:00:03Z",
+      "addedAt": "2026-11-27T23:17:05Z"
     },
     {
       "id": "vid-mngn-kyleschool-claude-code-mcp-connectors-ko",
