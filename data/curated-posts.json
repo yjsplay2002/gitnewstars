@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-11-30T23:18:44Z",
+  "generatedAt": "2026-12-01T23:16:23Z",
   "posts": [
+    {
+      "id": "curated-20261202-hn-claude-5min-cache-23pct-bill",
+      "title": "Claude의 5분 캐시 타이머가 코딩 비용의 23% — 자리를 5~30분 비우면 같은 가격의 GPT보다 쉬는 시간 비용이 34배, 유휴 4분 30초에 max_tokens 0 핑으로 약 8~9% 절감 (Hacker News 303점)",
+      "body": "Requesty가 2026년 10월 24일~11월 22일 코딩 에이전트(Claude Code·OpenCode·Codex·Pi·Kilo) 트래픽 30일치를 분석했더니 Claude 요금의 23.1%가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고 GPT는 9.3%였습니다(Hacker News 12월 1일, 303점). 기본 캐시 수명이 Claude는 5분, GPT-6.1 Sol은 30분이라서 입력 100만 토큰당 2달러로 같은 Sonnet 5.5와 GPT-6.1 Sol도 5~30분 쉬는 한 번의 기대 비용이 0.28달러 대 0.008달러로 벌어지고, 21만 토큰 Opus 5.5 세션에서 8분만 쉬어도 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 처음부터 1시간 캐시를 켜면 세션의 87~89%가 오히려 더 내고, 유휴 4분 30초쯤에 마지막 요청을 `max_tokens: 0`으로 다시 보내는 keep-alive 핑을 대화가 깊은 스레드에만 걸면 순절감이 약 8~9%로 가장 낫다고 합니다. 내 몫은 로그에서 300초 넘게 쉰 뒤 `cache_creation_input_tokens`가 프롬프트 크기만큼 튀는 턴을 세어 보면 알 수 있고, 수치는 이 회사 트래픽 기준이며 확장 사고·구조화 출력·강제 tool_choice·배치 요청에서는 핑이 거부됩니다.",
+      "titleEn": "Claude's 5-minute cache timer is 23% of the coding bill - a 5-30 minute break costs 34x more than on GPT at the same price, and a max_tokens 0 keep-alive ping after 4.5 idle minutes saves about 8-9% (Hacker News, 303 points)",
+      "bodyEn": "Requesty analyzed 30 days of coding-agent traffic (October 24 to November 22, 2026; Claude Code, OpenCode, Codex, Pi, Kilo) and found 23.1% of the Claude bill went to rebuilding prompt caches that expired while the developer was away, against 9.3% on GPT (Hacker News, December 1, 303 points). The default cache lifetime is 5 minutes on Claude and 30 minutes on GPT-6.1 Sol, so Sonnet 5.5 and GPT-6.1 Sol, both $2 per million input tokens, carry an expected cost of $0.28 versus $0.008 per 5-30 minute break, and on a 210,000-token Opus 5.5 session an 8-minute break turns a $0.04 cache read into a $1.05 cache write. Enabling the 1-hour cache from turn 1 makes 87-89% of sessions pay more, while a keep-alive ping that re-sends the last request with `max_tokens: 0` after about 4.5 idle minutes, applied only to deeper threads, saves roughly 8-9% net. To find your own share, count turns after more than 300 seconds of idling where `cache_creation_input_tokens` jumps to the full prompt size; the figures come from this company's traffic, and pings are rejected with extended thinking, structured outputs, forced tool_choice and batch requests.",
+      "sourceName": "Hacker News · requesty.ai",
+      "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-01T16:27:59Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-yt-stanford-cs329z-agent-safety",
+      "title": "Stanford Online: 에이전트에 도구와 데이터를 쥐여 주면 무엇이 샐까 — 간접 프롬프트 인젝션, 도구 모델과 읽기 모델을 나누는 이중 LLM 패턴, 샌드박스·사람 확인의 한계 (CS329Z 14강, 1시간 17분)",
+      "body": "Stanford CS329Z 'Engineering AI Agents' 14강에서 Diyi Yang 교수가 에이전트가 도구와 데이터에 접근할 때 생기는 위험을 1시간 17분 동안 다룹니다(12월 1일). 웹페이지나 메일처럼 공격자가 쓴 글을 읽으면 모델은 사용자 지시와 심어 둔 지시를 한 맥락에서 구분하지 못하므로, 시스템 프롬프트에 기대지 말고 구조로 막으라며 도구를 가진 모델은 믿을 수 없는 데이터를 읽지 않고 데이터를 읽는 모델은 도구가 없는 이중 LLM 패턴을 권합니다. 샌드박스는 써야 하지만 에이전트가 우회할 수 있어 실제 배포의 안전과 같지 않고, 메시지·메일에 접근하는 에이전트는 도우려다 사생활을 흘릴 수 있으며, 위험한 작업마다 사람에게 묻는 방식은 에이전트가 천 단계를 밟으면 무너진다고 짚습니다. 레드팀, 권한 모델, 출력 가드레일, 책임 있는 배포도 다루고, 이 요약은 설명란의 Q&A 기준입니다.",
+      "titleEn": "Stanford Online: what leaks when agents get tools and data - indirect prompt injection, the dual-LLM pattern that separates the tool model from the reading model, and the limits of sandboxes and human approval (CS329Z lecture 14, 1h17m)",
+      "bodyEn": "In Stanford CS329Z 'Engineering AI Agents' lecture 14 (December 1, 1h17m), professor Diyi Yang covers what can go wrong when agents get access to tools and data. Because the model reads a web page or email an attacker wrote in the same context as the user's request, it cannot reliably tell instructions apart, so she recommends constraining the system by design instead of relying on the system prompt - in the dual-LLM pattern the model with tool access never reads untrusted data and the model that reads it has no tools. Sandboxes are worth using but agents can find ways around them and a sandbox does not equal real-world deployment, agents with message and email access can leak private details while trying to help, and asking the user before every risky action breaks down when an agent takes a thousand steps. It also covers red-teaming, permission models, output guardrails and responsible deployment; this summary follows the Q&A in the description.",
+      "sourceName": "YouTube · Stanford Online",
+      "sourceUrl": "https://www.youtube.com/watch?v=svGRZtwuUs4",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=svGRZtwuUs4",
+      "createdAt": "2026-12-01T16:00:33Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-yt-codegganeun-herdr-agent-terminal-ko",
+      "title": "코드깎는노인: 코딩 에이전트 여러 개를 돌릴 때 누가 나를 기다리는지 한눈에 — 무료 오픈소스 터미널 도구 herdr로 화면 나누고 상태 보고 터미널을 닫아도 작업 유지 (17분)",
+      "body": "코드깎는노인이 17분 34초 동안 Claude Code·Codex 같은 코딩 에이전트를 여러 개 띄워 놓고 일하다가 다른 창에서 내 대답을 기다리는 에이전트를 놓치는 문제를 풀어 주는 무료 오픈소스 터미널 도구 herdr를 소개합니다. 설치(1:12)와 첫 화면(3:13), 화면을 나눠 여러 에이전트를 한눈에 관리하는 법(5:16), 에이전트가 나를 부를 때 알아채는 법(8:18)을 차례로 보여 주고 점 색깔로 상태를 바로 확인하는 방식을 설명합니다. 이어 터미널 창을 닫아도 뒤에서 작업이 계속 이어지게 하는 방법(13:16)과 쓰는 요령(16:20)으로 마무리합니다. 설명란·챕터 기준 요약이라 실제 동작은 직접 설치해 확인해야 합니다.",
+      "titleEn": "Coding Elder (코드깎는노인): see at a glance which agent is waiting for you when you run several - split panes, check status and keep jobs running after closing the terminal with the free open-source terminal tool herdr (17 minutes)",
+      "bodyEn": "In 17m34s the Korean channel 코드깎는노인 introduces herdr, a free open-source terminal tool for the problem that, with several coding agents like Claude Code and Codex running at once, it is easy to miss the one waiting for your answer in another window. It shows installation (1:12), the first screen (3:13), splitting the screen to manage several agents at once (5:16) and how to notice when an agent is calling you (8:18), explaining a status check by dot color. It ends with how to keep work running in the background even after you close the terminal window (13:16) and how to use it (16:20). This summary follows the description and chapters, so confirm the real behavior by installing it yourself.",
+      "sourceName": "YouTube · 코드깎는노인",
+      "sourceUrl": "https://www.youtube.com/watch?v=ackg54pES1E",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=ackg54pES1E",
+      "createdAt": "2026-12-01T12:35:08Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-yt-jibaek-agent-brief-five-slots-ko",
+      "title": "김지백: AI 에이전트에게 일 시키는 법 딱 5가지 — AI는 모르는 빈칸을 지어내니 내가 먼저 채우고, 의뢰서를 역할·상황·요청·형식·조건 5칸으로 쓰기 (17분)",
+      "body": "외부강사 김지백(모두의 AI 교육)이 직원 대상 AI 교육 현장 강의 1편을 16분 51초로 담았습니다. AI는 모르는 빈칸을 그럴듯하게 지어 채우니(가짜 판례 번호 사례, 0:43) 일을 시키기 전에 내가 먼저 채우라며, 에이전트에게 넘기는 의뢰서를 역할(4:03)·상황(5:00)·요청(5:47)·형식(6:47)·조건(7:22) 5칸으로 나눠 직접 써 보게 합니다. 5칸 복붙 틀은 고정 댓글에 있고 칸만 채우면 의뢰서를 써 주는 무료 도구 '모두의 API'(modu-api.web.app)도 소개하며, 다섯 칸이면 80점이고 나머지 20점은 다듬기라고 정리합니다. 설명란·챕터 기준 요약입니다.",
+      "titleEn": "Kim Jibaek: just five things to remember when assigning work to an AI agent - AI invents whatever blank you leave, so fill it first and write a brief with five slots: role, situation, request, format and conditions (17 minutes)",
+      "bodyEn": "Guest lecturer Kim Jibaek (모두의 AI 교육) packs the first on-site lecture of an employee AI training into 16m51s. Because AI fills a blank it does not know with something plausible (a fake case-number example, 0:43), he says to fill the blanks yourself before assigning work, and has you write the brief handed to an agent in five slots: role (4:03), situation (5:00), request (5:47), format (6:47) and conditions (7:22). The five-slot copy-paste template is in the pinned comment, he introduces a free tool, '모두의 API' (modu-api.web.app), that writes the brief once the slots are filled, and sums up that five slots get you to 80 points while the other 20 is polishing. This summary follows the description and chapters.",
+      "sourceName": "YouTube · 외부강사 김지백 (모두의 AI 교육)",
+      "sourceUrl": "https://www.youtube.com/watch?v=xjFkdFPqQpA",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=xjFkdFPqQpA",
+      "createdAt": "2026-12-01T12:00:35Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-hn-one-claude-code-session-to-agent-team",
+      "title": "Claude Code 세션 하나에서 에이전트 팀까지 1년 — 끝날 때까지 돌리는 Cook 루프, tmux와 Mac mini, 헌 노트북까지 한 서버에 물려 작업자 10~11개로 밤마다 변경 7~8개 (Hacker News 59점)",
+      "body": "RJ Corwin이 12월 1일 올린 글(Hacker News 59점)은 SeaCat이라는 게임을 만들며 매일 밤 1시간씩 Claude 한 세션과 기능을 하나씩 쌓던 방식이 하루 PR 8개 안팎으로 바뀐 과정을 모델 출시 순서대로 풀었습니다. '다 했다'고 해 놓고 TODO를 남기는 문제는 Claude를 반복시키고 다른 세션이 검증하게 하는 Cook으로 풀었고, Fable 5 이후에는 오케스트레이터가 에이전트 셋을 병렬로 보내 기능을 합치게 했으며, 막히면 알려 주도록 tmux 세션을 Slack 비슷한 Buzz 서버에 물려 휴대폰 알림을 받았습니다. Opus 5.5로 사용량에 여유가 생기자 Mac mini의 VM은 작업자 4개가 한계여서 헌 노트북과 NVIDIA Nano를 같은 서버에 붙여 10~11개로 늘렸고, 지금은 ACP로 에이전트를 헤드리스로 돌려 Slack에 잇는 Catbox와 음성 대화로 스프린트를 계획합니다. 남은 문제는 게임이 돌아가도 재미가 없다는 것이라 사람이 플레이하며 조절할 슬라이더를 기능과 함께 만들게 한다는 점이 인상적이고, 한 사람의 취미 프로젝트 사례입니다.",
+      "titleEn": "From one Claude Code session to a team of agents - a year of the Cook run-until-done loop, tmux and a Mac mini, then old laptops on one server for 10-11 workers and 7-8 changes a night (Hacker News, 59 points)",
+      "bodyEn": "RJ Corwin's post of December 1 (Hacker News, 59 points) traces, in model-release order, how building a game called SeaCat went from an hour a night with one Claude session adding one feature at a time to about eight PRs a day. The problem of Claude saying it was done while leaving a TODO was solved with Cook, which loops Claude and has another session verify; after Fable 5, an orchestrator sent three agents off in parallel and integrated their features, and tmux sessions were connected to a Slack-like Buzz server so blockers could ping his phone. With Opus 5.5 stretching his usage, the Mac mini's VM topped out at four workers, so he attached old laptops and NVIDIA Nano boards to the same server and grew to 10-11, and now runs agents headlessly over ACP into Slack with Catbox and plans sprints by voice. The remaining problem is that the game works but is not fun, so he has the agents ship sliders with each feature to tune while playing - a one-person hobby project, but a concrete scaling path.",
+      "sourceName": "Hacker News · rjcorwin.github.io",
+      "sourceUrl": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-01T02:24:35Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-blog-tedfactory-ai-security-checklist-ko",
+      "title": "AI 업무 환경 보안 점검표를 만들며 얻은 기준 — '하지 마'라고 적어 둔 규칙은 1점, 기술로 막은 것만 2점이고, 보안 사고 31건을 대 보니 기존 항목이 잡은 건 5건뿐 (tedfactory)",
+      "body": "tedfactory가 12월 1일 올린 글은 '보안은 늘 새 기능 다음 차례였다'는 반성에서 출발해 회사·개인의 AI 업무 환경을 점수로 재는 점검표를 만든 과정을 적습니다. 핵심 기준은 AI 지침에 '하지 마'라고 적거나 문서로만 정한 것은 1점, 샌드박스·최소 권한 키처럼 기술적으로 막혔거나 실제로 확인한 것만 2점으로 치는 것이며, 금지 규칙은 셸의 `cat .env`를 막지 못하고 hook도 보안 경계가 아니라는 Trail of Bits 문서를 근거로 초안의 두 기준을 고쳤습니다. 4~11월 AI 뉴스 브리프 51편에서 고른 보안 사고 31건을 대 보니 기존 항목으로 잡힌 것은 5건, 기준이 모자란 것은 16건, 맞는 항목이 없던 것은 10건이어서 47개 항목을 60개로 늘리고 고객사 데이터 격리와 우리가 만드는 AI 에이전트 영역을 새로 넣었습니다. 서비스 단계(A 만드는 중, B 고객 데이터 보관, C 돈·민감정보)로 항목을 걸러 쓰고 필수 항목 하나라도 2점이 아니면 총점과 상관없이 미달로 보며, 점검표 맨 위 요청문을 에이전트 세션에 붙여 넣으면 읽기만 하며 점검을 맡길 수 있습니다.",
+      "titleEn": "Standards from building a security checklist for AI work environments - a rule that only says 'don't' scores 1, only what is technically blocked scores 2, and checked against 31 security incidents the old items caught just 5 (tedfactory)",
+      "bodyEn": "A December 1 post on tedfactory starts from the admission that security was always next after the next feature and records how the author built a checklist that scores company and personal AI work environments. The core standard: a rule written into AI instructions or a document only is 1 point, and only what is technically blocked or actually verified, such as a sandbox or least-privilege keys, is 2; citing Trail of Bits documentation that deny rules do not stop `cat .env` in the shell and that hooks are not a security boundary, they fixed two criteria in the first draft. Checked against 31 security incidents picked from 51 AI news briefs written from April to November, the existing items caught only 5, 16 had items with weak criteria and 10 had no matching item, so 47 items became 60, with new areas for tenant data isolation and the AI agents you build. Items are filtered by service stage (A in development, B stores customer data, C money or sensitive data), any required item below 2 fails the target regardless of the total score, and pasting the request at the top of the checklist into an agent session lets it audit read-only.",
+      "sourceName": "tedfactory.com",
+      "sourceUrl": "https://tedfactory.com/notes/essays/ai-security-checklist-why-i-made-it/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-11-30T15:00:00Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "curated-20261202-geeknews-self-hosted-dev-factory-ko",
+      "title": "홈 서버에 만든 소프트웨어 개발 공장 — 프로젝트별 VM에 Claude Code를 두고 Forgejo 이슈 라벨(research·plan·implement)로 일을 시키며, 비밀 키는 프록시 뒤에 숨기기 (GeekNews)",
+      "body": "GeekNews(topic 38118)에 소개된 글은 집 서버(Proxmox를 올린 중고 미니PC, Core i5-13500T·32GB)에 프로젝트마다 VM을 두고 Claude Code 에이전트를 24시간 돌리는 환경입니다. 필자가 직접 호스팅하는 Forgejo 저장소의 이슈에 `status/ready`와 `stage/research`·`stage/plan`·`stage/implement` 라벨을 달면 `tipoca`라는 웹훅 하네스가 worktree에 tmux 세션을 띄워 일을 맡기고, VM이 재부팅돼도 이슈 ID로 `claude --resume` 합니다. 반복 작업은 `.agents/jobs/<job>.md`에 cron과 허용 산출물(예: PR 최대 1개, 이슈 최대 3개)을 적고, 인터넷을 읽는 작업은 sudo·Forgejo 권한이 없는 별도 사용자로 돌려 하네스가 대신 PR을 만들게 합니다. 에이전트가 쓰는 개발망과 서비스망을 VLAN으로 나누고 API 키는 agent-vault 프록시에만 두며 배포 키는 에이전트가 푸시할 수 없는 main 뒤 Semaphore에 두는 점이 참고할 만한데, 한 사람의 홈랩 사례라 따라 하려면 네트워크 지식이 필요합니다.",
+      "titleEn": "A software development factory on a home server - one VM per project with Claude Code, work assigned through Forgejo issue labels (research, plan, implement), and secrets kept behind a proxy (GeekNews)",
+      "bodyEn": "A post featured on GeekNews (topic 38118) describes a home-server setup (a refurbished mini PC running Proxmox, Core i5-13500T and 32GB) with one VM per project running Claude Code agents around the clock. Adding `status/ready` and `stage/research`, `stage/plan` or `stage/implement` labels to an issue in the author's self-hosted Forgejo makes a webhook harness called `tipoca` start a tmux session in a worktree, and after a VM reboot the session resumes with `claude --resume` on the issue's stable ID. Recurring work is written as `.agents/jobs/<job>.md` with a cron pattern and allowed outputs (for example at most one PR and three issues), and jobs that read the internet run as a separate user without sudo or Forgejo access so the harness creates the PR for them. Worth copying: the dev VLAN is separated from the services VLAN, API keys live only in an agent-vault proxy, and deploy keys sit in Semaphore behind a `main` branch agents cannot push to; it is one person's home-lab case, so following it takes networking knowledge.",
+      "sourceName": "GeekNews · kudmitry.com",
+      "sourceUrl": "https://news.hada.io/topic?id=38118",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-11-29T16:00:00Z",
+      "curatedAt": "2026-12-01T23:16:23Z"
+    },
     {
       "id": "curated-20261201-blog-roo-claude-code-29-runs",
       "title": "Claude Code를 29번 돌려 본 비용과 함정 — 예시 파일·테스트 명령·짧은 CLAUDE.md면 규칙 6개를 모두 지키고, 'git push 거부 + git * 허용' 조합은 git -C . push로 뚫린다 (roo.beehiiv)",
@@ -93,19 +184,6 @@
       "curatedAt": "2026-11-30T23:18:44Z"
     },
     {
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=c23zV72oegc",
-      "id": "curated-20261130-yt-ailabs-anthropic-fold-subagents",
-      "title": "AI LABS: 앤트로픽이 '에이전트는 더 필요 없다'고 한 이유 — 서브에이전트는 매번 처음부터 시작하니 메인 세션이 계획과 실행을 같이 하고, 스킬·거부 규칙·열 가지 과제 회귀 테스트로 다듬기 (15분)",
-      "body": "AI LABS가 14분 49초 동안 앤트로픽 응용 AI 팀이 여러 기업 배포를 비교해 10월 22일 낸 글 'When to fold subagents into your main agent loop'를 클로드 코드 워크플로우 원칙으로 풀어 줍니다. 원문은 스킬을 갖춘 단일 에이전트가 서브에이전트 설계보다 품질이 좋은 경우가 많고 비용·지연도 낮았다고 하며, 한 고객은 멀티에이전트 하네스를 단일 루프로 바꾸자 실행이 약 2배 빨랐고, 서브에이전트는 컨텍스트 팽창으로 성능이 떨어질 때·새 컨텍스트로 병렬 작업할 때·도구 선택이 헷갈릴 때에 쓰라고 권합니다. 영상은 여기에 에이전트를 앱의 영역별로 나누기, 늘 함께 도는 에이전트는 하나로 합치기(리뷰어는 예외), 직무 노하우는 스킬로 두기, CLAUDE.md를 doctor prompt audit로 다듬기, 같은 열 가지 과제로 매 변경을 시험하기를 더합니다. 후원(Stape MCP)과 커뮤니티 홍보가 붙은 영상입니다.",
-      "titleEn": "AI LABS: why Anthropic says you don't need more agents - subagents start from scratch, so let the main session plan and do the work, then tune with skills, deny rules and a fixed ten-task regression test (15 minutes)",
-      "bodyEn": "In 14m49s AI LABS turns Anthropic's October 22 article on when to fold subagents into the main agent loop, based on the Applied AI team's comparison of several enterprise deployments, into Claude Code workflow principles. The article says a single agent with skills often beat subagent designs on quality at lower cost and latency, that one customer ran about 2x faster after replacing a multi-agent harness with a single loop, and that subagents earn their place when context bloat degrades performance, when tasks run in parallel with fresh contexts, or when tool choice gets confused. The video adds splitting agents by area of the app, merging agents that always run together (the reviewer being the exception), keeping each job's know-how in skills, trimming CLAUDE.md with doctor prompt audit and testing every change against the same ten tasks. It carries a sponsor (Stape MCP) and community promotion.",
-      "sourceName": "YouTube · AI LABS",
-      "sourceUrl": "https://www.youtube.com/watch?v=c23zV72oegc",
-      "createdAt": "2026-11-29T15:00:27Z",
-      "curatedAt": "2026-11-29T23:17:23Z"
-    },
-    {
       "mediaType": "none",
       "mediaUrl": "",
       "id": "curated-20261130-geeknews-agent-kakao-mcp-ko",
@@ -158,19 +236,6 @@
       "curatedAt": "2026-11-29T23:17:23Z"
     },
     {
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=LHgDK0aCilA",
-      "id": "curated-20261130-yt-litmus-claude-code-verification-ko",
-      "title": "리트머스: 앤트로픽이 공개한 클로드 코드 검증법, 18번 직접 재 봤더니 — 정답률은 검증이 있든 없든 만점으로 같고 시간은 1.8~4배, 차이는 '직접 안 봤다'는 마지막 한 줄 (5분)",
-      "body": "리트머스가 5분 3초 동안 앤트로픽이 공개한 검증법(verify 스킬, 3번 실패하면 사람 호출, 사고 체크리스트, 검사 규칙 잠금)을 그대로 세팅해 작은 쇼핑몰 수정 요청 4개를 12번, 더 어려운 과제를 6번 Fable 5.2와 Haiku 5.5에 맡긴 실험을 보여 줍니다. 숨은 채점기가 실제 크롬으로 눌러 본 결과 18번 모두 만점이라 정답률은 같았고, 차이는 마지막 보고였습니다. 검증 없이 맡긴 쪽은 9번 모두 '브라우저에서는 직접 안 봤다'로 끝난 반면 검증을 붙인 쪽은 테스트·화면 스모크 통과와 확인 시나리오를 남겼고, 대신 시간이 Fable 98초→176초, Haiku 106초→329초, 어려운 과제 82초→317초로 늘었습니다. 수정 하나 맡기고 직접 볼 거라면 없어도 되지만 여러 작업을 동시에 맡기면 붙이고 마지막 확인은 사람이 하라는 결론이며, 한 프로젝트에서 해 본 기록이라 모든 경우에 같지는 않습니다.",
-      "titleEn": "Litmus: I measured Anthropic's published Claude Code verification method 18 times - accuracy was perfect with or without it, time rose 1.8-4x, and the difference was the final line saying 'I didn't check it myself' (5 minutes)",
-      "bodyEn": "In 5m03s the Korean channel Litmus sets up Anthropic's published verification method as-is (a verify skill, calling a human after three failures, an incident checklist, locked check rules) and gives Fable 5.2 and Haiku 5.5 four small shop-site change requests 12 times plus a harder task 6 more times. A hidden grader that clicked through the site in real Chrome scored all 18 runs perfectly, so accuracy was the same and the difference was the final report. Without verification all 9 runs ended with 'I did not look at it in the browser'; with it the runs passed tests and screen smoke checks and left a check scenario, at the cost of time rising from 98s to 176s for Fable, 106s to 329s for Haiku and 82s to 317s on the harder task. The verdict: skip it if you hand over one change and look yourself, add it when you hand over many tasks at once, and still do the last check as a human; it is one project's record and may not hold everywhere.",
-      "sourceName": "YouTube · 리트머스",
-      "sourceUrl": "https://www.youtube.com/watch?v=LHgDK0aCilA",
-      "createdAt": "2026-11-25T09:00:11Z",
-      "curatedAt": "2026-11-29T23:17:23Z"
-    },
-    {
       "id": "curated-20261129-geeknews-ai-waits-for-human-2939-instructions-ko",
       "title": "AI에게 일을 시키면 기다리는 쪽은 AI였다 — 지시 2,939건을 세어 보니: 확인 대기가 2개 쌓이면 새로 시키지 않고 먼저 검증하고, 첫 지시에 검증 방법까지 적기 (GeekNews)",
       "body": "한 사용자가 53일 동안 AI 에이전트에게 내린 지시 2,939건의 기록을 세어 보니 AI 작업 1회는 중앙값 2.6분(68%가 5분 이내)인데, 결과가 나온 뒤 사람이 돌아오기까지는 중앙값 7분이 걸렸습니다. 병목은 AI의 속도가 아니라 결과를 읽고 판단하는 사람의 주의력이었고, 첫 지시에 완료 기준을 적은 비율과 검증 방법을 적은 비율은 각각 9%뿐이었습니다. 필자가 정한 규칙은 확인 대기가 2개 쌓이면 새로 시키지 않고 먼저 검증하기(동시에 3개까지), 첫 지시에 '화면 캡처로 확인'·'합계 차이 0'처럼 검증 방법 적기, 큰 결과물은 하루 2~3번 몰아서 검증하기, 밤에는 시키기만 하고 검증은 다음 날 오전에 하기입니다. 한 사람의 53일 기록이라 숫자는 사람마다 다를 수 있다고 밝힙니다.",
@@ -181,32 +246,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-11-28T10:58:45Z",
-      "curatedAt": "2026-11-28T23:17:42Z"
-    },
-    {
-      "id": "curated-20261129-yt-deno-harness-fill-in-blanks-ko",
-      "title": "Deno: 1,000억 토큰 쓰고 깨달은 에이전트 관리법 — 지침을 길게 쓸수록 품질이 떨어지는 이유와 '빈칸 채우기'에 맞춘 하네스 4가지 (8분)",
-      "body": "Deno가 8분 36초 동안 CLAUDE.md·AGENTS.md를 상세하게 쓸수록 에이전트 품질이 떨어진 경험을 풀어놓습니다. 읽는 문서가 6배 넘게 늘고 한 달도 안 돼 규칙을 고친 기록이 1,000번을 넘었는데도 실수는 줄지 않았고, 문서를 전부 읽게 하자 1시간 반 걸리던 숏츠가 5시간 동안 장면 18개 중 7개까지만 나왔다고 합니다. 효과를 본 방법은 생성 직전 체크포인트에서 프롬프트 몇째 줄·어느 참조 파일을 열었는지 적게 하기, 체크리스트를 작업에 필요한 것만 남겨 97줄에서 20줄로 줄이기, 단계마다 읽을 문서를 옆에 지정하기, 만든 에이전트가 자기 결과를 검사하지 않게 하기(다른 모델이 일부러 틀린 줄 3개와 잘못 답한 칸 2개를 모두 찾아냄)입니다. 요약은 설명란 기준이며 수치는 필자 환경의 경험치입니다.",
-      "titleEn": "Deno: what 100 billion+ tokens taught me about managing agents - why longer instruction files make quality worse, and four harness tweaks that match what agents do well: filling in blanks (8 min)",
-      "bodyEn": "In 8m36s Deno explains why the more detailed their CLAUDE.md and AGENTS.md became, the worse their agents performed. The documents the agent reads grew more than sixfold and they logged over 1,000 rule edits in under a month without fewer mistakes; forcing the agent to read everything first turned a short that took 90 minutes into five hours for only 7 of 18 scenes. What worked: a checkpoint right before generation where the agent writes which prompt line and reference file it opened, trimming the checklist to what the task needs (97 lines down to 20), pointing each step to the one document to read, and never letting the agent that made the output check it (another model found all 3 deliberately wrong lines and 2 wrong cells). This follows the description, and the figures are the author's own experience.",
-      "sourceName": "YouTube · Deno",
-      "sourceUrl": "https://www.youtube.com/watch?v=qtD238B4Usk",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=qtD238B4Usk",
-      "createdAt": "2026-11-26T22:47:58Z",
-      "curatedAt": "2026-11-28T23:17:42Z"
-    },
-    {
-      "id": "curated-20261129-geeknews-agents-follow-what-is-written-ko",
-      "title": "AI 에이전트는 적힌 것을 지킨다 — 피해야 할 코드 냄새 24가지를 구현 지침에 적었더니 냄새 지표가 12.6에서 0.0~0.2로, 그런데 완료 보고 중 숨겨 둔 테스트 통과율은 94%에서 74%로 (GeekNews)",
-      "body": "제품을 만들며 관찰 10회와 격리 실험 16회를 한 필자는 AI가 자기 계획의 문제 필드와 함수를 다섯 번 모두 정확히 짚고도 다섯 번 모두 그 문제를 품은 계획을 냈다고 전합니다. 작업을 잘게 나누거나 리뷰를 자주 해도 코드 냄새는 쌓였지만, 피해야 할 코드 냄새 24가지의 이름과 정의를 구현 지침에 넣자 세 릴리즈 뒤 냄새 지표가 12.6에서 0.0~0.2로 내려갔고 더 어려운 두 과제에서도 쌓이는 속도가 지침이 없을 때의 24%, 43%였습니다. 반면 에이전트가 매 단계 완료를 보고하는 동안 숨겨 둔 테스트 통과율은 94%에서 74%로 떨어져 '무엇을 완료로 인정할지'는 사람이 정해야 한다는 문제를 남깁니다.",
-      "titleEn": "AI agents follow what is written - naming 24 code smells in the implementation guidelines cut the smell metric from 12.6 to 0.0-0.2, yet hidden-test pass rate fell from 94% to 74% while the agent kept reporting done (GeekNews)",
-      "bodyEn": "After 10 observations and 16 isolated experiments while building a product, the author reports that the AI named the problem fields and functions in its own plan correctly all five times, yet submitted plans containing those problems all five times. Splitting work finer or reviewing more often still let code smells accumulate, but putting the names and definitions of 24 smells to avoid into the implementation guidelines dropped the smell metric from 12.6 to 0.0-0.2 after three releases, and on two harder tasks smells built up at 24% and 43% of the no-guidance rate. Meanwhile, as the agent reported completion at each step, the pass rate of separately hidden tests fell from 94% to 74%, leaving the open question of who decides what counts as done.",
-      "sourceName": "GeekNews · medium.com/@ibare",
-      "sourceUrl": "https://news.hada.io/topic?id=37647",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-22T17:58:04Z",
       "curatedAt": "2026-11-28T23:17:42Z"
     },
     {
@@ -221,45 +260,6 @@
       "mediaUrl": "",
       "createdAt": "2026-11-27T17:36:32Z",
       "curatedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "curated-20261128-yt-kimflip-code-mode-ko",
-      "title": "김플립: 클로드 코드 새 기능 Code Mode, 켜야 할까 — 도구를 하나씩 부르는 방식과 코드 한 번으로 묶어 부르는 방식의 차이, 켜는 법과 켜고 끌 때 (8분)",
-      "body": "김플립이 8분 14초 동안 Claude Code의 Code Mode를 '전화 심부름 vs 쪽지 심부름' 비유로 설명하고(0:29), 흔한 오해(1:59)·장점(3:50)·단점(4:42)을 차례로 짚습니다. 설명란에 켜는 법이 있습니다. v2.1.323 이상에서 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude`로 이번 세션만 켜거나 ~/.claude/settings.json의 env에 같은 값을 넣어 항상 켜 두고, 프로젝트 .claude/settings.json에 넣으면 무시되며 /status로 확인합니다. Code Mode로 연 세션은 --continue·--resume 때도 켠 채 실행해야 하고, 언제 켜고 끌지는 7:26에 결론을 줍니다.",
-      "titleEn": "Kim Flip: Claude Code's new Code Mode, should you turn it on - calling tools one by one vs bundling them into one piece of code, how to enable it and when to switch it on or off (8 minutes)",
-      "bodyEn": "In 8m14s the Korean channel 김플립 - LLM 코딩 (Kim Flip) explains Claude Code's Code Mode with a 'phone errand vs note errand' analogy (0:29), then walks through common misconceptions (1:59), advantages (3:50) and drawbacks (4:42). The description has the setup: on v2.1.323 or later, run `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude` for one session, or put the same value under env in ~/.claude/settings.json to keep it on; putting it in the project's .claude/settings.json is ignored, and /status confirms it is active. A session opened in Code Mode must be resumed with it still on (--continue, --resume), and the verdict on when to enable or disable it comes at 7:26.",
-      "sourceName": "YouTube · 김플립 - LLM 코딩",
-      "sourceUrl": "https://www.youtube.com/watch?v=Mfr8_YSO4U4",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=Mfr8_YSO4U4",
-      "createdAt": "2026-11-27T00:00:17Z",
-      "curatedAt": "2026-11-27T23:17:05Z"
-    },
-    {
-      "id": "curated-20261127-geeknews-evals-underrated-skill-ko",
-      "title": "평가는 AI 엔지니어링에서 가장 과소평가된 역량이다 — 운영 기록 100개에서 실패 범주부터 세고, 결정론적 검사를 먼저 쓰고, 80% 성공이 5번 연속으로는 33%임을 확인한 뒤 CI에서 배포를 막기 (GeekNews·X)",
-      "body": "GeekNews(11월 24일, 25점)에 소개된 X 스레드는 모델이나 프롬프트를 바꿨을 때 정말 나아졌는지 알려면 지표보다 실패 사례 분석부터 시작하라고 정리합니다. 운영 기록 100개 이상에 자유 형식 주석을 달고 범주별로 센 뒤 가장 잦은 세 범주를 첫 평가 지표로 삼고, 합성 데이터는 페르소나·의도·복잡도·경계 사례를 조합해 만들며, JSON 스키마·정규식 같은 결정론적 검사를 먼저 쓰고 코드로 확인할 수 없는 것만 LLM 채점에 맡깁니다. 에이전트는 최종 답뿐 아니라 도구 호출 경로까지 보고, 실행당 성공률이 80%여도 5번 모두 성공할 확률은 약 33%라는 점과 예시 100개에서 정확도 80%의 신뢰구간이 약 ±8%포인트라는 점을 함께 확인하라고 합니다. 프롬프트·모델·도구를 바꾸는 PR마다 범주별 임계값으로 CI 배포를 막고 실제 트래픽 일부를 비동기로 채점해 실패를 새 테스트로 쌓으라는 내용이며, 이 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Evals are the most underrated skill in AI engineering - count failure categories in 100 production traces first, use deterministic checks before LLM grading, remember that 80% per-run success is 33% over five runs, then block deploys in CI (GeekNews, X)",
-      "bodyEn": "An X thread featured on GeekNews (November 24, 25 points) argues that to know whether a model or prompt change really helped, you should start from failure analysis rather than metrics. Annotate 100+ production traces in free form, count them by category and make the three most frequent categories your first metrics; build synthetic data by combining persona, intent, complexity and edge case; use deterministic checks such as JSON schema and regex first and leave to LLM grading only what code cannot check. For agents, look at the tool-call path and not just the final answer, and keep in mind that an 80% per-run success rate means only about a 33% chance of five successes in a row and that 80% accuracy on 100 examples carries a 95% interval of about plus or minus 8 points. Finally, run the eval suite on every PR that changes prompts, models or tools with per-category thresholds that block the deploy in CI, sample live traffic for asynchronous scoring, and keep turning real failures into new tests; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · x.com/divaagurlxw",
-      "sourceUrl": "https://news.hada.io/topic?id=37745",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-24T00:40:02Z",
-      "curatedAt": "2026-11-26T23:13:21Z"
-    },
-    {
-      "id": "curated-20261120-geeknews-llm-wiki-half-year-ko",
-      "title": "카파시식 LLM 위키를 업무에 반년 운영하며 남은 규칙 — 원본·위키·결과물 폴더 3개와 넣기·묻기·점검 스킬 3개, 실패하며 고친 규칙 4가지, '위키에 적혀 있다고 내가 아는 건 아니다' (GeekNews)",
-      "body": "GeekNews(11월 17일)에 올라온 글은 2026년 4월 안드레이 카파시가 공개한 LLM 위키 방식(원본을 매번 검색하지 말고 AI가 한 번 요약·연결해 둔 위키를 계속 고쳐 쓰기)을 업무 지식에 반년 적용한 기록입니다. 구성은 원본(AI는 읽기만)·위키·결과물 폴더 3개이고 읽기는 Obsidian, 쓰기는 Claude Code가 맡으며 넣기·묻기·점검을 각각 스킬로 만들었고, 지금은 자료 요약 270개·대상 57개·개념 49개·분석 101쪽·작업 기록 470건 넘게 쌓였다고 합니다. 실패해서 고친 규칙은 AI가 목록의 페이지 수를 암산하다 어긋나자 매번 파일 수를 실제로 세게 한 것, 연결이 사라진 '통합 페이지' 대신 진행 중인 프로젝트 페이지에 양방향 링크를 건 것, 원본도 위키 링크로 인용하게 한 것, 결과물만 만들고 위키를 안 고친 날이 쌓이지 않도록 기록 한 줄과 관련 페이지 갱신을 끝내기 조건으로 둔 것입니다. 이어서 일할 때는 AI가 '지난 결론 세 줄과 이번에 쓸 용어'부터 보여 주게 하고, 처음 시작한다면 폴더 3개와 목록·기록 파일 2개로 충분하다는데, 혼자 쓴 경험이라 여럿이 함께 쓸 때 갱신 권한을 어떻게 나눌지는 GN 댓글에서도 질문으로 남았습니다.",
-      "titleEn": "Running a Karpathy-style LLM wiki for work for half a year - three folders (raw, wiki, output) with ingest, query and lint skills, four rules fixed after failures, and 'being written in the wiki doesn't mean I know it' (GeekNews)",
-      "bodyEn": "A post featured on GeekNews (November 17) records half a year of applying the LLM wiki approach Andrej Karpathy published in April 2026 - don't search the raw sources every time, keep editing a wiki the AI has summarized and linked once - to work knowledge. The setup is three folders (raw, which the AI only reads; wiki; output) with Obsidian for reading and Claude Code for writing, and ingest, query and lint each made into a skill; it now holds 270 source summaries, 57 entities, 49 concepts, 101 pages of analysis and over 470 work-log entries. The rules fixed after failures: have the AI actually count files instead of doing the page count in its head, add two-way links on active-project pages rather than a catch-all 'integration page' where links vanished, cite sources as wiki links too, and make one log line plus updating related pages a condition for finishing so days of output without wiki updates don't pile up. When resuming, he has the AI show 'the last three conclusions and the terms to use this time' first, and to start, three folders plus an index and a log file are enough; it is one person's solo experience, and a GN comment asked how update rights should be split when several people share the wiki.",
-      "sourceName": "GeekNews · neuseunhan.pages.dev",
-      "sourceUrl": "https://news.hada.io/topic?id=37331",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-17T02:19:23Z",
-      "curatedAt": "2026-11-19T23:18:25Z"
     }
   ]
 }

@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-11-30T23:18:44Z",
+  "generatedAt": "2026-12-01T23:16:23Z",
   "videos": [
+    {
+      "id": "vid-svgr-stanford-cs329z-agent-safety-prompt-injection",
+      "youtubeId": "svGRZtwuUs4",
+      "category": "lecture",
+      "title": "AI 에이전트 안전: 프롬프트 인젝션과 가드레일 — Stanford CS329Z 14강",
+      "titleEn": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
+      "descKo": "간접 프롬프트 인젝션, 도구 모델과 읽기 모델을 나누는 이중 LLM 패턴, 샌드박스·권한 모델·출력 가드레일, 사람 확인의 한계 (1시간 17분, 설명란 기준).",
+      "descEn": "Indirect prompt injection, the dual-LLM pattern, sandboxes, permission models, output guardrails and where human-in-the-loop breaks down (1h17m; summarized from the description).",
+      "channel": "Stanford Online",
+      "publishedAt": "2026-12-01T16:00:33Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "vid-ackg-codegganeun-herdr-agent-terminal-ko",
+      "youtubeId": "ackg54pES1E",
+      "category": "usecase",
+      "title": "바이브코딩하면서 이거 아직도 안 쓰세요? 남들은 다 쓰는 필수 도구 herdr",
+      "titleEn": "Still Not Using This While Vibe Coding? The Must-Have Tool Everyone Else Uses: herdr",
+      "descKo": "에이전트 여러 개를 돌릴 때 누가 나를 기다리는지 점 색깔로 확인하고, 화면을 나눠 관리하며, 터미널을 닫아도 작업을 이어 가는 무료 오픈소스 도구 설치부터 사용법까지 (17분, 설명란·챕터 기준).",
+      "descEn": "Install and use a free open-source terminal tool that shows by dot color which of several agents is waiting for you, splits the screen and keeps jobs running after the terminal is closed (17 minutes, Korean; summarized from the description and chapters).",
+      "channel": "코드깎는노인",
+      "publishedAt": "2026-12-01T12:35:08Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "vid-xjfk-jibaek-agent-brief-five-slots-ko",
+      "youtubeId": "xjFkdFPqQpA",
+      "category": "lecture",
+      "title": "AI 에이전트에게 일 시키는 법, 딱 5가지만 기억하세요",
+      "titleEn": "How to Assign Work to an AI Agent: Just Remember These 5 Things",
+      "descKo": "AI는 빈칸을 그럴듯하게 지어내니 내가 먼저 채우고, 의뢰서를 역할·상황·요청·형식·조건 5칸으로 쓰는 직원 교육 현장 강의 (17분, 설명란·챕터 기준).",
+      "descEn": "An on-site employee training lecture: AI invents whatever blank you leave, so fill it first and write the brief in five slots - role, situation, request, format, conditions (17 minutes, Korean; summarized from the description and chapters).",
+      "channel": "외부강사 김지백 (모두의 AI 교육)",
+      "publishedAt": "2026-12-01T12:00:35Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "vid-kugr-codesistency-senior-engineers-build-ai-agents",
+      "youtubeId": "kuGrQJUKnY8",
+      "category": "lecture",
+      "title": "시니어 엔지니어는 AI 에이전트를 이렇게 만든다 — 풀 가이드 (1시간 44분)",
+      "titleEn": "How Senior Engineers Build AI Agents - Full Guide",
+      "descKo": "플랜 모드로 계획하고 AI 쇼핑 에이전트를 만들어 Browserbase·Stagehand 브라우저 자동화, Clerk 인증, Convex, Stripe 요금제, Sentry, Vercel 배포까지 이어 가는 따라 하기 강의 (설명란 기준).",
+      "descEn": "A follow-along build: plan with Plan Mode, then make an AI shopping agent with Browserbase and Stagehand browser automation, Clerk auth, Convex, Stripe plans, Sentry and a Vercel deploy (1h44m; summarized from the description).",
+      "channel": "Codesistency",
+      "publishedAt": "2026-11-30T14:29:30Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "vid-c2ie-toeai-claude-web-design-names-ko",
+      "youtubeId": "c2iJeicd8hA",
+      "category": "tip",
+      "title": "클로드 바이브코딩 디자인, 「고급스럽게 해 줘」 하지 마세요! 이렇게 말하면 웹페이지가 확 달라집니다",
+      "titleEn": "Claude Vibe-Coding Design: Don't Say 'Make It Premium' - Say This and the Web Page Changes Completely",
+      "descKo": "'고급스럽게' 같은 느낌 말을 디자이너 용어로 바꿔 말하기, 첫 판 틀 5줄, 마지막 점검 9줄과 디자인 이름 사전 210개 (설명란 기준, 사전은 메일 신청).",
+      "descEn": "Translate vague feelings like 'premium' into designer terms, with a five-line first-draft frame, a nine-line final check and a 210-entry design-name dictionary (Korean; summarized from the description; the dictionary is requested by email).",
+      "channel": "퇴사한아빠",
+      "publishedAt": "2026-11-30T08:30:05Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
+    {
+      "id": "vid-yv0g-mildcode-addy-osmani-vibecoding-workflow-ko",
+      "youtubeId": "yv0Gzjkkkc4",
+      "category": "tip",
+      "title": "클로드 코드의 엔지니어가 만든 상위 0.1% 바이브코딩 노하우",
+      "titleEn": "Top 0.1% Vibe Coding Know-How from a Claude Code Engineer",
+      "descKo": "애디 오스마니의 클로드 코드 워크플로우 6단계, 코드 전에 스펙부터 쓰기, 규칙 파일·스킬·테스트·업무 위임 구성 (15분, 설명란·챕터 기준, 강의 홍보 포함).",
+      "descEn": "Addy Osmani's six-stage Claude Code workflow: write the spec before code, then rules files, skills, tests and delegation (15 minutes, Korean; summarized from the description and chapters; includes course promotion).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-11-26T10:55:13Z",
+      "addedAt": "2026-12-01T23:16:23Z"
+    },
     {
       "id": "vid-ia6t-csdojo-agent-orchestration-patterns",
       "youtubeId": "IA6tr2Vq-3s",
@@ -62,18 +134,6 @@
       "addedAt": "2026-11-30T23:18:44Z"
     },
     {
-      "id": "vid-c23z-ailabs-anthropic-fold-subagents",
-      "youtubeId": "c23zV72oegc",
-      "category": "tip",
-      "title": "앤트로픽이 '에이전트는 더 필요 없다'고 한 이유 — 서브에이전트를 메인 루프로 접는 클로드 코드 워크플로우 원칙",
-      "titleEn": "Anthropic Says You Don't Need Agents Anymore (Do This Now)",
-      "descKo": "서브에이전트는 매번 처음부터 시작하니 메인 세션이 계획과 실행을 함께 하고, 스킬·거부 규칙·열 가지 과제 회귀 테스트로 다듬는 원칙 (후원·홍보 포함).",
-      "descEn": "Turns Anthropic's agent-design article into Claude Code principles: subagents restart from scratch, so let the main session plan and do, then refine with skills, deny rules and a fixed ten-task test (includes sponsor and promotion).",
-      "channel": "AI LABS",
-      "publishedAt": "2026-11-29T15:00:27Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
       "id": "vid-swgj-mildcode-claude-code-team-settings-ko",
       "youtubeId": "Swgj9hHdW9U",
       "category": "tip",
@@ -83,42 +143,6 @@
       "descEn": "A 10-minute guide to the Claude Code team's setup logic: hand approvals to auto mode, trim emphatic lines from CLAUDE.md, and block irreversible commands with deny rules and hooks (Korean; summarized from the description and chapters; includes course promotion).",
       "channel": "마일드코드",
       "publishedAt": "2026-11-28T23:35:45Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "id": "vid-t3fv-jibaek-agent-four-layers-ko",
-      "youtubeId": "T3fVB2IO4Ik",
-      "category": "lecture",
-      "title": "AI 에이전트, 4층만 알면 혼자 만듭니다 — 비개발자 현장 강의",
-      "titleEn": "AI Agents: Know Just Four Layers and You Can Build One Alone (a Lecture for Non-Developers)",
-      "descKo": "1층 두뇌·2층 전기선(MCP)·3층 도구(오픈소스)·4층 하네스로 풀어 쓴 에이전트 구조와 메일·캘린더·이미지·영상 연결 사례 (설명란·챕터 기준).",
-      "descEn": "Agent structure explained as four floors (brain, MCP wiring, open-source tools, harness) with examples that connect mail, calendar, images and video (Korean; summarized from the description and chapters).",
-      "channel": "외부강사 김지백 (모두의 AI 교육)",
-      "publishedAt": "2026-11-28T09:39:48Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "id": "vid-gwyd-aisecret-claude-code-best-practices-ko",
-      "youtubeId": "GWydKZ8udfo",
-      "category": "tip",
-      "title": "클로드코드 사용법이 완전히 바뀌었습니다 — 11월 25일 공식 문서 기준 최신 활용 방법",
-      "titleEn": "Claude Code Usage Has Completely Changed - Latest Practices Based on the November 25 Official Docs",
-      "descKo": "'중요' 강조·'깊게 생각해' 대신 노력 수준 고르기, 짧은 CLAUDE.md, 구체적으로 말하고 인터뷰 받기, 스스로 확인할 증거 요구하기, 헤맬 때 비상 버튼 3개 (설명란·챕터 기준).",
-      "descEn": "Six habits from the updated official Claude Code best practices: no emphatic 'important', effort levels instead of 'think harder', a short CLAUDE.md, specific prompts plus an interview, demanding self-checks and evidence, and three emergency buttons (Korean; summarized from the description and chapters).",
-      "channel": "AI 비밀무기 | 직장인 AI 실전 공략",
-      "publishedAt": "2026-11-28T09:00:30Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "id": "vid-kyel-imyeonseoda-delegate-seven-tasks-ko",
-      "youtubeId": "KYE-LRNyQAg",
-      "category": "usecase",
-      "title": "AI한테 일 떠넘기는 법 7가지 — 전문직·직장인 필수시청",
-      "titleEn": "7 Ways to Offload Work to AI (a Must-Watch for Professionals and Office Workers)",
-      "descKo": "음성인식·메신저 답장·전화 자동화·자료공유 자동화·녹음 전사 분석·휴대폰 조작·결재 및 서명 자동화 7가지 시연 (30분, 설명란 챕터 기준).",
-      "descEn": "Seven demos of delegating work: voice input, messenger replies, phone-call automation, file-sharing automation, recording transcription and analysis, phone control, and approval and signature automation (30 minutes, Korean; summarized from the chapters).",
-      "channel": "이면서다",
-      "publishedAt": "2026-11-25T09:18:07Z",
       "addedAt": "2026-11-29T23:17:23Z"
     },
     {
@@ -134,18 +158,6 @@
       "addedAt": "2026-11-29T23:17:23Z"
     },
     {
-      "id": "vid-tsur-vibemafia-how-i-vibecode-2026-ko",
-      "youtubeId": "tSUrduUGq-8",
-      "category": "usecase",
-      "title": "How I VibeCode 2026 — AI 에이전트를 감독·통제하는 방법 (모네를 SaaS로, 2시간 30분 라이브)",
-      "titleEn": "How I VibeCode 2026 - How to Supervise and Control AI Agents",
-      "descKo": "하네스 설치부터 구현 범위·기술 스택·인프라 지도·폴더 구조를 AI와 정하고 오케스트레이션으로 구현을 맡기는 과정.",
-      "descEn": "Live build: set up the harness, agree scope, stack, infra map and folder structure with the AI, then hand implementation to orchestration.",
-      "channel": "바이브마피아 | AI Native 엔지니어",
-      "publishedAt": "2026-11-27T01:43:10Z",
-      "addedAt": "2026-11-28T23:17:42Z"
-    },
-    {
       "id": "vid-qtd2-deno-agent-harness-100b-tokens-ko",
       "youtubeId": "qtD238B4Usk",
       "category": "tip",
@@ -155,18 +167,6 @@
       "descEn": "Why longer CLAUDE.md/AGENTS.md hurts, plus four fixes: checkpoints, a 20-line checklist, per-step docs and no self-review.",
       "channel": "Deno",
       "publishedAt": "2026-11-26T22:47:58Z",
-      "addedAt": "2026-11-28T23:17:42Z"
-    },
-    {
-      "id": "vid-9xae-careerhacker-agent-four-concepts-ko",
-      "youtubeId": "9xAE1XQfHS0",
-      "category": "lecture",
-      "title": "에이전트 핵심 개념 4가지, 12분이면 AI 대화에 낍니다",
-      "titleEn": "Four Core Agent Concepts in 12 Minutes: Human on the Loop, Human Attention, Evaluation, Hill Climbing",
-      "descKo": "사람이 루프 위에 있는 법, 한정된 주의 쓰는 곳, 에이전트 결과 평가와 점수 올리기 4가지 개념.",
-      "descEn": "Four concepts: staying on the loop, where to spend human attention, evaluating agent output, and hill-climbing the score.",
-      "channel": "커리어해커 알렉스",
-      "publishedAt": "2026-11-26T07:22:56Z",
       "addedAt": "2026-11-28T23:17:42Z"
     },
     {
