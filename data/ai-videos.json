@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-01T23:16:23Z",
+  "generatedAt": "2026-12-02T23:14:39Z",
   "videos": [
+    {
+      "id": "vid-kwlb-outskill-claude-code-5-rules",
+      "youtubeId": "KwlbUcj6Gic",
+      "category": "lecture",
+      "title": "Claude Code 제대로 쓰는 법: 프롬프트 5가지 규칙 (Claude Code 마스터리 1강)",
+      "titleEn": "How to Use Claude Code Like a Pro (Just 5 Rules)",
+      "descKo": "엑셀·CSV·메모 22개를 판매 대시보드로 바꾸며 5가지 규칙(작업자의 첫날처럼 브리핑, 이유까지 설명, 하지 말 것 먼저, 만들기 전에 계획, 반복)과 원본이 그대로인지 확인하는 신뢰 점검을 보여 주는 입문 강의 (22분, 설명란 기준).",
+      "descEn": "A beginner lesson that turns 22 Excel, CSV and note files into a sales dashboard while teaching five rules - brief it like the builder's first day, give the why, set the don'ts, plan before building, iterate - plus a check that the original files stayed untouched (22 minutes; summarized from the description).",
+      "channel": "Outskill",
+      "publishedAt": "2026-12-02T14:30:10Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
+    {
+      "id": "vid-otae-sajangnim-claude-code-30-tips-8-work-ko",
+      "youtubeId": "oTaEmpnUrPA",
+      "category": "tip",
+      "title": "클로드 코드 초보가 꼭 알아야 할 꿀팁 | 30개 직접 해 봤더니 확실한 건 8개",
+      "titleEn": "Claude Code Beginner Tips You Must Know | I Tested 30, Only 8 Clearly Work",
+      "descKo": "X에서 인기 있는 꿀팁 30개를 팁 없이·팁 쓰고 비교해 worktree 병렬 81→42초, SPEC.md 먼저, 끝날 때 테스트 훅, auto 모드 등 확실한 8개를 추림 (8분, 설명란·챕터 기준).",
+      "descEn": "Thirty popular X tips tested with and without each one: parallel worktrees 81s to 42s, SPEC.md first, a run-tests-when-done hook and auto mode were the clear winners (8 minutes, Korean; summarized from the description and chapters).",
+      "channel": "사장님은 말만 합니다",
+      "publishedAt": "2026-12-02T13:06:15Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
+    {
+      "id": "vid-bwic-minhyeok-codex-always-on-assistant-ko",
+      "youtubeId": "Bwic57oCTro",
+      "category": "usecase",
+      "title": "닷츠 말고 짭츠 만들기｜Codex로 나만의 상시형 AI 비서 만들어 보기",
+      "titleEn": "Make Your Own 'Dots' Clone: Building an Always-On Personal AI Assistant with Codex",
+      "descKo": "AGENTS.md·비서노트.md로 규칙을 만들고 아침 브리핑과 예약 작업(크론)으로 메일을 확인하는 비서를 만들며, 크론 주기를 잘못 잡아 6시간에 40만 원이 나온 사연과 Git 상태 저장까지 (34분, 설명란·챕터 기준).",
+      "descEn": "Building a Codex assistant with AGENTS.md and a notes file, a morning briefing and cron-scheduled mail checks, including the story of a cron set to run every minute that cost 400,000 KRW in six hours, and saving state with Git (34 minutes, Korean; summarized from the description and chapters).",
+      "channel": "민혁 Minhyeok",
+      "publishedAt": "2026-12-02T09:00:04Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
+    {
+      "id": "vid-egdm-z2zlife-google-21-line-research-skill-ko",
+      "youtubeId": "EGDmEV8XRaE",
+      "category": "tip",
+      "title": "구글이 공개한 21줄 리서치 스킬, 프롬프트와 뭐가 다른가",
+      "titleEn": "Google's 21-Line Research Skill: How Is It Different from a Prompt?",
+      "descKo": "프롬프트는 확률적 생성, 스킬은 고정된 절차라며 큰 질문을 3~5개 각도로 쪼개 병렬 서브에이전트가 조사하고 1차 출처만 검증하게 하는 구글 데모랩 스킬을 해설하고 90% 선호도 주장에 대한 비판도 짚음 (17분, 설명란·챕터 기준).",
+      "descEn": "Explains a 21-line Google demolab skill that splits a big question into 3-5 angles, researches them with parallel subagents and verifies primary sources only - a procedure rather than a prompt - and notes the criticism of its 90% preference claim (17 minutes, Korean; summarized from the description and chapters).",
+      "channel": "지투지 - 지식에서 지혜로",
+      "publishedAt": "2026-12-02T06:00:18Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
+    {
+      "id": "vid-vsim-uicollective-design-agents-claude-code",
+      "youtubeId": "VsIM11iPErQ",
+      "category": "usecase",
+      "title": "프롬프트 그만 쓰고 Claude Code로 디자인 에이전트를 만드세요",
+      "titleEn": "Stop Prompting. Build Design Agents in Claude Code Instead",
+      "descKo": "UX·UI·디자인 시스템·QA 역할의 Claude Code 서브에이전트를 만들고 실제 제품 디자인 프로젝트에서 조율하는 따라 하기 튜토리얼 (19분, 설명란 기준, Anthropic 후원 영상).",
+      "descEn": "A hands-on tutorial on setting up Claude Code subagents with specialized roles for UX, UI, design systems and QA and coordinating them on a real product design project (19 minutes; summarized from the description; sponsored by Anthropic).",
+      "channel": "UI Collective",
+      "publishedAt": "2026-12-01T14:11:48Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
+    {
+      "id": "vid-egv6-woowahan-baemin-agent-deterministic-ko",
+      "youtubeId": "EGv665g_K0w",
+      "category": "usecase",
+      "title": "확률적 모델 위에 결정적 시스템: 배민 에이전트 개발기 (우아콘 2026)",
+      "titleEn": "A Deterministic System on a Probabilistic Model: Building the Baemin Agent (WoowaCon 2026)",
+      "descKo": "배달의민족 대화형 검색 에이전트를 만들며 겪은 시행착오: 모델·아키텍처 선택 기준, 워크플로와 자바 핸들러로 한 결정론적 설계, LLM-as-a-Judge와 사용자 피드백 품질 관리 (35분, 세션 설명 기준).",
+      "descEn": "Lessons from building Baemin's conversational search agent: how to choose models and architecture, deterministic design with workflows and Java handlers, and quality control with LLM-as-a-Judge and user feedback (35 minutes, Korean; summarized from the session description).",
+      "channel": "우아한테크",
+      "publishedAt": "2026-12-01T07:00:29Z",
+      "addedAt": "2026-12-02T23:14:39Z"
+    },
     {
       "id": "vid-svgr-stanford-cs329z-agent-safety-prompt-injection",
       "youtubeId": "svGRZtwuUs4",
@@ -62,18 +134,6 @@
       "addedAt": "2026-12-01T23:16:23Z"
     },
     {
-      "id": "vid-yv0g-mildcode-addy-osmani-vibecoding-workflow-ko",
-      "youtubeId": "yv0Gzjkkkc4",
-      "category": "tip",
-      "title": "클로드 코드의 엔지니어가 만든 상위 0.1% 바이브코딩 노하우",
-      "titleEn": "Top 0.1% Vibe Coding Know-How from a Claude Code Engineer",
-      "descKo": "애디 오스마니의 클로드 코드 워크플로우 6단계, 코드 전에 스펙부터 쓰기, 규칙 파일·스킬·테스트·업무 위임 구성 (15분, 설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "Addy Osmani's six-stage Claude Code workflow: write the spec before code, then rules files, skills, tests and delegation (15 minutes, Korean; summarized from the description and chapters; includes course promotion).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-11-26T10:55:13Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
       "id": "vid-ia6t-csdojo-agent-orchestration-patterns",
       "youtubeId": "IA6tr2Vq-3s",
       "category": "tip",
@@ -95,18 +155,6 @@
       "descEn": "Fifteen tips in five parts - trustworthy output, prompting less, protecting context, running Claude like a team, and making it learn: a simple eval, self-checks, lean MCP and skills, fresh starts with a handoff note, /btw, parallel sub-agents and a short CLAUDE.md (summarized from the description).",
       "channel": "Eric Tech",
       "publishedAt": "2026-11-30T16:42:09Z",
-      "addedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "vid-axmu-fffdev-dev-graph-code-mode-ko",
-      "youtubeId": "AXmU7W7rRqg",
-      "category": "tip",
-      "title": "파일 2만 개 넘자 길 잃은 AI 코딩 — 개발 그래프 + 코드모드로 토큰 79% 줄인 법",
-      "titleEn": "AI Coding Gets Lost Past 20,000 Files - Cutting Tokens 79% with a Dev Graph and Code Mode",
-      "descKo": "2만 개 파일 프로젝트 24회 A/B: 개발 그래프에 규칙 1줄과 PreToolUse 훅을 더해 도구 호출을 정착시키고, 그래프·코드모드 역할을 나눠 출력 토큰 3,134→664 (설명란 기준).",
-      "descEn": "A 24-run A/B on a 20,000-file project: a dev graph plus one rule line and a PreToolUse hook makes the agent actually use it, and splitting roles between graph and Code Mode cuts output tokens from 3,134 to 664 (Korean; summarized from the description).",
-      "channel": "FFF급 개발자",
-      "publishedAt": "2026-11-28T05:01:38Z",
       "addedAt": "2026-11-30T23:18:44Z"
     },
     {
@@ -132,54 +180,6 @@
       "channel": "외부강사 김지백 (모두의 AI 교육)",
       "publishedAt": "2026-11-29T12:00:00Z",
       "addedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "vid-swgj-mildcode-claude-code-team-settings-ko",
-      "youtubeId": "Swgj9hHdW9U",
-      "category": "tip",
-      "title": "앤트로픽 클로드 코드 팀이 직접 알려준 현시점 정석 클로드 코드 세팅",
-      "titleEn": "The Definitive Claude Code Settings Straight from the Anthropic Team",
-      "descKo": "승인 창은 자동 모드에 맡기고 CLAUDE.md 강조 문장을 정리하며, 되돌릴 수 없는 명령은 거부 목록·훅으로 막는 세팅 기준 10분 (설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "A 10-minute guide to the Claude Code team's setup logic: hand approvals to auto mode, trim emphatic lines from CLAUDE.md, and block irreversible commands with deny rules and hooks (Korean; summarized from the description and chapters; includes course promotion).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-11-28T23:35:45Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "id": "vid-lhgd-litmus-claude-code-verification-18-runs-ko",
-      "youtubeId": "LHgDK0aCilA",
-      "category": "usecase",
-      "title": "앤트로픽이 공개한 클로드 코드 검증법, 우리 회사에도 필요할까? 18번 직접 해봤습니다",
-      "titleEn": "Does Your Company Need the Claude Code Verification Method Anthropic Published? I Ran It 18 Times",
-      "descKo": "검증 스킬·실패 3회 시 사람 호출·체크리스트를 붙여 쇼핑몰 수정 18번 실험: 정답률은 만점으로 같고 시간은 1.8~4배, 차이는 마지막 보고 (5분).",
-      "descEn": "An 18-run experiment adding Anthropic's verification setup to shop-site edits: accuracy was perfect either way, time rose 1.8-4x, and the difference was in the final report (5 minutes, Korean).",
-      "channel": "리트머스",
-      "publishedAt": "2026-11-25T09:00:11Z",
-      "addedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "id": "vid-qtd2-deno-agent-harness-100b-tokens-ko",
-      "youtubeId": "qtD238B4Usk",
-      "category": "tip",
-      "title": "1,000억 토큰 이상 사용하고 깨달은 에이전트 관리 노하우 (클로드 & 코덱스)",
-      "titleEn": "What 100 Billion+ Tokens Taught Me About Managing Agents (Claude & Codex)",
-      "descKo": "지침을 길게 쓸수록 품질이 떨어지는 이유와 체크포인트·20줄 체크리스트·단계별 문서·자기 검수 금지 4가지.",
-      "descEn": "Why longer CLAUDE.md/AGENTS.md hurts, plus four fixes: checkpoints, a 20-line checklist, per-step docs and no self-review.",
-      "channel": "Deno",
-      "publishedAt": "2026-11-26T22:47:58Z",
-      "addedAt": "2026-11-28T23:17:42Z"
-    },
-    {
-      "id": "vid-iorv-dalbee-orca-multi-agent-team-ko",
-      "youtubeId": "IoRV8nEj-2A",
-      "category": "usecase",
-      "title": "클로드, 코덱스, 안티그래비티 한 팀으로 굴리는 법 — 오르카 설치부터 오케스트레이션까지",
-      "titleEn": "How to Run Claude, Codex and Antigravity as One Team (the App I Settled On After Spending $30,000 in Tokens)",
-      "descKo": "세 에이전트를 오르카 하나에 모아 오케스트레이션 스킬로 일을 주고받게 하고 휴대폰으로 이어 쓰는 법.",
-      "descEn": "Putting three coding agents into Orca, letting an orchestration skill pass work between them, and continuing from a phone.",
-      "channel": "달비의 작업실",
-      "publishedAt": "2026-11-26T10:00:03Z",
-      "addedAt": "2026-11-27T23:17:05Z"
     }
   ]
 }
