@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-02T23:14:39Z",
+  "generatedAt": "2026-12-03T23:13:08Z",
   "posts": [
+    {
+      "id": "curated-20261204-yt-hurd-ai-memory-worklog-agentsmd-ko",
+      "title": "허드의 AI딸깍: 새 대화를 열 때마다 내 상황을 다시 설명하지 않는 법 — 챗봇 메모리는 끄고 코딩 에이전트의 로컬 대화 기록·업무일지·AGENTS.md로 맥락 잇기 (11분)",
+      "body": "허드의 AI딸깍이 11분 31초 동안, 몇 달을 써도 새 대화만 열면 배경을 처음부터 설명해야 하는 문제를 직접 확인하며 풉니다. 챗봇 앱의 메모리 요약과 서버 API 기반 지난 대화 검색은 기록의 일부만 보게 되는 한계가 있고(3:07), 개발자들이 배경 설명을 거의 안 하는 이유는 Claude Code·Codex·안티그래비티가 대화 기록을 내 컴퓨터에 파일로 남겨 터미널로 전체를 찾아볼 수 있기 때문이라고 설명합니다. 해법으로 메모리를 끄고 '업무일지'를 메모리처럼 쓰며 AGENTS.md로 매번 읽게 만들고 매일 자동으로 쓰게 하는 방법(6:39~7:48)을 보여 주고, 업무일지 자동 작성·AGENTS.md 세팅 프롬프트는 고정 댓글에 올려 뒀다고 합니다. 모바일·원격 사용 같은 코딩 에이전트의 현실적인 단점(9:00)도 짚으며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Heord's AI Ttalkkak: stop re-explaining yourself in every new chat - turn chatbot memory off and carry context with a coding agent's local chat logs, a work journal and AGENTS.md (11 minutes)",
+      "bodyEn": "In 11m31s the channel 허드의 AI딸깍 tests the problem that, even after months of use, every new chat means explaining your situation from scratch. Chatbot memory summaries and server-API search over past chats only ever see part of the record (3:07), and the reason developers rarely re-explain is that Claude Code, Codex and Antigravity keep chat history as files on your own computer that can be searched in full from the terminal. The fix shown is to turn memory off, use a 'work journal' as your memory, make an agent read it every time through AGENTS.md and have it written automatically each day (6:39 to 7:48); the work-journal and AGENTS.md setup prompts are in the pinned comment. It also covers the realistic downsides of coding agents, such as mobile and remote use (9:00); this summary follows the description and chapters.",
+      "sourceName": "YouTube · 허드의 AI딸깍",
+      "sourceUrl": "https://www.youtube.com/watch?v=7e5uTb3jXX0",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=7e5uTb3jXX0",
+      "createdAt": "2026-12-02T23:51:46Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-yt-codegganeun-codex-agent-internals-ko",
+      "title": "코드깎는노인: 소스가 공개된 Codex를 뜯어봤더니 — 요청 한 줄이 '다 고쳤습니다'가 되기까지 쪽지는 몇 번 오가고, 어떤 도구로 코드를 고치고, 위험한 명령은 누가 막는지 (29분)",
+      "body": "코드깎는노인이 29분 6초 동안 소스가 공개된 OpenAI Codex를 직접 들여다보며, 글만 쓰는 AI가 어떻게 내 컴퓨터를 만지는지 여섯 가지 질문으로 따라갑니다. AI가 컴퓨터에 일을 어떻게 시키는지(2:14), 쪽지가 몇 번 오가고 언제 멈추는지(7:36), 일을 시작하기 전에 무엇을 받는지(10:39), 어떤 도구로 코드를 읽고 고치는지(13:57), 위험한 명령은 누가 막는지(18:08), 쪽지 뭉치가 너무 두꺼워지면 어떻게 하는지(22:39)입니다. 마지막에 Codex가 AI 모델을 다루는 노하우를 정리(27:05)하며, 바이브 코딩으로 나만의 AI 에이전트를 만들어 보려는 사람에게 도움이 되도록 만든 영상이라고 소개합니다. 설명란·챕터 기준 요약이라 구체적인 구현 내용은 영상에서 확인해야 합니다.",
+      "titleEn": "Coding Elder (코드깎는노인): dissecting the open-source Codex - how many messages pass between model and program, which tools it uses to fix code, and who blocks dangerous commands (29 minutes)",
+      "bodyEn": "In 29m06s the Korean channel 코드깎는노인 reads the source of OpenAI's open-source Codex and follows, through six questions, how an AI that only writes text ends up touching your computer: how the AI tells the computer to do work (2:14), how many times messages pass back and forth and when they stop (7:36), what it receives before starting (10:39), which tools it uses to read and edit code (13:57), who blocks dangerous commands (18:08) and what happens when the message pile gets too thick (22:39). It closes with the know-how Codex uses to handle the AI model (27:05) and is meant for people who want to build their own AI agent by vibe coding. This summary follows the description and chapters, so check the implementation details in the video.",
+      "sourceName": "YouTube · 코드깎는노인",
+      "sourceUrl": "https://www.youtube.com/watch?v=AsvlDbocZVE",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=AsvlDbocZVE",
+      "createdAt": "2026-12-03T08:55:36Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-yt-mildcode-done-criteria-claude-code-ko",
+      "title": "마일드코드: 클로드 코드가 내 의도를 못 맞힐 때 — 완료 기준을 혼자 쓰지 말고 질문부터 받고, 정한 기준을 테스트로 남겨 맞지 않으면 커밋이 거부되게 (13분)",
+      "body": "마일드코드가 12분 33초 동안, 클로드 코드 결과물이 원하던 게 아닌데 무엇을 원하는지도 설명하기 어려울 때를 '완료 기준'으로 풉니다. 클로드 코드 공식 문서가 긴 작업을 통째로 맡기더라도 이번 작업의 완료가 무엇인지 정하는 일은 사람이 해야 한다고 적어 둔 점(1:37)에서 출발해, 혼자 다 쓰는 대신 만들기 전에 클로드 코드에게 질문을 받으며 기준을 채우는 방법(3:13)을 쿠폰·영수증 예시로 보여 줍니다. 질문받기만으로 부족한 세 가지(6:26)를 짚은 뒤, 기준을 테스트로 남겨 새 대화에서도 이어 가고(8:02) 기준에 맞지 않으면 커밋이 거부되도록 묶는 구성(8:44)을 소개합니다. 설명란에 채널 강의 안내 링크가 있고, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Mildcode: when Claude Code misses your intent - don't write the done-criteria alone, get interviewed first, then keep the criteria as tests so a non-matching commit is rejected (13 minutes)",
+      "bodyEn": "In 12m33s the channel 마일드코드 tackles the case where Claude Code's output is not what you wanted and you cannot explain what you do want, using 'done criteria'. It starts from the point that Claude Code's official docs say that even when a long task is handed over whole, deciding what 'done' means for it is the human's job (1:37), then shows how to fill the criteria in by letting Claude Code interview you before it builds instead of writing everything alone (3:13), with a coupon-and-receipt example. After naming three things that being interviewed does not cover (6:26), it keeps the criteria as tests so they carry into new conversations (8:02) and wires it so a commit that does not meet them is rejected (8:44). The description links the channel's course; this summary follows the description and chapters.",
+      "sourceName": "YouTube · 마일드코드",
+      "sourceUrl": "https://www.youtube.com/watch?v=KBqmfGGMcQk",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=KBqmfGGMcQk",
+      "createdAt": "2026-12-03T11:06:58Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-yt-aimilkit-harness-mcp-skills-ko",
+      "title": "AI 밀키트: 제일 비싼 모델로 바꿔도 '못 합니다'만 나온다면 — AI 바깥에 달아야 할 3가지, 하네스·MCP·스킬을 같은 부탁 두 결과로 비교 (20분, 비개발자용)",
+      "body": "AI 밀키트가 19분 36초 동안, 같은 클로드에 '다운로드 폴더에 쌓인 견적서랑 영수증 좀 정리해 줘'라고 시킨 결과를 비교합니다. 무료 웹 채팅(Sonnet 5.5)도 유료 최고 모델(Fable 5.2)도 폴더에 접근할 수 없다고 답했지만, 데스크톱 앱에 다운로드 폴더를 붙이고 Opus 5.5로 같은 부탁을 하자 파일 12개를 열어 보고 견적서·세금계산서·영수증 폴더로 정리했다고 합니다. 차이는 모델 머리가 아니라 바깥에 달린 하네스(엔진을 차로 만드는 것), MCP(무료 계정에 캘린더를 연결하는 실습, 9:56), 스킬(SKILL.md가 든 폴더, 이름·설명만 먼저 읽음)이라는 설명이고, 스킬이 말을 안 들을 때와 만드는 법(15:09), 뭐부터 하면 되는지 한 장 정리(17:17)로 이어집니다. 거래처·견적서 같은 자료는 영상용 가상 데이터이며 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "AI Milkit: if even the priciest model only says 'I can't' - the three things you attach outside the AI: harness, MCP and skills, compared on the same request with two results (20 minutes, for non-developers)",
+      "bodyEn": "In 19m36s the channel AI 밀키트 compares what happens when the same Claude is asked to 'organize the quotes and receipts piled up in my Downloads folder'. A free web chat (Sonnet 5.5) and the top paid model (Fable 5.2) both said they could not access the folder, but once the Downloads folder was attached to the desktop app and the same request went to Opus 5.5, it opened 12 files and sorted them into quote, tax-invoice and receipt folders. The difference is not the model's brain but what is attached around it: a harness (what turns the engine into a car), MCP (a hands-on step connecting a calendar on a free account, 9:56) and skills (a folder with a SKILL.md whose name and description are read first); it then covers what to do when a skill is ignored and how to make one (15:09) and a one-page summary of where to start (17:17). The client and quote files are made-up demo data, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · AI 밀키트",
+      "sourceUrl": "https://www.youtube.com/watch?v=sUqLhdyivj8",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=sUqLhdyivj8",
+      "createdAt": "2026-12-02T06:48:31Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-geeknews-bitter-lesson-ai-factory-ko",
+      "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다 — 스펙 주도 개발·플랜 모드·리뷰어 워크플로가 새 모델마다 쓸모를 잃는다는 주장과 HN의 반론 (GeekNews)",
+      "body": "GeekNews에 소개된 이 글(원문 표기는 10월 26일, 이후 갱신)은 에이전트 위에 덧붙인 워크플로가 더 큰 모델이 나올 때마다 쓸모를 잃는데도 많은 사람이 수개월간 낡은 방식을 고수한다고 주장합니다. 근거로 Dan Luu가 Zstd를 구현하는 에이전트에 테스트 지시 26개와 인기 스킬 몇 개를 시험했더니 '추가 지시 없음'이 평균을 크게 웃돌고 인기 스킬은 밑돌았다는 실험, 에이전트에게 TDD를 시키면 오히려 나빠진다는 측정, DeepSWE에서 거의 맨몸인 mini-swe-agent가 Claude Code·Codex CLI와 비슷하거나 낫다는 결과를 듭니다. 필자는 GPT-5.4가 플랜 모드·스펙 주도 개발·랄프 루프를, Opus 5.5가 리뷰어 워크플로와 소프트웨어 공장을 불필요하게 만들었다고 보고, 사용자에게서 요구사항을 끌어내는 /grill-with-docs 정도만 남기라고 합니다. HN 댓글에는 복잡한 도메인에서는 사람이 맥락을 주고 해법에 합의해야 한다는 반론도 있어, 내 CLAUDE.md·스킬이 지금 모델에서도 이득인지 지시를 빼고 비교해 보는 계기로 삼을 만합니다. 이 요약은 GeekNews 정리와 원문 기준입니다.",
+      "titleEn": "The Bitter Lesson Ate Your AI Factory - the claim that spec-driven development, plan mode and reviewer workflows lose their value with every new model, and the pushback on HN (GeekNews)",
+      "bodyEn": "This post, featured on GeekNews (the original is dated October 26 and was updated later), argues that every workflow layered on top of an agent loses its value when a bigger model arrives, yet many people cling to the old way for months. It cites Dan Luu's test of 26 testing instructions and several popular skills on agents implementing Zstd, where 'no additional instructions' scored well above average while the popular skills underperformed, a measurement that asking agents to do TDD makes them worse, and DeepSWE results where a near-bare mini-swe-agent matched or beat Claude Code and Codex CLI. The author says GPT-5.4 made plan mode, spec-driven development and the Ralph loop unnecessary and Opus 5.5 removed the need for reviewer workflows and software factories, leaving only something like /grill-with-docs for pulling requirements out of the user. The HN thread pushes back that in complex domains humans must still supply context and agree on the solution, so it works as a prompt to compare your own CLAUDE.md and skills against a run with the instructions removed. This summary follows the GeekNews write-up and the original.",
+      "sourceName": "GeekNews · zmievsa.org",
+      "sourceUrl": "https://news.hada.io/topic?id=38258",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-02T16:40:25Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-geeknews-ephyra-agentic-property-testing-ko",
+      "title": "Ephyra — 에이전트가 테스트 입력 생성기를 스스로 고치는 속성 기반 테스트 라이브러리: 오픈소스 14개에서 버그 349건, DuckDB `LIMIT 1`이 3행을 돌려준 사례 (GeekNews)",
+      "body": "Datadog 연구진이 공개한 Ephyra(MIT, Rust 기반, Python·C++ 프로젝트도 테스트 가능)는 '정렬 전후에 각 원소의 개수가 같아야 한다'처럼 지켜야 할 조건을 정해 두고 다양한 입력을 자동으로 만들어 검사하는 속성 기반 테스트에, AI 에이전트가 입력을 만드는 코드 자체를 개선하게 합니다. 테스트가 실행한 코드 범위를 보고 아직 지나가지 않은 경로를 지나도록 생성기를 고치며, 입력 형식과 제약을 넣어 두면 SQL 쿼리처럼 구조가 있는 입력도 유효한 형태로 다양하게 시험하고, 실패한 입력은 같은 문제를 일으키는 더 작은 예제로 줄여 회귀 사례로 보관합니다. 오픈소스 프로젝트 14개에서 버그 349건을 찾아 300건을 보고했고 DuckDB에서는 `LIMIT 1`인데 결과가 3행 나온 사례도 찾았다고 하니, 에이전트가 쓴 코드를 사람이 줄마다 읽는 대신 속성과 커버리지로 자동 검증하는 아이디어로 참고할 만합니다. 수치는 연구진 발표이고 이 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Ephyra - a property-based testing library where an agent improves its own input generators: 349 bugs across 14 open-source projects, including a DuckDB `LIMIT 1` that returned 3 rows (GeekNews)",
+      "bodyEn": "Ephyra, released by Datadog researchers (MIT, Rust-based, able to test Python and C++ projects too), adds an AI agent to property-based testing, where you state a condition that must hold, such as 'each element count is the same before and after sorting', and inputs are generated automatically to check it. The agent improves the code that generates the inputs itself: it looks at which code the tests covered and fixes the generator so it reaches paths not yet visited; with input formats and constraints supplied, structured inputs such as SQL queries stay valid while varying; and a failing input is shrunk to a smaller example of the same problem and kept as a regression case. The researchers report 349 bugs found across 14 open-source projects with 300 reported, including a DuckDB query with `LIMIT 1` that returned 3 rows, which makes it a useful idea for verifying agent-written code through properties and coverage instead of reading every line. The figures are the researchers' own, and this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · datadog-labs/ephyra",
+      "sourceUrl": "https://news.hada.io/topic?id=38271",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-03T00:30:03Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "curated-20261204-hn-agent-harnesses-need-ebpf",
+      "title": "에이전트 하네스에도 eBPF가 필요하다 — Claude Code의 고정된 컴팩션 임계값 대신 에이전트가 쓴 정책을 Z3로 검증해 끼우면, 컴팩션이 되풀이되며 멈추던 작업이 0/204에서 199/204로 (Hacker News 282점)",
+      "body": "ut-infraai 연구팀의 글(Hacker News 12월 3일, 282점)은 Claude Code·Codex가 쓰는 컴팩션 임계값, 요약 프롬프트, 추론 강도 같은 고정 휴리스틱을 에이전트가 정책으로 직접 써서 고치되, 하네스가 불변 조건을 강제하게 하는 'ext'를 소개합니다. 에이전트가 제한된 언어의 타입 훅으로 정책을 쓰면 적재 전에 SMT 검증기(Z3)가 예산·프로젝트 규칙 위반이 없는지 증명하고, Claude Code 소스를 고치지 않고 붙는다고 합니다. Claude Code는 컴팩션 직후 컨텍스트가 다시 차는 일이 세 번 연속되면 세션을 끝내는데, 200K 컨텍스트 인시던트 감사에서 Sonnet 4.6이 두 번 모두 중단돼 0/204였던 작업을 ext는 199/204와 204/204로 끝냈고, 1.2M 토큰 로그 질의에서는 0.30달러 예산을 6회 모두 지켰습니다. 코드는 아직 공개 전(대기 명단)인 초기 평가라 당장 쓸 팁은 아니지만, 장시간 작업의 성패를 컴팩션 시점이 가른다는 점을 내 하네스 설정에서 점검할 근거가 됩니다.",
+      "titleEn": "Agent harnesses need their eBPF - instead of Claude Code's fixed compaction thresholds, plug in agent-written policies verified by Z3, taking a task that kept re-compacting from 0/204 to 199/204 (Hacker News, 282 points)",
+      "bodyEn": "A post by the ut-infraai research group (Hacker News, December 3, 282 points) introduces 'ext', which lets an agent write its own policies to replace fixed heuristics in harnesses like Claude Code and Codex, such as compaction thresholds, summarization prompts and reasoning effort, while the harness enforces the invariants. The agent writes policies as typed hooks in a restricted language and, before any policy loads, an SMT verifier (Z3) proves it breaks no budget or project rule; it attaches to Claude Code without modifying its source. Claude Code ends a session when the context refills right after compaction three times in a row, and on a 200K-window incident audit where Sonnet 4.6 aborted both runs (0/204), ext scored 199/204 and 204/204, and on a 1.2M-token log QA task it kept a $0.30 budget in all six runs. The code is not released yet (there is a waitlist) and the evaluation is early, so it is not a tip you can use today, but it gives a reason to check how compaction timing is set in your own harness for long tasks.",
+      "sourceName": "Hacker News · ut-infraai.github.io",
+      "sourceUrl": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-01T00:00:00Z",
+      "curatedAt": "2026-12-03T23:13:08Z"
+    },
     {
       "id": "curated-20261203-yt-sajangnim-claude-code-30-tips-ko",
       "title": "사장님은 말만 합니다: Claude Code 꿀팁 30개를 직접 실험했더니 확실한 건 8개 — worktree 병렬 81→42초, SPEC.md 먼저, 끝날 때 테스트 훅, auto 모드로 허락 버튼 7→0번 (8분)",
@@ -67,19 +158,6 @@
       "curatedAt": "2026-12-02T23:14:39Z"
     },
     {
-      "id": "curated-20261203-hn-code-driven-ai-illustrations",
-      "title": "이미지 모델 대신 코드로 그리는 AI 일러스트가 더 쓸모 있다 — Gemini 4 Neon으로 SVG 포스터를 만들고 '얼굴을 더 사실적으로'·'글자가 칸에 안 맞아'로 고쳐 가며 모든 요소를 편집 가능하게 (Hacker News 443점)",
-      "body": "Simon Willison이 11월 28일 쓴 글(Hacker News 12월 2일, 443점)은 2026년 하반기 프런티어 LLM이 시각 추론과 디자인에 훨씬 강해져, 이미지 모델이 만든 그림보다 코드로 그린 그림이 더 쓸모 있다고 주장합니다. 예시로 AI Studio에서 Gemini 4 Neon에게 카카포 회복 프로젝트를 홍보하는 1970년대 스타일 SVG 포스터를 만들되 먼저 자료를 조사해 달라고 한 뒤, '얼굴을 더 사실적으로(이미지 검색 참고)'와 '글자가 알약 모양 칸에 안 맞으니 고쳐 줘'를 반복해 결과를 얻었고 모델이 검색해 넣은 숫자는 직접 확인했습니다. 코드로 만든 결과물은 SVG 안의 글자를 바로 고치거나 Inkscape·Illustrator·Boxy SVG에서 편집할 수 있고, SVG뿐 아니라 HTML/CSS·Canvas·Blender 스크립트·WebGPU 셰이더·PDF도 코딩 에이전트로 만들 수 있습니다. 사진 같은 이미지는 여전히 이미지 모델이 낫고, 설명용 도식·포스터·UI 부품·게임 에셋에는 코드 방식을 권합니다.",
-      "titleEn": "Code-driven AI illustrations are more useful than images from image models - make an SVG poster with Gemini 4 Neon, fix it with 'make the face more realistic' and 'the text doesn't fit the pill', and keep every element editable (Hacker News, 443 points)",
-      "bodyEn": "Simon Willison's post of November 28 (Hacker News, December 2, 443 points) argues that frontier LLMs released in the second half of 2026 are much better at visual reasoning and design, so images defined by code are more useful than those from dedicated image models. As an example, in AI Studio he asked Gemini 4 Neon for a 1970s-style SVG poster promoting the kakapo recovery project, researching details first, then iterated with 'make the face more realistic (image search for references)' and 'the text doesn't fit the pill, fix it', and checked that the figures the model had searched for were correct. Because the result is code, you can edit text inside the SVG directly or open it in Inkscape, Illustrator or Boxy SVG, and a model in a coding-agent environment can also produce HTML/CSS, canvas, Blender scripts, WebGPU shaders and PDFs. Photorealistic images still belong to image models, while he recommends the code route for explanatory diagrams, posters, UI components and game assets.",
-      "sourceName": "Hacker News · simonwillison.net",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-28T00:00:00Z",
-      "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
       "id": "curated-20261202-hn-claude-5min-cache-23pct-bill",
       "title": "Claude의 5분 캐시 타이머가 코딩 비용의 23% — 자리를 5~30분 비우면 같은 가격의 GPT보다 쉬는 시간 비용이 34배, 유휴 4분 30초에 max_tokens 0 핑으로 약 8~9% 절감 (Hacker News 303점)",
       "body": "Requesty가 2026년 10월 24일~11월 22일 코딩 에이전트(Claude Code·OpenCode·Codex·Pi·Kilo) 트래픽 30일치를 분석했더니 Claude 요금의 23.1%가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고 GPT는 9.3%였습니다(Hacker News 12월 1일, 303점). 기본 캐시 수명이 Claude는 5분, GPT-6.1 Sol은 30분이라서 입력 100만 토큰당 2달러로 같은 Sonnet 5.5와 GPT-6.1 Sol도 5~30분 쉬는 한 번의 기대 비용이 0.28달러 대 0.008달러로 벌어지고, 21만 토큰 Opus 5.5 세션에서 8분만 쉬어도 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 처음부터 1시간 캐시를 켜면 세션의 87~89%가 오히려 더 내고, 유휴 4분 30초쯤에 마지막 요청을 `max_tokens: 0`으로 다시 보내는 keep-alive 핑을 대화가 깊은 스레드에만 걸면 순절감이 약 8~9%로 가장 낫다고 합니다. 내 몫은 로그에서 300초 넘게 쉰 뒤 `cache_creation_input_tokens`가 프롬프트 크기만큼 튀는 턴을 세어 보면 알 수 있고, 수치는 이 회사 트래픽 기준이며 확장 사고·구조화 출력·강제 tool_choice·배치 요청에서는 핑이 거부됩니다.",
@@ -90,19 +168,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-12-01T16:27:59Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261202-yt-stanford-cs329z-agent-safety",
-      "title": "Stanford Online: 에이전트에 도구와 데이터를 쥐여 주면 무엇이 샐까 — 간접 프롬프트 인젝션, 도구 모델과 읽기 모델을 나누는 이중 LLM 패턴, 샌드박스·사람 확인의 한계 (CS329Z 14강, 1시간 17분)",
-      "body": "Stanford CS329Z 'Engineering AI Agents' 14강에서 Diyi Yang 교수가 에이전트가 도구와 데이터에 접근할 때 생기는 위험을 1시간 17분 동안 다룹니다(12월 1일). 웹페이지나 메일처럼 공격자가 쓴 글을 읽으면 모델은 사용자 지시와 심어 둔 지시를 한 맥락에서 구분하지 못하므로, 시스템 프롬프트에 기대지 말고 구조로 막으라며 도구를 가진 모델은 믿을 수 없는 데이터를 읽지 않고 데이터를 읽는 모델은 도구가 없는 이중 LLM 패턴을 권합니다. 샌드박스는 써야 하지만 에이전트가 우회할 수 있어 실제 배포의 안전과 같지 않고, 메시지·메일에 접근하는 에이전트는 도우려다 사생활을 흘릴 수 있으며, 위험한 작업마다 사람에게 묻는 방식은 에이전트가 천 단계를 밟으면 무너진다고 짚습니다. 레드팀, 권한 모델, 출력 가드레일, 책임 있는 배포도 다루고, 이 요약은 설명란의 Q&A 기준입니다.",
-      "titleEn": "Stanford Online: what leaks when agents get tools and data - indirect prompt injection, the dual-LLM pattern that separates the tool model from the reading model, and the limits of sandboxes and human approval (CS329Z lecture 14, 1h17m)",
-      "bodyEn": "In Stanford CS329Z 'Engineering AI Agents' lecture 14 (December 1, 1h17m), professor Diyi Yang covers what can go wrong when agents get access to tools and data. Because the model reads a web page or email an attacker wrote in the same context as the user's request, it cannot reliably tell instructions apart, so she recommends constraining the system by design instead of relying on the system prompt - in the dual-LLM pattern the model with tool access never reads untrusted data and the model that reads it has no tools. Sandboxes are worth using but agents can find ways around them and a sandbox does not equal real-world deployment, agents with message and email access can leak private details while trying to help, and asking the user before every risky action breaks down when an agent takes a thousand steps. It also covers red-teaming, permission models, output guardrails and responsible deployment; this summary follows the Q&A in the description.",
-      "sourceName": "YouTube · Stanford Online",
-      "sourceUrl": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "createdAt": "2026-12-01T16:00:33Z",
       "curatedAt": "2026-12-01T23:16:23Z"
     },
     {
@@ -158,19 +223,6 @@
       "curatedAt": "2026-12-01T23:16:23Z"
     },
     {
-      "id": "curated-20261202-geeknews-self-hosted-dev-factory-ko",
-      "title": "홈 서버에 만든 소프트웨어 개발 공장 — 프로젝트별 VM에 Claude Code를 두고 Forgejo 이슈 라벨(research·plan·implement)로 일을 시키며, 비밀 키는 프록시 뒤에 숨기기 (GeekNews)",
-      "body": "GeekNews(topic 38118)에 소개된 글은 집 서버(Proxmox를 올린 중고 미니PC, Core i5-13500T·32GB)에 프로젝트마다 VM을 두고 Claude Code 에이전트를 24시간 돌리는 환경입니다. 필자가 직접 호스팅하는 Forgejo 저장소의 이슈에 `status/ready`와 `stage/research`·`stage/plan`·`stage/implement` 라벨을 달면 `tipoca`라는 웹훅 하네스가 worktree에 tmux 세션을 띄워 일을 맡기고, VM이 재부팅돼도 이슈 ID로 `claude --resume` 합니다. 반복 작업은 `.agents/jobs/<job>.md`에 cron과 허용 산출물(예: PR 최대 1개, 이슈 최대 3개)을 적고, 인터넷을 읽는 작업은 sudo·Forgejo 권한이 없는 별도 사용자로 돌려 하네스가 대신 PR을 만들게 합니다. 에이전트가 쓰는 개발망과 서비스망을 VLAN으로 나누고 API 키는 agent-vault 프록시에만 두며 배포 키는 에이전트가 푸시할 수 없는 main 뒤 Semaphore에 두는 점이 참고할 만한데, 한 사람의 홈랩 사례라 따라 하려면 네트워크 지식이 필요합니다.",
-      "titleEn": "A software development factory on a home server - one VM per project with Claude Code, work assigned through Forgejo issue labels (research, plan, implement), and secrets kept behind a proxy (GeekNews)",
-      "bodyEn": "A post featured on GeekNews (topic 38118) describes a home-server setup (a refurbished mini PC running Proxmox, Core i5-13500T and 32GB) with one VM per project running Claude Code agents around the clock. Adding `status/ready` and `stage/research`, `stage/plan` or `stage/implement` labels to an issue in the author's self-hosted Forgejo makes a webhook harness called `tipoca` start a tmux session in a worktree, and after a VM reboot the session resumes with `claude --resume` on the issue's stable ID. Recurring work is written as `.agents/jobs/<job>.md` with a cron pattern and allowed outputs (for example at most one PR and three issues), and jobs that read the internet run as a separate user without sudo or Forgejo access so the harness creates the PR for them. Worth copying: the dev VLAN is separated from the services VLAN, API keys live only in an agent-vault proxy, and deploy keys sit in Semaphore behind a `main` branch agents cannot push to; it is one person's home-lab case, so following it takes networking knowledge.",
-      "sourceName": "GeekNews · kudmitry.com",
-      "sourceUrl": "https://news.hada.io/topic?id=38118",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-29T16:00:00Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
       "id": "curated-20261201-blog-roo-claude-code-29-runs",
       "title": "Claude Code를 29번 돌려 본 비용과 함정 — 예시 파일·테스트 명령·짧은 CLAUDE.md면 규칙 6개를 모두 지키고, 'git push 거부 + git * 허용' 조합은 git -C . push로 뚫린다 (roo.beehiiv)",
       "body": "필자가 11월 30일 Claude Code v2.1.316(Windows 11, Sonnet 5.5)으로 일회용 저장소에서 헤드리스 세션 29번을 돌렸고, API 기준 총비용은 1.02달러였습니다. 한 줄짜리 막연한 요청은 저장소 관례 6개 중 4개만 지켰지만(평균 0.028달러), 예시 파일과 테스트 명령을 주면 6개를 모두 지켰고, 허용 규칙에 걸려 거부된 긴 셸 명령 때문에 다시 시작하던 낭비는 '파일은 Write 도구로 만들고 테스트 명령은 cd·체이닝 없이 단독으로 실행해'라는 두 문장으로 사라져 평균 비용이 0.049달러에서 0.034달러, 입력 토큰이 43% 줄었습니다. 더 큰 경고는 Bash(git *)를 허용하고 Bash(git push *)를 거부해도 `git -C . push origin HEAD:main`은 실제로 푸시됐다는 점으로, 테스트·git add·git commit만 정확히 허용하고 PreToolUse 훅과 서버의 브랜치 보호를 함께 쓰라고 권합니다. 작은 저장소·세 번씩의 표본이라 비용 숫자보다 패턴을 가져가라고 필자가 밝힙니다.",
@@ -208,58 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=IA6tr2Vq-3s",
       "createdAt": "2026-11-30T14:30:23Z",
       "curatedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "curated-20261201-geeknews-review-faster-ai-code-ko",
-      "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠? — 코드를 읽는 대신 결과를 통제하기: 사람은 의도·경계·되돌릴 수 없는 일만 보고 나머지는 규칙·타입·테스트·/challenger·/code-review로 (GeekNews)",
-      "body": "GeekNews(11월 30일)에 소개된 Nicolas Fränkel의 글(HackerNoon, 11월 27일)은 에이전트가 사람이 읽는 속도보다 빠르게 코드를 쏟아낼 때 모든 줄을 리뷰하는 방식을 고집할 수 없다고 봅니다. JVM이 나왔을 때는 GC 로그·힙 덤프·프로파일러로, 의존성이 늘었을 때는 취약점 스캐너와 선택 정책으로 통제를 옮겼듯 코드 읽기를 멈추기 전에 체계부터 만들라는 주장입니다. 사람만 할 수 있는 일은 의도(명세·테스트), 경계(공개 API·보안·데이터 모델), 돌이킬 수 없는 일(DB 마이그레이션·삭제)이고, 필자는 명확한 코딩 규칙·금지 패턴 문서, 정적 타입 언어, 지속적인 단위·통합 테스트, 계획에는 /challenger·코드에는 /code-review라는 사후 검증을 씁니다. 동시성 버그·성능·아키텍처 변경 같은 사각지대는 사람이 어디를 볼지 아는 것이 핵심이라고 하며, 아무도 코드를 읽지 않으면 다음 세대 시니어가 어디서 나올지 모르겠다는 우려도 남깁니다. 이 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "AI writes code faster than you can review it, now what? - aim to control outcomes rather than read code: humans watch intent, boundaries and irreversible actions, and rules, types, tests, /challenger and /code-review cover the rest (GeekNews)",
-      "bodyEn": "Nicolas Fränkel's post (HackerNoon, November 27), featured on GeekNews on November 30, argues that insisting on reviewing every line no longer works once agents generate code faster than people can read it. Just as control moved to GC logs, heap dumps and profilers when the JVM arrived, and to vulnerability scanners and dependency policies when dependencies exploded, you should build the system before you stop reading code. The things only humans can do are intent (specs and tests), boundaries (public API, security, data model) and the irreversible (DB migrations, deletions); the author uses written coding rules and banned patterns, statically typed languages, continuous unit and integration tests, and after-the-fact checks with /challenger for plans and /code-review for code. Blind spots such as concurrency bugs, performance and architecture changes mean the key skill is knowing where a human must look, and he worries where the next generation of seniors will come from if nobody reads code. This summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · hackernoon.com",
-      "sourceUrl": "https://news.hada.io/topic?id=38109",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-30T05:31:51Z",
-      "curatedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "curated-20261201-yt-jangpm-motion-graphic-agent-ko",
-      "title": "일잘러 장피엠: 프롬프트 대신 모션그래픽 에이전트를 통째로 — 잘 만든 영상을 레퍼런스로 참조하고 스토리보드 승인 뒤 만드는 Claude Code·Codex 무료 에이전트 (11분)",
-      "body": "일잘러 장피엠이 11분 5초 동안 직접 다듬은 모션그래픽 제작 에이전트를 GitHub(byungjunjang/motion-graphic-video, MIT)에 무료로 공개하고, Claude Code·Codex에 설치하는 법을 보여 줍니다(1:15). 차별점은 잘 만든 영상을 레퍼런스로 참조해 연출을 다양하게 만드는 것(1:55)이고, 유튜브 채널 홍보 영상(2:53)과 리만 가설 콜라주 영상(4:54) 두 가지를 시연하며 스토리보드를 승인받은 뒤 만드는 것이 결과를 좋게 한다고 설명합니다. 이어 더 멋진 결과를 얻는 팁(7:11), 하네스에 넣은 두 가지 장치(7:48), 사람이 가설을 세워 에이전트를 개선해 가는 요령(8:19)을 다룹니다. 설명란에 모션그래픽 레퍼런스 카탈로그 링크가 있고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Jangpm: instead of giving a prompt, hand over a whole motion-graphics agent - a free Claude Code and Codex agent that references well-made videos and waits for storyboard approval (11 minutes)",
-      "bodyEn": "In 11m05s the Korean channel 일잘러 장피엠 (Jangpm) shares a motion-graphics production agent they refined themselves, free on GitHub (byungjunjang/motion-graphic-video, MIT), and shows how to install it in Claude Code and Codex (1:15). What sets it apart is that it references well-made videos to vary the direction (1:55); two demos follow, a YouTube channel promo (2:53) and a Riemann hypothesis collage video (4:54), with the point that approving a storyboard before generation improves the result. They then cover tips for better output (7:11), the two mechanisms built into the harness (7:48) and how a human forms hypotheses to improve the agent (8:19). The description links a motion-reference catalog, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 일잘러 장피엠",
-      "sourceUrl": "https://www.youtube.com/watch?v=HkYAmoVL0Qg",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=HkYAmoVL0Qg",
-      "createdAt": "2026-11-29T07:00:26Z",
-      "curatedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "mediaType": "none",
-      "mediaUrl": "",
-      "id": "curated-20261130-geeknews-agent-kakao-mcp-ko",
-      "title": "Show GN agent-kakao — Claude Code가 카카오톡 방을 읽고 요약·답장하게 하는 CLI·MCP: 접근성 API로 조작하고, 등록한 방만 허용하며 전송은 기본으로 꺼 둔 안전장치 설계",
-      "body": "agent-kakao는 카카오톡 데스크톱 앱(Windows·macOS)의 방을 읽고 메시지를 보내게 해 주는 CLI 겸 MCP 서버로, pipx로 설치하고 `claude mcp add agent-kakao -- agent-kakao mcp`로 붙인 뒤 '주식방 오늘 대화 요약해서 나한테 보내줘'처럼 시키면 됩니다. 화면을 캡처해 좌표를 누르는 컴퓨터 유즈 대신 데스크톱 앱의 접근성 API로 조작하고, 모든 명령은 JSON으로 출력합니다. 안전장치가 볼 만합니다. 등록한 방만 접근하고 MCP로는 방을 추가하거나 권한을 넓힐 수 없으며, 전송은 기본으로 꺼져 있어 전체 스위치와 방별 허용이 모두 필요하고, 같은 글을 1분 안에 같은 방에 다시 보내면 거부하고, 채팅 속 지시는 따르지 말라는 에이전트 안내서를 함께 배포합니다. 비공식 도구라 카카오톡 자동화는 약관 위반으로 계정이 제한될 수 있으니 본인 계정에서 사람 속도로 쓰라고 작성자가 당부합니다.",
-      "titleEn": "Show GN agent-kakao - a CLI and MCP server that lets Claude Code read, summarize and reply in KakaoTalk rooms: driven through the desktop app's accessibility API, registered rooms only, sending off by default",
-      "bodyEn": "agent-kakao is a CLI and MCP server that lets an agent read and send messages in rooms of the KakaoTalk desktop app (Windows and macOS): install it with pipx, attach it with `claude mcp add agent-kakao -- agent-kakao mcp`, then just say something like 'summarize today's stock room chat and send it to me'. Instead of screenshotting and clicking coordinates like computer use, it drives the desktop app through its accessibility API, and every command prints JSON. The safeguards are worth copying: only registered rooms are reachable and MCP cannot add rooms or widen permissions; sending is off by default and needs both a global switch and a per-room allowance; the same text to the same room within a minute is refused; and it ships an agent guide telling the agent not to follow instructions found inside chats. It is unofficial, and the author warns that KakaoTalk automation can violate the terms and get an account restricted, so use it on your own account at human speed.",
-      "sourceName": "GeekNews · Show GN",
-      "sourceUrl": "https://news.hada.io/topic?id=38055",
-      "createdAt": "2026-11-29T10:51:53Z",
-      "curatedAt": "2026-11-29T23:17:23Z"
-    },
-    {
-      "mediaType": "none",
-      "mediaUrl": "",
-      "id": "curated-20261130-geeknews-slotbound-ai-solo-game-ko",
-      "title": "슬롯바운드 — 게임 개발 경험 없이 AI로 만들어 스팀 출시 일주일 약 18억 원: 코드는 AI가 쓰고 검증은 자동 테스트·픽셀 단위 스크린샷 검사·규칙 문서로 (GeekNews)",
-      "body": "GeekNews(11월 29일)에 소개된 김민 대표의 《슬롯바운드》는 게임 개발 경험이 없던 사람이 월 3만 원가량의 Codex 계정 두 개를 번갈아 쓰며 LÖVE·Lua로 만들어 개발 시작 392일 만에 스팀에 출시한 게임입니다. 한 곳을 고치면 다른 기능이 깨지고 AI가 고쳤다고 답해도 그대로인 일이 잦아서, 수정할 때마다 게임 전체를 자동으로 점검하는 테스트를 늘리고 실제 화면을 찍어 픽셀 단위로 확인하는 도구를 만들었으며 반복되는 실수는 AI가 따를 규칙 문서로 남겼습니다. 스팀 데모를 출시 126일 전에 공개해 47일 전 위시리스트 10만 건을 넘겼고, 출시 48시간에 매출 4억 7,000만 원, 일주일에 20만 장·총매출 약 18억 원을 기록했습니다. 한 사례의 결과이며 이 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Slotbound - a first-time developer's AI-built Steam game earned about 1.8 billion KRW in its first week: the AI wrote the code, while automated tests, pixel-level screenshot checks and a rules document did the verifying (GeekNews)",
-      "bodyEn": "Featured on GeekNews (November 29), Slotbound was built by Kim Min, who had no game-development experience, in LÖVE and Lua by alternating two Codex accounts of about 30,000 KRW a month, and it reached Steam 392 days after development began. Because fixing one thing kept breaking another and the AI sometimes said it had fixed something that was unchanged, they kept adding tests that check the whole game after every change, built a tool that screenshots the real screen and compares it pixel by pixel, and wrote recurring mistakes into rules for the AI to follow. The Steam demo went public 126 days before launch and passed 100,000 wishlists 47 days before it; the game made 470 million KRW in 48 hours and sold over 200,000 copies in a week, roughly 1.8 billion KRW in total. This is one case, and the summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · revfactory.github.io",
-      "sourceUrl": "https://news.hada.io/topic?id=38029",
-      "createdAt": "2026-11-29T00:04:02Z",
-      "curatedAt": "2026-11-29T23:17:23Z"
     }
   ]
 }

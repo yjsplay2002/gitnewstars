@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-02T23:14:39Z",
+  "generatedAt": "2026-12-03T23:13:08Z",
   "videos": [
+    {
+      "id": "vid-7e5u-hurd-ai-memory-worklog-agentsmd-ko",
+      "youtubeId": "7e5uTb3jXX0",
+      "category": "tip",
+      "title": "AI가 지난 대화를 전부 기억하게 만드는 법",
+      "titleEn": "How to Make AI Remember All of Your Past Conversations",
+      "descKo": "챗봇 메모리·지난 대화 검색의 한계를 확인하고, 코딩 에이전트의 로컬 대화 기록을 터미널로 탐색하며 메모리 대신 '업무일지'와 AGENTS.md로 맥락을 잇고 매일 자동화하는 방법 (12분, 설명란·챕터 기준).",
+      "descEn": "Checks the limits of chatbot memory and past-chat search, then shows how to search a coding agent's local chat logs from the terminal and carry context with a 'work journal' and AGENTS.md updated daily instead of memory (12 minutes, Korean; summarized from the description and chapters).",
+      "channel": "허드의 AI딸깍",
+      "publishedAt": "2026-12-02T23:51:46Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "vid-asvl-codegganeun-codex-agent-internals-ko",
+      "youtubeId": "AsvlDbocZVE",
+      "category": "lecture",
+      "title": "코딩 에이전트 작동 원리 완전 해부, Codex AI는 어떻게 코딩을 잘 할 수 있었을까?",
+      "titleEn": "Dissecting How a Coding Agent Works: How Does Codex Code So Well?",
+      "descKo": "소스가 공개된 Codex를 뜯어 AI가 컴퓨터에 일을 시키는 법, 쪽지가 오가고 멈추는 때, 코드를 읽고 고치는 도구, 위험한 명령 차단, 너무 길어진 대화 처리까지 여섯 질문으로 따라가기 (29분, 설명란·챕터 기준).",
+      "descEn": "Reads the open-source Codex through six questions - how the AI tells the computer what to do, when messages pass and stop, the tools that read and edit code, blocking dangerous commands and handling an over-long conversation (29 minutes, Korean; summarized from the description and chapters).",
+      "channel": "코드깎는노인",
+      "publishedAt": "2026-12-03T08:55:36Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "vid-kbqm-mildcode-done-criteria-claude-code-ko",
+      "youtubeId": "KBqmfGGMcQk",
+      "category": "tip",
+      "title": "AI가 내 의도를 완벽하게 파악하는 단 한가지 기술 | 클로드 코드 완료 기준",
+      "titleEn": "The One Technique That Makes AI Understand Your Intent | Claude Code Done Criteria",
+      "descKo": "만들기 전에 클로드 코드에게 질문을 받으며 완료 기준을 채우고, 그 기준을 테스트로 남겨 새 대화에서도 이어 가고 맞지 않으면 커밋이 거부되게 하는 방법 (13분, 설명란·챕터 기준, 설명란에 강의 안내 포함).",
+      "descEn": "Fill in 'done criteria' by letting Claude Code interview you before it builds, keep them as tests so they carry into new conversations, and reject commits that do not meet them (13 minutes, Korean; summarized from the description and chapters; the description links a course).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-12-03T11:06:58Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "vid-suql-aimilkit-harness-mcp-skills-ko",
+      "youtubeId": "sUqLhdyivj8",
+      "category": "lecture",
+      "title": "AI한테 일 시키려면 이 3개는 달아야 합니다 | 하네스·MCP·스킬 20분 정리 (비개발자용)",
+      "titleEn": "You Need to Attach These 3 Things to Make AI Work | Harness, MCP and Skills in 20 Minutes (for Non-Developers)",
+      "descKo": "같은 클로드에 같은 부탁을 해도 폴더 접근 여부에 따라 결과가 갈리는 사례로 하네스·MCP(무료 계정 캘린더 연결 실습)·스킬(SKILL.md)의 역할을 풀고 뭐부터 하면 되는지 정리 (20분, 설명란·챕터 기준).",
+      "descEn": "Uses the same request to Claude giving different results depending on folder access to explain what a harness, MCP (with a calendar hands-on on a free account) and skills (SKILL.md) each do and where to start (20 minutes, Korean; summarized from the description and chapters).",
+      "channel": "AI 밀키트",
+      "publishedAt": "2026-12-02T06:48:31Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "vid-nd5s-yunjadong-no-magic-prompt-claude-code-ko",
+      "youtubeId": "Nd5SDjt8iJA",
+      "category": "tip",
+      "title": "마법의 프롬프트는 없다, 클로드 코드가 말을 알아듣게 하는 법",
+      "titleEn": "There Is No Magic Prompt: How to Make Claude Code Understand You",
+      "descKo": "1년 동안 매일 클로드에게 일을 시키며 쓴 방법: 길게 말하기, '다양한 관점' 다섯 글자, 바로 만들게 하지 않고 질문부터 받기, 지침은 말로 남기기, 예쁜 쓰레기 대신 돈 되는 것을 만드는 순서 (13분, 설명란·챕터 기준).",
+      "descEn": "Methods used daily for a year to direct Claude: speak at length, the five-character 'diverse perspectives' trick, take questions before building, leave instructions in words, and an order of work that produces something valuable rather than pretty junk (13 minutes, Korean; summarized from the description and chapters).",
+      "channel": "윤자동",
+      "publishedAt": "2026-11-30T10:00:27Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
+    {
+      "id": "vid-q2ey-bytegrad-ai-software-factory-port",
+      "youtubeId": "q_2Ey-gZEYI",
+      "category": "usecase",
+      "title": "시니어 엔지니어는 AI 소프트웨어 공장을 이렇게 만든다",
+      "titleEn": "How Senior Engineers Build An AI Software Factory",
+      "descKo": "Port의 Context Lake·저장소 기록과 티켓 워크플로로 실제 버그 티켓을 GitHub Actions의 Claude Code가 초안 PR로 고치고 사람이 리뷰·테스트하는 흐름 시연 (13분, 설명란·챕터 기준, Port 후원 영상).",
+      "descEn": "Demonstrates a ticket workflow with Port's Context Lake and repository records in which Claude Code in GitHub Actions turns a real bug ticket into a draft PR that a human reviews and tests (13 minutes; summarized from the description and chapters; sponsored by Port).",
+      "channel": "ByteGrad",
+      "publishedAt": "2026-12-02T07:56:28Z",
+      "addedAt": "2026-12-03T23:13:08Z"
+    },
     {
       "id": "vid-kwlb-outskill-claude-code-5-rules",
       "youtubeId": "KwlbUcj6Gic",
@@ -74,18 +146,6 @@
       "addedAt": "2026-12-02T23:14:39Z"
     },
     {
-      "id": "vid-svgr-stanford-cs329z-agent-safety-prompt-injection",
-      "youtubeId": "svGRZtwuUs4",
-      "category": "lecture",
-      "title": "AI 에이전트 안전: 프롬프트 인젝션과 가드레일 — Stanford CS329Z 14강",
-      "titleEn": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
-      "descKo": "간접 프롬프트 인젝션, 도구 모델과 읽기 모델을 나누는 이중 LLM 패턴, 샌드박스·권한 모델·출력 가드레일, 사람 확인의 한계 (1시간 17분, 설명란 기준).",
-      "descEn": "Indirect prompt injection, the dual-LLM pattern, sandboxes, permission models, output guardrails and where human-in-the-loop breaks down (1h17m; summarized from the description).",
-      "channel": "Stanford Online",
-      "publishedAt": "2026-12-01T16:00:33Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
       "id": "vid-ackg-codegganeun-herdr-agent-terminal-ko",
       "youtubeId": "ackg54pES1E",
       "category": "usecase",
@@ -110,30 +170,6 @@
       "addedAt": "2026-12-01T23:16:23Z"
     },
     {
-      "id": "vid-kugr-codesistency-senior-engineers-build-ai-agents",
-      "youtubeId": "kuGrQJUKnY8",
-      "category": "lecture",
-      "title": "시니어 엔지니어는 AI 에이전트를 이렇게 만든다 — 풀 가이드 (1시간 44분)",
-      "titleEn": "How Senior Engineers Build AI Agents - Full Guide",
-      "descKo": "플랜 모드로 계획하고 AI 쇼핑 에이전트를 만들어 Browserbase·Stagehand 브라우저 자동화, Clerk 인증, Convex, Stripe 요금제, Sentry, Vercel 배포까지 이어 가는 따라 하기 강의 (설명란 기준).",
-      "descEn": "A follow-along build: plan with Plan Mode, then make an AI shopping agent with Browserbase and Stagehand browser automation, Clerk auth, Convex, Stripe plans, Sentry and a Vercel deploy (1h44m; summarized from the description).",
-      "channel": "Codesistency",
-      "publishedAt": "2026-11-30T14:29:30Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "vid-c2ie-toeai-claude-web-design-names-ko",
-      "youtubeId": "c2iJeicd8hA",
-      "category": "tip",
-      "title": "클로드 바이브코딩 디자인, 「고급스럽게 해 줘」 하지 마세요! 이렇게 말하면 웹페이지가 확 달라집니다",
-      "titleEn": "Claude Vibe-Coding Design: Don't Say 'Make It Premium' - Say This and the Web Page Changes Completely",
-      "descKo": "'고급스럽게' 같은 느낌 말을 디자이너 용어로 바꿔 말하기, 첫 판 틀 5줄, 마지막 점검 9줄과 디자인 이름 사전 210개 (설명란 기준, 사전은 메일 신청).",
-      "descEn": "Translate vague feelings like 'premium' into designer terms, with a five-line first-draft frame, a nine-line final check and a 210-entry design-name dictionary (Korean; summarized from the description; the dictionary is requested by email).",
-      "channel": "퇴사한아빠",
-      "publishedAt": "2026-11-30T08:30:05Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
       "id": "vid-ia6t-csdojo-agent-orchestration-patterns",
       "youtubeId": "IA6tr2Vq-3s",
       "category": "tip",
@@ -143,42 +179,6 @@
       "descEn": "Seven multi-agent coding patterns - builder/verifier split, parallel lanes, best of N, a council of models, specialist reviewers, verbatim instructions and a super-team loop - plus a flowchart for choosing (14 minutes; summarized from the chapters).",
       "channel": "CS Dojo",
       "publishedAt": "2026-11-30T14:30:23Z",
-      "addedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "vid-1wpu-erictech-1000-hours-claude-code-15-lessons",
-      "youtubeId": "1WPump3Eob8",
-      "category": "tip",
-      "title": "클로드 코드 1,000시간에서 얻은 15가지 교훈",
-      "titleEn": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
-      "descKo": "믿을 만한 결과물·덜 시키기·컨텍스트 지키기·팀처럼 굴리기·학습시키기 5부: 간단한 평가, 스스로 검증, MCP·스킬 가볍게, 인수인계 메모로 새로 시작, /btw, 서브에이전트 병렬, 짧은 CLAUDE.md (설명란 기준).",
-      "descEn": "Fifteen tips in five parts - trustworthy output, prompting less, protecting context, running Claude like a team, and making it learn: a simple eval, self-checks, lean MCP and skills, fresh starts with a handoff note, /btw, parallel sub-agents and a short CLAUDE.md (summarized from the description).",
-      "channel": "Eric Tech",
-      "publishedAt": "2026-11-30T16:42:09Z",
-      "addedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "vid-hkya-jangpm-motion-graphic-agent-ko",
-      "youtubeId": "HkYAmoVL0Qg",
-      "category": "usecase",
-      "title": "남들은 프롬프트 줄 때, 저는 모션그래픽 에이전트를 통째로 드립니다",
-      "titleEn": "While Others Share Prompts, I Hand Over a Whole Motion-Graphics Agent (Claude Code / Codex)",
-      "descKo": "잘 만든 영상을 레퍼런스로 참조하고 스토리보드 승인 뒤 만드는 모션그래픽 에이전트를 Claude Code·Codex에 설치해 홍보 영상·리만 가설 콜라주 영상으로 시연 (설명란·챕터 기준).",
-      "descEn": "Installing a free motion-graphics agent in Claude Code and Codex that references well-made videos and waits for storyboard approval, demoed on a channel promo and a Riemann hypothesis collage (Korean; summarized from the description and chapters).",
-      "channel": "일잘러 장피엠",
-      "publishedAt": "2026-11-29T07:00:26Z",
-      "addedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "vid-7est-jibaek-agent-commands-models-ko",
-      "youtubeId": "7eStvNK_l_E",
-      "category": "lecture",
-      "title": "AI 에이전트 사용법 총정리 — 클로드 코드·코덱스, 모델부터 명령까지 한 번에",
-      "titleEn": "AI Agent Usage in One Video - Claude Code and Codex, from Models to Commands",
-      "descKo": "스케줄·루프·스킬·메모리·컴팩트 같은 에이전트 명령 10가지를 일상 비유로 풀고, 일에 맞는 모델 고르기와 5시간·주간 사용 한도까지 한 번에 (20분, 설명란·챕터 기준).",
-      "descEn": "Ten agent commands such as schedules, loops, skills, memory and compaction explained with everyday analogies, plus choosing a model for the job and the 5-hour and weekly usage limits (20 minutes, Korean; summarized from the description and chapters).",
-      "channel": "외부강사 김지백 (모두의 AI 교육)",
-      "publishedAt": "2026-11-29T12:00:00Z",
       "addedAt": "2026-11-30T23:18:44Z"
     }
   ]
