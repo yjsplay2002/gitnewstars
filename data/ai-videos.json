@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-03T23:13:08Z",
+  "generatedAt": "2026-12-04T23:10:01Z",
   "videos": [
+    {
+      "id": "vid-lykk-makerevan-cognitive-surrender-ko",
+      "youtubeId": "lyKkF1N8r4I",
+      "category": "tip",
+      "title": "클로드 코드가 \"다 됐습니다\" 하면 그냥 승인하시는 분 (1,191만 뷰 글 해설)",
+      "titleEn": "If You Just Approve Whenever Claude Code Says \"Done\" (Breaking Down the 11.91M-View Post)",
+      "descKo": "테스트 16개가 전부 통과했는데도 없던 배송비가 붙는 사례로 시작해 맡김·의존·항복 3단계, 결과를 받아들이기 전에 던질 질문 6개, 600줄 PR 퀴즈를 풀어 줌 (13분, 설명란·챕터 기준).",
+      "descEn": "Starts from a case where all 16 tests pass yet an unspecified shipping fee appears, then covers three stages (delegate, depend, surrender), six questions before accepting results and a quiz on a 600-line PR (13 minutes, Korean; summarized from the description and chapters).",
+      "channel": "메이커 에반 | Maker Evan",
+      "publishedAt": "2026-12-03T03:03:42Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "vid-tah8-makerevan-design-system-ai-smell-ko",
+      "youtubeId": "tah83BblNJU",
+      "category": "usecase",
+      "title": "바이브코딩 하는데 디자인에서 AI 냄새 나시는 분 (당근·원티드 디자인 시스템으로 지우는 법)",
+      "titleEn": "Vibe Coding but the Design Smells Like AI? Erase It with the Daangn and Wanted Design Systems",
+      "descKo": "같은 예약 앱을 시스템 없이·원티드 Montage·당근 SEED로 만들어 비교하고, 규칙 파일·진짜 사진·화면 캡처·콕 집어 말하기 4단계로 AI 냄새를 지우는 실험 (11분, 설명란·챕터 기준).",
+      "descEn": "Builds the same booking app with no design system, Wanted Montage and Daangn SEED, then removes the AI look in four steps - rules file, real photos, screenshots and pointing at specifics (11 minutes, Korean; summarized from the description and chapters).",
+      "channel": "메이커 에반 | Maker Evan",
+      "publishedAt": "2026-12-03T23:40:05Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "vid-r6or-directorsai-obsidian-second-brain-ko",
+      "youtubeId": "r6orGD-ptOA",
+      "category": "usecase",
+      "title": "옵시디언 세컨브레인 세팅, AI에게 기억 주는 법 (클로드·코덱스·안티그래비티)",
+      "titleEn": "Setting Up an Obsidian Second Brain: How to Give AI a Memory (Claude, Codex, Antigravity)",
+      "descKo": "클로드·코덱스·안티그래비티가 매일 밤 일지를 옵시디언 폴더 하나에 쓰고 아침에 읽어 고치게 하는 세컨브레인의 첫 세팅, 폴더 구조, 인박스·아웃박스 운영 (11분, 설명란·챕터 기준, 자체 서비스 홍보 포함).",
+      "descEn": "Shows how Claude, Codex and Antigravity write a nightly log to one Obsidian folder and read it each morning: first setup, folder structure and an inbox/outbox flow (11 minutes, Korean; summarized from the description and chapters; includes promotion of the channel's own products).",
+      "channel": "디렉터스AI",
+      "publishedAt": "2026-12-04T12:30:28Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "vid-tdpf-aicodeking-pocock-skills-engineering-system",
+      "youtubeId": "Tdpf7fKePpo",
+      "category": "tip",
+      "title": "Claude Code를 엔지니어링 시스템으로 바꾸는 스킬 6가지",
+      "titleEn": "WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM",
+      "descKo": "Matt Pocock 스킬 저장소(11월 27일 기준)를 plugins·npx skills로 설치해 wayfinder·to-tickets로 일을 세로 조각으로 쪼개고, implement-spec이 티켓마다 워크트리와 새 서브에이전트로 구현·리뷰하게 하는 흐름 (8분, 설명란 기준).",
+      "descEn": "Walks through Matt Pocock's skills repo (November 27 snapshot): install via plugins or npx skills, split work into vertical slices with wayfinder and to-tickets, and let implement-spec run each ticket in its own worktree with fresh subagents and a review (8 minutes; summarized from the description).",
+      "channel": "AICodeKing",
+      "publishedAt": "2026-12-04T09:15:19Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "vid-lqgv-leonvanzyl-claude-code-ship-real-app",
+      "youtubeId": "LqgvLRF5O4k",
+      "category": "lecture",
+      "title": "클로드 코드, 이렇게 쓰기 시작하세요 — Git·PR·CI·Vercel로 진짜 앱 배포까지",
+      "titleEn": "You Need to Start Using Claude Code Like This",
+      "descKo": "시크릿 산타 앱(DB·구글 로그인)을 Git 브랜치·GitHub 이슈와 PR·테스트 CI·Vercel 배포로 만들고 AGENTS.md·VISION.md, 보안 리뷰, 소프트웨어 팩토리 넘기기까지 (48분, 설명란·챕터 기준, 스폰서·강의 홍보 포함).",
+      "descEn": "Builds a Secret Santa app with a database and Google sign-in using Git branches, GitHub issues and PRs, tests as CI checks and Vercel deploys, plus AGENTS.md and VISION.md, a security review and a software-factory handoff (48 minutes; summarized from the description and chapters; includes a sponsor segment and course promotion).",
+      "channel": "Leon van Zyl",
+      "publishedAt": "2026-12-04T12:00:14Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "vid-givf-rain-claude-13min-essentials-ko",
+      "youtubeId": "GIVf8SyXi8I",
+      "category": "lecture",
+      "title": "클로드 제대로 쓰는 법, 이 영상 13분으로 끝내세요",
+      "titleEn": "How to Use Claude Properly: Finish It in This 13-Minute Video",
+      "descKo": "채팅과 클로드 코드의 차이, SOP·최종 목표 지시, CLAUDE.md는 목차로, 플랜 모드, 목표 프롬프트 5요소, skill-creator로 스킬 만들기와 재귀적 개선으로 수정 요청 80곳을 8곳으로 (13분, 설명란·챕터 기준, 유료 강의 링크 포함).",
+      "descEn": "Chat versus Claude Code, SOP versus end-goal instructions, CLAUDE.md as a table of contents, plan mode, five goal-prompt elements, building skills with skill-creator and recursive improvement that cut revision requests from 80+ places to 8 (13 minutes, Korean; summarized from the description and chapters; links a paid course).",
+      "channel": "레인 | AI 바이브코딩",
+      "publishedAt": "2026-12-03T08:15:17Z",
+      "addedAt": "2026-12-04T23:10:01Z"
+    },
     {
       "id": "vid-7e5u-hurd-ai-memory-worklog-agentsmd-ko",
       "youtubeId": "7e5uTb3jXX0",
@@ -47,18 +119,6 @@
       "descEn": "Uses the same request to Claude giving different results depending on folder access to explain what a harness, MCP (with a calendar hands-on on a free account) and skills (SKILL.md) each do and where to start (20 minutes, Korean; summarized from the description and chapters).",
       "channel": "AI 밀키트",
       "publishedAt": "2026-12-02T06:48:31Z",
-      "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
-      "id": "vid-nd5s-yunjadong-no-magic-prompt-claude-code-ko",
-      "youtubeId": "Nd5SDjt8iJA",
-      "category": "tip",
-      "title": "마법의 프롬프트는 없다, 클로드 코드가 말을 알아듣게 하는 법",
-      "titleEn": "There Is No Magic Prompt: How to Make Claude Code Understand You",
-      "descKo": "1년 동안 매일 클로드에게 일을 시키며 쓴 방법: 길게 말하기, '다양한 관점' 다섯 글자, 바로 만들게 하지 않고 질문부터 받기, 지침은 말로 남기기, 예쁜 쓰레기 대신 돈 되는 것을 만드는 순서 (13분, 설명란·챕터 기준).",
-      "descEn": "Methods used daily for a year to direct Claude: speak at length, the five-character 'diverse perspectives' trick, take questions before building, leave instructions in words, and an order of work that produces something valuable rather than pretty junk (13 minutes, Korean; summarized from the description and chapters).",
-      "channel": "윤자동",
-      "publishedAt": "2026-11-30T10:00:27Z",
       "addedAt": "2026-12-03T23:13:08Z"
     },
     {
@@ -120,66 +180,6 @@
       "channel": "지투지 - 지식에서 지혜로",
       "publishedAt": "2026-12-02T06:00:18Z",
       "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-vsim-uicollective-design-agents-claude-code",
-      "youtubeId": "VsIM11iPErQ",
-      "category": "usecase",
-      "title": "프롬프트 그만 쓰고 Claude Code로 디자인 에이전트를 만드세요",
-      "titleEn": "Stop Prompting. Build Design Agents in Claude Code Instead",
-      "descKo": "UX·UI·디자인 시스템·QA 역할의 Claude Code 서브에이전트를 만들고 실제 제품 디자인 프로젝트에서 조율하는 따라 하기 튜토리얼 (19분, 설명란 기준, Anthropic 후원 영상).",
-      "descEn": "A hands-on tutorial on setting up Claude Code subagents with specialized roles for UX, UI, design systems and QA and coordinating them on a real product design project (19 minutes; summarized from the description; sponsored by Anthropic).",
-      "channel": "UI Collective",
-      "publishedAt": "2026-12-01T14:11:48Z",
-      "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-egv6-woowahan-baemin-agent-deterministic-ko",
-      "youtubeId": "EGv665g_K0w",
-      "category": "usecase",
-      "title": "확률적 모델 위에 결정적 시스템: 배민 에이전트 개발기 (우아콘 2026)",
-      "titleEn": "A Deterministic System on a Probabilistic Model: Building the Baemin Agent (WoowaCon 2026)",
-      "descKo": "배달의민족 대화형 검색 에이전트를 만들며 겪은 시행착오: 모델·아키텍처 선택 기준, 워크플로와 자바 핸들러로 한 결정론적 설계, LLM-as-a-Judge와 사용자 피드백 품질 관리 (35분, 세션 설명 기준).",
-      "descEn": "Lessons from building Baemin's conversational search agent: how to choose models and architecture, deterministic design with workflows and Java handlers, and quality control with LLM-as-a-Judge and user feedback (35 minutes, Korean; summarized from the session description).",
-      "channel": "우아한테크",
-      "publishedAt": "2026-12-01T07:00:29Z",
-      "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-ackg-codegganeun-herdr-agent-terminal-ko",
-      "youtubeId": "ackg54pES1E",
-      "category": "usecase",
-      "title": "바이브코딩하면서 이거 아직도 안 쓰세요? 남들은 다 쓰는 필수 도구 herdr",
-      "titleEn": "Still Not Using This While Vibe Coding? The Must-Have Tool Everyone Else Uses: herdr",
-      "descKo": "에이전트 여러 개를 돌릴 때 누가 나를 기다리는지 점 색깔로 확인하고, 화면을 나눠 관리하며, 터미널을 닫아도 작업을 이어 가는 무료 오픈소스 도구 설치부터 사용법까지 (17분, 설명란·챕터 기준).",
-      "descEn": "Install and use a free open-source terminal tool that shows by dot color which of several agents is waiting for you, splits the screen and keeps jobs running after the terminal is closed (17 minutes, Korean; summarized from the description and chapters).",
-      "channel": "코드깎는노인",
-      "publishedAt": "2026-12-01T12:35:08Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "vid-xjfk-jibaek-agent-brief-five-slots-ko",
-      "youtubeId": "xjFkdFPqQpA",
-      "category": "lecture",
-      "title": "AI 에이전트에게 일 시키는 법, 딱 5가지만 기억하세요",
-      "titleEn": "How to Assign Work to an AI Agent: Just Remember These 5 Things",
-      "descKo": "AI는 빈칸을 그럴듯하게 지어내니 내가 먼저 채우고, 의뢰서를 역할·상황·요청·형식·조건 5칸으로 쓰는 직원 교육 현장 강의 (17분, 설명란·챕터 기준).",
-      "descEn": "An on-site employee training lecture: AI invents whatever blank you leave, so fill it first and write the brief in five slots - role, situation, request, format, conditions (17 minutes, Korean; summarized from the description and chapters).",
-      "channel": "외부강사 김지백 (모두의 AI 교육)",
-      "publishedAt": "2026-12-01T12:00:35Z",
-      "addedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "vid-ia6t-csdojo-agent-orchestration-patterns",
-      "youtubeId": "IA6tr2Vq-3s",
-      "category": "tip",
-      "title": "연구로 뒷받침된 에이전트 오케스트레이션 패턴 7가지",
-      "titleEn": "7 agent orchestration patterns backed by research",
-      "descKo": "빌더·검증자 분리, 병렬 작업 칸 나누기, Best of N, 모델 위원회, 전문 리뷰어 팀, 지시 그대로 전달, 슈퍼 팀 루프 7가지와 패턴 고르는 순서도 (14분, 설명란 챕터 기준).",
-      "descEn": "Seven multi-agent coding patterns - builder/verifier split, parallel lanes, best of N, a council of models, specialist reviewers, verbatim instructions and a super-team loop - plus a flowchart for choosing (14 minutes; summarized from the chapters).",
-      "channel": "CS Dojo",
-      "publishedAt": "2026-11-30T14:30:23Z",
-      "addedAt": "2026-11-30T23:18:44Z"
     }
   ]
 }

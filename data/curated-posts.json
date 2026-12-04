@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-03T23:13:08Z",
+  "generatedAt": "2026-12-04T23:10:01Z",
   "posts": [
+    {
+      "id": "curated-20261205-yt-makerevan-cognitive-surrender-ko",
+      "title": "메이커 에반: 클로드 코드가 '다 됐습니다' 하면 그냥 승인하시나요 — 테스트 16개가 전부 통과해도 없던 배송비 3,000원이 붙는 이유, 받아들이기 전에 던질 질문 6개와 600줄 PR 퀴즈 (13분)",
+      "body": "메이커 에반이 12분 59초 동안 Addy Osmani의 X 글 「Critical thinking when agents do the work」(12월 초 기준 조회수 1,191만)를 풀어 줍니다. 클로드 코드에게 장바구니 결제 함수를 시키자 37초 만에 테스트 16개가 모두 통과했지만 5만 원짜리에 쿠폰을 쓰면 정한 적 없는 배송비 3,000원이 붙는 사례로 시작해, 맡김·의존·항복 3단계(1:59)를 나누고 결과를 받아들이기 전에 던질 질문 6개(4:49)와 '초록불이 증명한 것과 증명하지 않은 것'(5:42)을 짚습니다. 600줄짜리 PR과 퀴즈를 다루는 대목(7:19)과 '오늘부터 두 줄'(12:05)로 마무리하니, 에이전트가 낸 PR을 승인하기 전의 점검 습관으로 가져가기 좋습니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Maker Evan: do you just approve when Claude Code says 'done' - why all 16 tests can pass and still add a 3,000 KRW shipping fee nobody specified, six questions before accepting and a quiz on a 600-line PR (13 minutes)",
+      "bodyEn": "In 12m59s Maker Evan unpacks Addy Osmani's X article 'Critical thinking when agents do the work' (11.91 million views as of early December). It opens with a cart-checkout function Claude Code wrote in 37 seconds with all 16 tests passing, yet a coupon on a 50,000 KRW item adds a 3,000 KRW shipping fee nobody specified; it then separates three stages, delegating, depending and surrendering (1:59), and covers six questions to ask before accepting a result (4:49) and what a green test run does and does not prove (5:42). It ends with a section on a 600-line PR and a quiz (7:19) and a closing 'two lines from today' (12:05), which makes it a handy pre-approval checklist for agent-written PRs. This summary follows the description and chapters.",
+      "sourceName": "YouTube · 메이커 에반 | Maker Evan",
+      "sourceUrl": "https://www.youtube.com/watch?v=lyKkF1N8r4I",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=lyKkF1N8r4I",
+      "createdAt": "2026-12-03T03:03:42Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-yt-makerevan-design-system-ai-smell-ko",
+      "title": "메이커 에반: 바이브코딩 화면에서 AI 냄새 지우는 법 — '세련되게' 한 줄이 서로 다른 서비스 4개를 똑같이 만든다, 당근 SEED·원티드 Montage 디자인 시스템과 규칙 파일·진짜 사진·화면 캡처·콕 집어 말하기 4단계 (11분)",
+      "body": "메이커 에반이 11분 18초 동안 '세련되고 현대적으로 만들어 줘' 한 줄로 서로 다른 서비스 4개를 시켰더니 크림색 배경·초록 버튼·기울어진 제목이 똑같이 나왔고 이용자 12,000명이라는 숫자도 2곳에서 지어냈다는 실험을 보여 줍니다. 같은 예약 앱을 디자인 시스템 없이, 원티드 Montage(MIT)로, 당근 SEED(Apache-2.0)로 만들어 화면 7장에 쓰인 색과 글자 크기를 세어 비교했는데, 설치만 하면 오히려 화면이 깨졌다고 합니다(5:56). 냄새를 지우는 순서는 규칙 파일(AGENTS.md·CLAUDE.md)·진짜 사진·화면 캡처·콕 집어 말하기 4가지(6:34)이고, 디자인 시스템 없이 규칙 파일만 준 반대 결과도 보여 주며 규칙 파일 전문은 고정 댓글에 있습니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Maker Evan: erasing the AI smell from vibe-coded screens - one 'make it modern' line made four different services look identical; Daangn SEED and Wanted Montage design systems plus a rules file, real photos, screenshots and pointing at specifics (11 minutes)",
+      "bodyEn": "In 11m18s Maker Evan shows an experiment where the single line 'make it sleek and modern' given to four different services produced the same cream background, green button and tilted headline, and invented a '12,000 users' figure in two of them. He built the same booking app with no design system, with Wanted Montage (MIT) and with Daangn SEED (Apache-2.0) and counted the colors and font sizes across seven screens; just installing a system actually broke the screens (5:56). The four-step fix is a rules file (AGENTS.md or CLAUDE.md), real photos, screenshots and pointing at specifics (6:34), and he also shows the opposite result of giving only a rules file with no design system; the full rules file is in the pinned comment. This summary follows the description and chapters.",
+      "sourceName": "YouTube · 메이커 에반 | Maker Evan",
+      "sourceUrl": "https://www.youtube.com/watch?v=tah83BblNJU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=tah83BblNJU",
+      "createdAt": "2026-12-03T23:40:05Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-yt-directorsai-obsidian-second-brain-ko",
+      "title": "디렉터스AI: 창을 닫으면 잊는 AI에게 기억 만들어 주기 — 옵시디언 세컨브레인 하나에 클로드·코덱스·안티그래비티가 매일 밤 일지를 쓰고 아침에 읽어 오답 노트를 고치는 구조 (11분)",
+      "body": "디렉터스AI가 10분 49초 동안 클로드·코덱스·안티그래비티가 매일 밤 12시쯤 그날 한 일을 옵시디언 폴더 하나에 기록하고 아침에는 어제 기록을 읽어 인사이트와 오답 노트를 고치게 한 세컨브레인 운영을 보여 줍니다. 노트 약 4만 2천 개가 쌓인 볼트의 첫 세팅(옵시디언·웹 클리퍼, 1:09)과 폴더 구조 나누기(2:11), 과거 기록·사진 넣기(3:40), 밤 일지와 아침 정리(5:25), 인박스·아웃박스로 일을 주고받는 방식을 차례로 짚고 주의점과 옵시디언을 고른 이유(8:27)도 설명합니다. 앞서 소개한 업무일지+AGENTS.md 방식과 같은 맥락이라 두 영상을 비교해 내 기억 폴더를 설계해 볼 만합니다. 설명란에 자체 서비스·전자책 링크가 있고, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "DirectorsAI: giving memory to an AI that forgets when you close the window - Claude, Codex and Antigravity write a nightly log into one Obsidian second brain and read it each morning to fix their wrong-answer notes (11 minutes)",
+      "bodyEn": "In 10m49s DirectorsAI shows a second brain where Claude, Codex and Antigravity each log what they did into one Obsidian folder around midnight every night and, in the morning, read yesterday's records to refine their insights and wrong-answer notes. It walks through the first setup of a vault holding about 42,000 notes (Obsidian and Web Clipper, 1:09), splitting the folder structure (2:11), importing past records and photos (3:40), the nightly log and morning cleanup (5:25) and passing work back and forth through an inbox and outbox, plus cautions and why Obsidian was chosen (8:27). It follows the same idea as the work-journal plus AGENTS.md approach covered earlier, so comparing the two helps you design your own memory folder. The description links the channel's own service and ebook; this summary follows the description and chapters.",
+      "sourceName": "YouTube · 디렉터스AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=r6orGD-ptOA",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=r6orGD-ptOA",
+      "createdAt": "2026-12-04T12:30:28Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-geeknews-yegge-software-factory-human-bottleneck-ko",
+      "title": "스티브 예게: 1년간 시행착오 끝에 내 소프트웨어 공장이 돌아간다 — 공장을 여섯 번째로 다시 만들고 Claude 계정을 22개에서 11개로 줄였더니 남은 병목은 에이전트가 아니라 사람의 주의력 (GeekNews)",
+      "body": "GeekNews(12월 3일)에 소개된 Steve Yegge의 글은 Gas Town 출시 이후 매일 운영한 소프트웨어 공장을 앞선 다섯 개를 폐기하고 여섯 번째로 다시 만들었으며 지금까지 5,000억 토큰 이상을 썼다고 합니다. 가동하는 Claude 계정(Ultra 탱크)을 22개에서 11개로 줄이고도 처리량은 늘었지만, 구현이 빨라지자 사람의 판단과 승인을 기다리는 작업 항목만 수백 개 남았고 하루에 처리할 수 있는 건 약 20개라 새 일이 없어도 해소에 6주가 걸린다고 합니다. 기다리는 일은 직접 조작·안목에 따른 판단·되돌리기 어려운 행동의 승인으로 나뉘고, 필자는 공장 인프라가 모델이 좋아질수록 사라질 임시 발판이라고 봅니다. 에이전트를 늘리기 전에 내 승인 대기열이 어디서 막히는지 먼저 세어 보라는 시사점이 있으며, 한 사람의 운영 사례이고 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Steve Yegge: after a year of trial and error my software factory finally runs smoothly - rebuilt a sixth time with Claude accounts cut from 22 to 11, the remaining bottleneck is human attention, not the agents (GeekNews)",
+      "bodyEn": "Steve Yegge's post, featured on GeekNews (December 3), says he has run his software factory daily since launching Gas Town, scrapped the first five versions, rebuilt it a sixth time and burned more than 500 billion tokens. Cutting active Claude accounts (Ultra tanks) from 22 to 11 still raised throughput, but once implementation got fast, hundreds of work items were left waiting for human judgment or approval; he can clear about 20 a day, so even with no new work it would take roughly six weeks. The waiting items split into hands-on operations, judgment calls on taste and approvals for hard-to-undo actions, and he sees factory infrastructure as a temporary scaffold that fades as models improve. The takeaway is to count where your own approval queue stalls before adding more agents; it is one person's operation and this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · Steve Yegge (X)",
+      "sourceUrl": "https://news.hada.io/topic?id=38300",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-03T09:35:14Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-hn-drawsolve-five-months-building-with-ai",
+      "title": "5개월 동안 AI로 30만 줄을 만들며 얻은 교훈 — 에이전트는 쉬운 일을 없애고 어려운 결정만 남기며, 규칙으로 못 박지 않으면 같은 함수를 여러 곳에 만든다, 새 모델이 나오자 89단계 파이프라인이 15단계로 (Hacker News 828점)",
+      "body": "빅테크 제품 디자인 엔지니어였던 필자가 4월에 퇴사해 6월부터 코딩 에이전트로 엔지니어링 계산기 DrawSolve를 만든 5개월을 정리했습니다(Hacker News 12월 4일, 828점). 30만 줄이 넘는 코드와 제품의 4분의 3 크기인 테스트로 1,000회 넘는 세션을 돌리며, 에이전트가 배관 작업을 없애고 아키텍처 결정만 남겨 이렇게 오래 깊이 생각한 적이 없다고 합니다. 엄격한 제약이 없으면 비슷한 함수를 곳곳에 만들어서 결정마다 문서화하고 강제하는 체계를 따로 만들었고, 버그를 고치려 복잡도를 쌓는 에이전트를 근본 원인으로 되돌려야 했습니다. 출시 2주째 Fable 5.2가 나오자 5개월 동안 벤치마크해 짠 89단계 파이프라인이 15단계로 줄고 코드는 약 10만 줄 덜어졌다고 하니, 내 스캐폴딩이 새 모델에도 필요한지 주기적으로 점검할 근거가 됩니다. 한 사람의 경험담이며 수치는 필자 기준입니다.",
+      "titleEn": "What 5 months and 300,000 lines of building with AI taught me - agents remove the easy work and leave the hard decisions, duplicate functions pile up without hard constraints, and a new model cut an 89-step pipeline to 15 (Hacker News, 828 points)",
+      "bodyEn": "A former big-tech product design engineer who quit in April and started coding in June recounts five months building the engineering calculator DrawSolve with coding agents (Hacker News, December 4, 828 points). Across 300,000+ lines of code, a test suite three quarters the size of the product and more than a thousand sessions, the author says agents removed the plumbing and left only architectural decisions, so they have never thought so hard for so long. Without rigid constraints the agents built similar functions in several places, so they had to build systems that document and enforce every decision, and every day they had to steer an agent that piled on complexity to fix a bug back to the root cause. When Fable 5.2 landed in the second week after launch, the 89-step pipeline benchmarked over five months shrank to 15 steps and about 100,000 lines disappeared, a reason to check regularly whether your own scaffolding is still needed on new models. It is one person's account and the figures are the author's own.",
+      "sourceName": "Hacker News · drawsolve.com",
+      "sourceUrl": "https://drawsolve.com/blog/building-with-ai",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-03T00:00:00Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-hn-spectrum-coding-vibe-coding",
+      "title": "코딩과 바이브 코딩 사이의 스펙트럼 — LLM 개입 5단계 중 기본값은 '전부 AI가 쓰되 사람이 다 읽는' vibetyping, 설계는 AI에게 먼저 짜게 하고 커밋 메시지는 직접 써서 새 대화로 리뷰 (Hacker News 115점)",
+      "body": "Dmitry Frank의 글(11월 28일, Hacker News 12월 4일 115점)은 LLM 개입을 vibezero·vibereview·vibetyping·vibejunior·vibefull 5단계로 나누고, 프로젝트 전체가 아니라 부분마다 단계를 고르라고 합니다. 기본값은 코드를 AI가 쓰되 사람이 전부 이해하고 책임지는 vibetyping이고, 테스트 코드는 조금 더 맡기며 일회용 코드는 vibefull도 괜찮다고 합니다. 작업 순서는 내 설계를 설명하는 대신 해야 할 일만 알려 AI가 먼저 설계를 내놓게 해 비교하고, 구현할 때 앱 실행법을 알려 줘 AI가 일부 테스트도 하게 하며, 커밋 메시지는 직접 쓴 뒤 새 대화에서 모델을 바꿔 가며 추가 설명 없이 커밋만 리뷰시키는 것입니다. 바이브로 짠 테스트는 프로덕션 코드를 일부러 깨뜨려 같이 실패하는지 확인하라는 팁도 있고, 한 개발자의 경험에 바탕한 의견입니다.",
+      "titleEn": "The spectrum between coding and vibe coding - of five levels of LLM involvement the default is 'AI writes it, a human reads all of it' (vibetyping), let the AI draft the design first, write the commit message yourself and review in a fresh chat (Hacker News, 115 points)",
+      "bodyEn": "Dmitry Frank's post (November 28; Hacker News December 4, 115 points) splits LLM involvement into five levels, vibezero, vibereview, vibetyping, vibejunior and vibefull, and says to pick a level per part of the project rather than for the whole. His default is vibetyping, where the AI writes the code but a human fully understands and owns it; test code can go a bit further, and throwaway code can be fully vibe-coded. His workflow: tell the AI what needs doing instead of your design so it proposes one first and you compare, teach it how to run the app so it can partly test its own work, write the commit message yourself, then ask fresh chats on different models to review just the commit with no extra context. He also suggests deliberately breaking production code to check that vibe-coded tests fail with it; this is one developer's experience-based opinion.",
+      "sourceName": "Hacker News · dmitryfrank.com",
+      "sourceUrl": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-11-28T00:00:00Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
+    {
+      "id": "curated-20261205-hn-code-driven-ai-illustrations",
+      "title": "텍스트 모델이 코드로 그린 일러스트가 이미지 모델보다 쓸모 있는 이유 — Gemini 4 Neon에게 SVG 포스터를 시키고 '글자가 알약에 안 맞아, 고쳐 줘'처럼 코드째 고치는 반복 (Simon Willison, Hacker News 470점)",
+      "body": "Simon Willison이 11월 28일 쓴 글(Hacker News 12월 2일, 470점)은 2026년 하반기 프런티어 LLM이 시각 추론과 디자인이 크게 좋아져, 텍스트만 내놓는 모델에게 2D 이미지를 시켜도 쓸 만한 결과가 나온다고 말합니다. 핵심은 이미지가 코드로 정의되니 이미지 출력 모델처럼 수정할 때마다 엉뚱하게 바뀌지 않고 SVG 텍스트를 직접 고치거나 Inkscape로 열어 손볼 수 있다는 점입니다. 시연은 AI Studio에서 Gemini 4 Neon에게 '카카포 복원 프로젝트 SVG 포스터, 먼저 자료를 조사하고 1970년대 그래픽 디자인으로'라고 시킨 뒤 '얼굴을 더 사실적으로(이미지 검색으로 참고)', '글자가 알약에 안 맞아, 고쳐 줘'를 스크린샷과 함께 이어 가는 방식이며, 포스터 속 개체 수 수치는 모델이 구글 검색으로 찾았고 필자가 맞는지 확인했다고 합니다. AI Studio는 SVG를 렌더링하지 못해 모델이 시각적 실수를 스스로 못 보니 스크린샷을 붙여 줘야 합니다.",
+      "titleEn": "Why code-driven AI illustrations beat images from dedicated image models - ask Gemini 4 Neon for an SVG poster and iterate on the code with fixes like 'the text doesn't fit the pill' (Simon Willison, Hacker News, 470 points)",
+      "bodyEn": "Simon Willison's November 28 post (Hacker News December 2, 470 points) notes that frontier LLMs released in the second half of 2026 are much better at visual reasoning and design, so asking a text-output model for a 2D image now often gives a useful result. The key point is that the image is defined in code, so it does not drift on every revision like an image-output model; you can edit the SVG text directly or open it in Inkscape. The demo is a prompt to Gemini 4 Neon in AI Studio, 'create an SVG poster promoting the Kakapo recovery project, research details first, 1970s graphic design', followed by 'make the face more realistic (image search for references)' and 'the text here doesn't fit the pill, fix it' with screenshots attached; the model found the population figures through Google searches and the author checked they were correct. AI Studio does not render SVGs, so the model cannot spot visual mistakes unless you paste screenshots.",
+      "sourceName": "Hacker News · simonwillison.net",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-11-28T00:00:00Z",
+      "curatedAt": "2026-12-04T23:10:01Z"
+    },
     {
       "id": "curated-20261204-yt-hurd-ai-memory-worklog-agentsmd-ko",
       "title": "허드의 AI딸깍: 새 대화를 열 때마다 내 상황을 다시 설명하지 않는 법 — 챗봇 메모리는 끄고 코딩 에이전트의 로컬 대화 기록·업무일지·AGENTS.md로 맥락 잇기 (11분)",
@@ -80,19 +171,6 @@
       "curatedAt": "2026-12-03T23:13:08Z"
     },
     {
-      "id": "curated-20261204-hn-agent-harnesses-need-ebpf",
-      "title": "에이전트 하네스에도 eBPF가 필요하다 — Claude Code의 고정된 컴팩션 임계값 대신 에이전트가 쓴 정책을 Z3로 검증해 끼우면, 컴팩션이 되풀이되며 멈추던 작업이 0/204에서 199/204로 (Hacker News 282점)",
-      "body": "ut-infraai 연구팀의 글(Hacker News 12월 3일, 282점)은 Claude Code·Codex가 쓰는 컴팩션 임계값, 요약 프롬프트, 추론 강도 같은 고정 휴리스틱을 에이전트가 정책으로 직접 써서 고치되, 하네스가 불변 조건을 강제하게 하는 'ext'를 소개합니다. 에이전트가 제한된 언어의 타입 훅으로 정책을 쓰면 적재 전에 SMT 검증기(Z3)가 예산·프로젝트 규칙 위반이 없는지 증명하고, Claude Code 소스를 고치지 않고 붙는다고 합니다. Claude Code는 컴팩션 직후 컨텍스트가 다시 차는 일이 세 번 연속되면 세션을 끝내는데, 200K 컨텍스트 인시던트 감사에서 Sonnet 4.6이 두 번 모두 중단돼 0/204였던 작업을 ext는 199/204와 204/204로 끝냈고, 1.2M 토큰 로그 질의에서는 0.30달러 예산을 6회 모두 지켰습니다. 코드는 아직 공개 전(대기 명단)인 초기 평가라 당장 쓸 팁은 아니지만, 장시간 작업의 성패를 컴팩션 시점이 가른다는 점을 내 하네스 설정에서 점검할 근거가 됩니다.",
-      "titleEn": "Agent harnesses need their eBPF - instead of Claude Code's fixed compaction thresholds, plug in agent-written policies verified by Z3, taking a task that kept re-compacting from 0/204 to 199/204 (Hacker News, 282 points)",
-      "bodyEn": "A post by the ut-infraai research group (Hacker News, December 3, 282 points) introduces 'ext', which lets an agent write its own policies to replace fixed heuristics in harnesses like Claude Code and Codex, such as compaction thresholds, summarization prompts and reasoning effort, while the harness enforces the invariants. The agent writes policies as typed hooks in a restricted language and, before any policy loads, an SMT verifier (Z3) proves it breaks no budget or project rule; it attaches to Claude Code without modifying its source. Claude Code ends a session when the context refills right after compaction three times in a row, and on a 200K-window incident audit where Sonnet 4.6 aborted both runs (0/204), ext scored 199/204 and 204/204, and on a 1.2M-token log QA task it kept a $0.30 budget in all six runs. The code is not released yet (there is a waitlist) and the evaluation is early, so it is not a tip you can use today, but it gives a reason to check how compaction timing is set in your own harness for long tasks.",
-      "sourceName": "Hacker News · ut-infraai.github.io",
-      "sourceUrl": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-01T00:00:00Z",
-      "curatedAt": "2026-12-03T23:13:08Z"
-    },
-    {
       "id": "curated-20261203-yt-sajangnim-claude-code-30-tips-ko",
       "title": "사장님은 말만 합니다: Claude Code 꿀팁 30개를 직접 실험했더니 확실한 건 8개 — worktree 병렬 81→42초, SPEC.md 먼저, 끝날 때 테스트 훅, auto 모드로 허락 버튼 7→0번 (8분)",
       "body": "X(트위터)에서 좋아요를 많이 받은 Claude Code 꿀팁 30개를 빵집 웹사이트(192줄)·게임(41,510줄)·웹 서비스(82,641줄)에서 팁을 쓴 판과 안 쓴 판으로 비교했더니 확실한 효과가 난 건 8개였다고 합니다(12월 2일). 작업 폴더(worktree)를 나눠 Claude를 동시에 돌리면 81초가 42초로, '지금까지 알게 된 걸로 처음부터 깔끔하게 다시 짜 줘'를 시키면 코드 품질이 5점에서 9점으로, 만들기 전에 SPEC.md에 할 일과 예외 상황부터 적게 하면 챙긴 예외가 2가지에서 7가지로 늘었습니다. 일이 끝날 때 테스트를 자동으로 돌리는 훅은 큰 게임 프로젝트에서 깨진 테스트를 2개에서 0개로 줄였고, `claude --permission-mode auto`는 허락 버튼을 7번에서 0번으로 만들었습니다. 대부분 갈래당 1~2번 돌린 결과(총 518번, API 요금표 환산 약 1,124달러)라 숫자보다 어떤 팁이 통하는지 가려 보는 용도로 보면 되고, 요약은 설명란·챕터 기준입니다.",
@@ -145,19 +223,6 @@
       "curatedAt": "2026-12-02T23:14:39Z"
     },
     {
-      "id": "curated-20261203-yt-makerevan-neon-harness-claude-code-ko",
-      "title": "메이커 에반: Gemini 4 Neon이 별로라는 평은 하네스 탓일 수 있다 — 같은 모델이 구글 하네스 39%·기본 하네스 12.8%, ANTHROPIC_BASE_URL과 LiteLLM으로 Claude Code에 물려 보기 (10분)",
-      "body": "메이커 에반이 12월 1일 올린 10분 25초 영상은 Gemini 4 Neon이 안티그래비티에서 별로라는 평이 많은 건 모델이 아니라 하네스 탓일 수 있다고 봅니다. 구글 공식 비교표의 SWE-sweep 줄에서 같은 Neon이 구글 하네스로는 39%, 기본 하네스로는 12.8%이고, 같은 Opus 4.6도 Terminal-Bench 2.0에서 하네스에 따라 58%에서 76.4%까지 갈린다는 근거를 듭니다. 직접 해 보려면 `ANTHROPIC_BASE_URL`과 LiteLLM으로 Neon을 Claude Code에 물려 쓰면 되고(6:07), 하네스 차이는 2~5점에 그친다는 통제 실험이라는 반론도 함께 소개합니다(7:37). 모델 점수만 보고 도구를 고르지 말고 내 하네스에서 직접 시험해 보라는 얘기이며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Maker Evan: complaints about Gemini 4 Neon may be the harness's fault - the same model scores 39% in Google's harness and 12.8% in the default one; try plugging it into Claude Code with ANTHROPIC_BASE_URL and LiteLLM (10 minutes)",
-      "bodyEn": "In a 10m25s video posted December 1, Maker Evan argues that the many complaints about Gemini 4 Neon in Antigravity may be the harness's fault, not the model's. On the SWE-sweep row of Google's own comparison table the same Neon scores 39% in Google's harness and 12.8% in the default one, and the same Opus 4.6 ranges from 58% to 76.4% on Terminal-Bench 2.0 depending on the harness. To try it yourself, plug Neon into Claude Code with `ANTHROPIC_BASE_URL` and LiteLLM (6:07), and the video also covers the counterargument of a controlled experiment where the harness gap is only 2-5 points (7:37). The takeaway is not to pick tools from model scores alone but to test them in your own harness; this summary follows the description and chapters.",
-      "sourceName": "YouTube · 메이커 에반 | Maker Evan",
-      "sourceUrl": "https://www.youtube.com/watch?v=NC_UyZhG3kI",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=NC_UyZhG3kI",
-      "createdAt": "2026-12-01T04:30:28Z",
-      "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
       "id": "curated-20261202-hn-claude-5min-cache-23pct-bill",
       "title": "Claude의 5분 캐시 타이머가 코딩 비용의 23% — 자리를 5~30분 비우면 같은 가격의 GPT보다 쉬는 시간 비용이 34배, 유휴 4분 30초에 max_tokens 0 핑으로 약 8~9% 절감 (Hacker News 303점)",
       "body": "Requesty가 2026년 10월 24일~11월 22일 코딩 에이전트(Claude Code·OpenCode·Codex·Pi·Kilo) 트래픽 30일치를 분석했더니 Claude 요금의 23.1%가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고 GPT는 9.3%였습니다(Hacker News 12월 1일, 303점). 기본 캐시 수명이 Claude는 5분, GPT-6.1 Sol은 30분이라서 입력 100만 토큰당 2달러로 같은 Sonnet 5.5와 GPT-6.1 Sol도 5~30분 쉬는 한 번의 기대 비용이 0.28달러 대 0.008달러로 벌어지고, 21만 토큰 Opus 5.5 세션에서 8분만 쉬어도 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 처음부터 1시간 캐시를 켜면 세션의 87~89%가 오히려 더 내고, 유휴 4분 30초쯤에 마지막 요청을 `max_tokens: 0`으로 다시 보내는 keep-alive 핑을 대화가 깊은 스레드에만 걸면 순절감이 약 8~9%로 가장 낫다고 합니다. 내 몫은 로그에서 300초 넘게 쉰 뒤 `cache_creation_input_tokens`가 프롬프트 크기만큼 튀는 턴을 세어 보면 알 수 있고, 수치는 이 회사 트래픽 기준이며 확장 사고·구조화 출력·강제 tool_choice·배치 요청에서는 핑이 거부됩니다.",
@@ -195,71 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=xjFkdFPqQpA",
       "createdAt": "2026-12-01T12:00:35Z",
       "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261202-hn-one-claude-code-session-to-agent-team",
-      "title": "Claude Code 세션 하나에서 에이전트 팀까지 1년 — 끝날 때까지 돌리는 Cook 루프, tmux와 Mac mini, 헌 노트북까지 한 서버에 물려 작업자 10~11개로 밤마다 변경 7~8개 (Hacker News 59점)",
-      "body": "RJ Corwin이 12월 1일 올린 글(Hacker News 59점)은 SeaCat이라는 게임을 만들며 매일 밤 1시간씩 Claude 한 세션과 기능을 하나씩 쌓던 방식이 하루 PR 8개 안팎으로 바뀐 과정을 모델 출시 순서대로 풀었습니다. '다 했다'고 해 놓고 TODO를 남기는 문제는 Claude를 반복시키고 다른 세션이 검증하게 하는 Cook으로 풀었고, Fable 5 이후에는 오케스트레이터가 에이전트 셋을 병렬로 보내 기능을 합치게 했으며, 막히면 알려 주도록 tmux 세션을 Slack 비슷한 Buzz 서버에 물려 휴대폰 알림을 받았습니다. Opus 5.5로 사용량에 여유가 생기자 Mac mini의 VM은 작업자 4개가 한계여서 헌 노트북과 NVIDIA Nano를 같은 서버에 붙여 10~11개로 늘렸고, 지금은 ACP로 에이전트를 헤드리스로 돌려 Slack에 잇는 Catbox와 음성 대화로 스프린트를 계획합니다. 남은 문제는 게임이 돌아가도 재미가 없다는 것이라 사람이 플레이하며 조절할 슬라이더를 기능과 함께 만들게 한다는 점이 인상적이고, 한 사람의 취미 프로젝트 사례입니다.",
-      "titleEn": "From one Claude Code session to a team of agents - a year of the Cook run-until-done loop, tmux and a Mac mini, then old laptops on one server for 10-11 workers and 7-8 changes a night (Hacker News, 59 points)",
-      "bodyEn": "RJ Corwin's post of December 1 (Hacker News, 59 points) traces, in model-release order, how building a game called SeaCat went from an hour a night with one Claude session adding one feature at a time to about eight PRs a day. The problem of Claude saying it was done while leaving a TODO was solved with Cook, which loops Claude and has another session verify; after Fable 5, an orchestrator sent three agents off in parallel and integrated their features, and tmux sessions were connected to a Slack-like Buzz server so blockers could ping his phone. With Opus 5.5 stretching his usage, the Mac mini's VM topped out at four workers, so he attached old laptops and NVIDIA Nano boards to the same server and grew to 10-11, and now runs agents headlessly over ACP into Slack with Catbox and plans sprints by voice. The remaining problem is that the game works but is not fun, so he has the agents ship sliders with each feature to tune while playing - a one-person hobby project, but a concrete scaling path.",
-      "sourceName": "Hacker News · rjcorwin.github.io",
-      "sourceUrl": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-01T02:24:35Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261202-blog-tedfactory-ai-security-checklist-ko",
-      "title": "AI 업무 환경 보안 점검표를 만들며 얻은 기준 — '하지 마'라고 적어 둔 규칙은 1점, 기술로 막은 것만 2점이고, 보안 사고 31건을 대 보니 기존 항목이 잡은 건 5건뿐 (tedfactory)",
-      "body": "tedfactory가 12월 1일 올린 글은 '보안은 늘 새 기능 다음 차례였다'는 반성에서 출발해 회사·개인의 AI 업무 환경을 점수로 재는 점검표를 만든 과정을 적습니다. 핵심 기준은 AI 지침에 '하지 마'라고 적거나 문서로만 정한 것은 1점, 샌드박스·최소 권한 키처럼 기술적으로 막혔거나 실제로 확인한 것만 2점으로 치는 것이며, 금지 규칙은 셸의 `cat .env`를 막지 못하고 hook도 보안 경계가 아니라는 Trail of Bits 문서를 근거로 초안의 두 기준을 고쳤습니다. 4~11월 AI 뉴스 브리프 51편에서 고른 보안 사고 31건을 대 보니 기존 항목으로 잡힌 것은 5건, 기준이 모자란 것은 16건, 맞는 항목이 없던 것은 10건이어서 47개 항목을 60개로 늘리고 고객사 데이터 격리와 우리가 만드는 AI 에이전트 영역을 새로 넣었습니다. 서비스 단계(A 만드는 중, B 고객 데이터 보관, C 돈·민감정보)로 항목을 걸러 쓰고 필수 항목 하나라도 2점이 아니면 총점과 상관없이 미달로 보며, 점검표 맨 위 요청문을 에이전트 세션에 붙여 넣으면 읽기만 하며 점검을 맡길 수 있습니다.",
-      "titleEn": "Standards from building a security checklist for AI work environments - a rule that only says 'don't' scores 1, only what is technically blocked scores 2, and checked against 31 security incidents the old items caught just 5 (tedfactory)",
-      "bodyEn": "A December 1 post on tedfactory starts from the admission that security was always next after the next feature and records how the author built a checklist that scores company and personal AI work environments. The core standard: a rule written into AI instructions or a document only is 1 point, and only what is technically blocked or actually verified, such as a sandbox or least-privilege keys, is 2; citing Trail of Bits documentation that deny rules do not stop `cat .env` in the shell and that hooks are not a security boundary, they fixed two criteria in the first draft. Checked against 31 security incidents picked from 51 AI news briefs written from April to November, the existing items caught only 5, 16 had items with weak criteria and 10 had no matching item, so 47 items became 60, with new areas for tenant data isolation and the AI agents you build. Items are filtered by service stage (A in development, B stores customer data, C money or sensitive data), any required item below 2 fails the target regardless of the total score, and pasting the request at the top of the checklist into an agent session lets it audit read-only.",
-      "sourceName": "tedfactory.com",
-      "sourceUrl": "https://tedfactory.com/notes/essays/ai-security-checklist-why-i-made-it/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-30T15:00:00Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261201-blog-roo-claude-code-29-runs",
-      "title": "Claude Code를 29번 돌려 본 비용과 함정 — 예시 파일·테스트 명령·짧은 CLAUDE.md면 규칙 6개를 모두 지키고, 'git push 거부 + git * 허용' 조합은 git -C . push로 뚫린다 (roo.beehiiv)",
-      "body": "필자가 11월 30일 Claude Code v2.1.316(Windows 11, Sonnet 5.5)으로 일회용 저장소에서 헤드리스 세션 29번을 돌렸고, API 기준 총비용은 1.02달러였습니다. 한 줄짜리 막연한 요청은 저장소 관례 6개 중 4개만 지켰지만(평균 0.028달러), 예시 파일과 테스트 명령을 주면 6개를 모두 지켰고, 허용 규칙에 걸려 거부된 긴 셸 명령 때문에 다시 시작하던 낭비는 '파일은 Write 도구로 만들고 테스트 명령은 cd·체이닝 없이 단독으로 실행해'라는 두 문장으로 사라져 평균 비용이 0.049달러에서 0.034달러, 입력 토큰이 43% 줄었습니다. 더 큰 경고는 Bash(git *)를 허용하고 Bash(git push *)를 거부해도 `git -C . push origin HEAD:main`은 실제로 푸시됐다는 점으로, 테스트·git add·git commit만 정확히 허용하고 PreToolUse 훅과 서버의 브랜치 보호를 함께 쓰라고 권합니다. 작은 저장소·세 번씩의 표본이라 비용 숫자보다 패턴을 가져가라고 필자가 밝힙니다.",
-      "titleEn": "What 29 Claude Code test runs cost and what broke - an example file, a test command and a short CLAUDE.md hit all six rules, and 'allow git *, deny git push *' is bypassed by git -C . push (roo.beehiiv)",
-      "bodyEn": "On November 30 the author ran 29 headless sessions on throwaway repositories with Claude Code v2.1.316 (Windows 11, Sonnet 5.5) for $1.02 at API rates in total. A vague one-line prompt met only 4 of 6 repo conventions (about $0.028), while an example file plus a test command met all 6; the waste caused by long shell commands denied by the allow rules (Claude would start over) vanished with two sentences - 'create files with the Write tool, run the test command on its own with no cd and no chaining' - cutting average cost from $0.049 to $0.034 and input tokens by 43%. The bigger warning: with Bash(git *) allowed and Bash(git push *) denied, `git -C . push origin HEAD:main` still pushed, so allow only the exact test command, git add and git commit, and add a PreToolUse hook plus server-side branch protection. The sample is tiny (small repos, three runs per setup), so the author says to take the pattern, not the cents.",
-      "sourceName": "roo.beehiiv.com",
-      "sourceUrl": "https://roo.beehiiv.com/p/how-to-use-claude-code-effectively",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-30T18:23:46Z",
-      "curatedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "curated-20261201-hn-visual-guide-agent-harnesses",
-      "title": "에이전트 하네스 시각 가이드 — 같은 LLM을 Pi·OpenCode·Hermes·OpenClaw에 넣으면 전혀 다른 에이전트가 되는 이유: 컴팩션, 읽기 전용 서브에이전트, 스킬 색인 지연 로딩 (Hacker News 125점)",
-      "body": "Maarten Grootendorst가 소스 코드를 뜯어 30개가 넘는 그림으로 네 가지 오픈소스 하네스를 비교했습니다(Hacker News, 11월 30일, 125점). 약 600줄짜리 교육용 TinyAgent에서 출발해 Pi는 컨텍스트가 184k 토큰에 차면 오래된 턴을 LLM으로 요약하고 최근 20k 토큰은 그대로 두며, OpenCode는 read·grep·glob 같은 읽기 작업을 서브에이전트에 맡겨 40k 토큰짜리 탐색을 약 200토큰 요약으로 돌려받습니다(그림 예시). Hermes는 첫 턴에 30토큰짜리 스킬 색인만 싣고 필요할 때 1,200토큰 지침을 불러오며 서브에이전트를 병렬로 돌리고, OpenClaw는 채팅 채널 30개 이상, 30분마다 깨우는 하트비트, 컴팩션 직전에 메모리를 디스크에 쓰는 memory flush를 갖춥니다. 내 CLAUDE.md·스킬·서브에이전트를 설계할 때 컨텍스트를 어디서 아낄지 참고하기 좋고, 특정 버전을 고정한 스냅샷 기준입니다.",
-      "titleEn": "A visual guide to agent harnesses - why the same LLM becomes four different agents in Pi, OpenCode, Hermes and OpenClaw: compaction, read-only subagents and lazily loaded skill indexes (Hacker News, 125 points)",
-      "bodyEn": "Maarten Grootendorst read the source code and compares four open-source harnesses in more than 30 custom visuals (Hacker News, November 30, 125 points). Starting from the roughly 600-line educational TinyAgent, Pi compacts history once the context reaches 184k tokens, summarizing old turns with an LLM while keeping the latest 20k tokens verbatim; OpenCode hands read-like work (read, grep, glob) to a subagent, and in the guide's example a 40k-token search comes back as a roughly 200-token summary. Hermes loads only a 30-token skill index on turn 1 and fetches the 1,200-token instructions when a skill is called, and runs subagents in parallel; OpenClaw has more than 30 chat channels, a 30-minute heartbeat and a memory flush that writes memory to disk right before compaction. Useful when deciding where to save context in your own CLAUDE.md, skills and subagents; it is a snapshot pinned to specific versions.",
-      "sourceName": "Hacker News · newsletter.maartengrootendorst.com",
-      "sourceUrl": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-30T16:33:33Z",
-      "curatedAt": "2026-11-30T23:18:44Z"
-    },
-    {
-      "id": "curated-20261201-yt-csdojo-agent-orchestration-patterns",
-      "title": "CS Dojo: 연구로 뒷받침된 에이전트 오케스트레이션 패턴 7가지 — 만드는 쪽과 검증하는 쪽 나누기, 병렬 작업 칸 나누기, Best of N, 모델 위원회, 전문 리뷰어 팀 (14분)",
-      "body": "CS Dojo가 14분 26초 동안 여러 에이전트를 돌릴 때 쓸 패턴 7가지를 챕터별로 풀고, 설명란에 인용과 프롬프트 링크를 걸었습니다. 연결된 구글 클라우드 YK Sugi의 글을 보면 만드는 에이전트와 새 스레드의 읽기 전용 검증 에이전트를 나누고(모델은 자기 결과를 편들기 쉬움), 같은 코드를 겹쳐 만지는 두 에이전트는 652개 코딩 과제 연구에서 하나보다 성공률이 약 30% 낮았으며, Best of N은 실제 GitHub 이슈에서 1회 시도 15.9%가 250회 시도에서 56%까지 올랐다고 합니다. 테스트가 없는 설계·디자인에는 모델 위원회를, 역할이 다른 읽기 전용 리뷰어(UX·단순성·엣지 케이스·보안)를 병렬로 돌리는 팀을 쓰라고 하고, 영상은 여기에 지시를 그대로 전달하기와 슈퍼 팀 에이전트 루프를 더해 어떤 패턴을 고를지 순서도로 정리합니다. 연구 수치는 글이 인용한 논문 기준이고, 일곱 가지 중 마지막 둘은 챕터 제목만으로 소개했습니다.",
-      "titleEn": "CS Dojo: 7 research-backed agent orchestration patterns - split builder and verifier, parallel lanes, best of N, a council of models and a team of specialist reviewers (14 minutes)",
-      "bodyEn": "In 14m26s CS Dojo goes through seven patterns for running several coding agents, chapter by chapter, and links citations and prompts in the description. The linked Google Cloud article by YK Sugi says to split the builder from a read-only verifier in a fresh thread (models favor their own output), warns that two agents editing overlapping code succeeded about 30% less often than one agent in a 652-task study, and cites Best of N lifting a model from 15.9% of real GitHub issues solved in one attempt to 56% at 250 attempts. A council of models is for work without tests such as design, and a team of read-only reviewers (UX, simplicity, edge cases, security) runs in parallel; the video adds passing instructions verbatim and a super-team agent loop, and ends with a flowchart for choosing a pattern. Research figures come from the studies the article cites, and the last two of the seven patterns are described from their chapter titles only.",
-      "sourceName": "YouTube · CS Dojo",
-      "sourceUrl": "https://www.youtube.com/watch?v=IA6tr2Vq-3s",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=IA6tr2Vq-3s",
-      "createdAt": "2026-11-30T14:30:23Z",
-      "curatedAt": "2026-11-30T23:18:44Z"
     }
   ]
 }
