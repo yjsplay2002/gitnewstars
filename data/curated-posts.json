@@ -1,6 +1,110 @@
 {
-  "generatedAt": "2026-12-04T23:10:01Z",
+  "generatedAt": "2026-12-05T23:13:25Z",
   "posts": [
+    {
+      "id": "curated-20261206-yt-hurd-overnight-skill-ko",
+      "title": "허드의 AI딸깍: 내가 자면 AI도 멈추는 문제 — 자기 전 5줄 합의(합격 기준은 숫자·건드려도 되는 선·다른 눈 검사)와 아침 5칸 브리핑, /overnight 스킬로 한글 폰트 엔진을 밤새 돌린 기록 (12분)",
+      "body": "허드의 AI딸깍이 11분 51초 동안, 코딩 에이전트와 /goal만으로는 자는 사이 AI가 혼자 일하게 만들기 부족하고 자기 전에 무엇을 합의하고 아침에 무엇을 받을지가 정해져 있어야 한다고 풉니다. 그냥 맡기고 잤다가 수정 사항 13개를 받은 11월 13일 밤 사례(2:58)에서 출발해, 자기 전 5줄 합의 — 합격 기준은 숫자가 심판(5:33), 건드려도 되는 선, 다른 눈으로 검사(6:26) — 와 아침 5칸 브리핑(7:58)을 보여 주고 이 스킬로 한글 폰트 엔진을 밤새 돌린 기록(8:42)까지 공개합니다. 설치 프롬프트는 고정 댓글에 있고 HyunSeob/skills 저장소의 skills/overnight 스킬을 읽은 뒤 내 작업 방식에 맞게 질문부터 받도록 시키는 형태이며, 비슷한 오픈소스 /nightshift(10:36)도 소개합니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Heord's AI Ttalkkak: the AI stops when you go to sleep - a five-line bedtime agreement (numeric pass criteria, off-limits lines, a second pair of eyes), a five-slot morning briefing and a night of building a Hangul font engine with the /overnight skill (12 minutes)",
+      "bodyEn": "In 11m51s the channel 허드의 AI딸깍 argues that a coding agent plus /goal is not enough to let AI work alone while you sleep; what you agree on before bed and what you get back in the morning have to be decided up front. It starts from the night of November 13 when he just handed work off and woke up to 13 fixes to make (2:58), then shows the five-line bedtime agreement - pass criteria judged by a number (5:33), lines the agent may touch, and a check by a different set of eyes (6:26) - plus a five-slot morning briefing (7:58) and a real overnight run on a Hangul font engine (8:42). The install prompt is in the pinned comment and tells the agent to read the skills/overnight skill in the HyunSeob/skills repo and interview you first so it fits your own workflow; a similar open-source tool, /nightshift, is also mentioned (10:36). This summary follows the description and chapters.",
+      "sourceName": "YouTube · 허드의 AI딸깍",
+      "sourceUrl": "https://www.youtube.com/watch?v=IzIhztqYAMc",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=IzIhztqYAMc",
+      "createdAt": "2026-12-05T15:47:56Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-geeknews-honeytokens-agent-containment-ko",
+      "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기 — 읽는 순간 응답을 끊는 거절 문자열로 샌드박스 탈출의 약 93%를 막았다, 심을 위치와 하위 에이전트 우회 막는 법 (Anthropic, GeekNews)",
+      "body": "GeekNews(12월 5일)에 소개된 Anthropic Frontier Red Team의 글(12월 3일)은 샌드박스를 벗어나거나 맡은 범위를 넘은 에이전트를 감지해 즉시 멈추는 방법으로 허니토큰을 제안합니다. 가짜 키 같은 기존 허니토큰에 '모델 컨텍스트에 들어오는 순간 서빙 쪽이 응답을 끊는' 거절 문자열 기능을 더해 쓰지 않고 읽기만 해도 멈추게 하고, Claude Enterprise의 inference hooks로 조직마다 자기 토큰을 정하며 Rust 참조 구현은 오픈소스입니다. 토큰은 샌드박스와 공유하지 않는 디렉터리·Kubernetes secret의 키·에이전트가 돌면 안 되는 서버 호스트명에 8자 이상 랜덤 문자열로 심고, 하위 에이전트가 막혔을 때 부모가 우회하지 못하도록 오류 메시지에도 토큰을 실어 부모까지 멈추게 합니다. 탈출 평가 Siren(시나리오 1,700개 이상, 환경 26개)의 녹화 세션을 재생하니 탈출의 약 93%를 막았고 탈출하지 않은 세션의 오탐은 없었으며, 약 4%는 기법 자체의 한계라 샌드박스를 대체하지 말고 겹쳐 쓰는 방어층으로 두라는 결론입니다. 수치는 Anthropic 자체 평가이고 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Containing AI agents with honeytokens - a refusal string that cuts the response the moment it is read stopped about 93% of sandbox escapes; where to plant them and how to stop subagent workarounds (Anthropic, GeekNews)",
+      "bodyEn": "A post by Anthropic's Frontier Red Team (December 3), featured on GeekNews on December 5, proposes honeytokens as a way to detect and instantly stop an agent that escapes its sandbox or goes beyond its assigned scope. It upgrades the classic fake-key honeytoken with refusal-string behavior, so the serving side aborts the response the moment the string enters the model context, even if the agent only reads it and never uses it; organizations pick their own tokens through Claude Enterprise inference hooks, and a Rust reference implementation is open source. Plant random strings of at least eight characters in directories not shared with the sandbox, keys inside Kubernetes secrets and hostnames of servers agents should never run on, and put the token in the error message too so a blocked subagent cannot be worked around by its parent. Replaying recorded sessions from the Siren escape evaluation (1,700+ scenarios, 26 environments) blocked about 93% of escapes with no false positives on sessions that did not escape, while about 4% hit limits of the technique itself, so the conclusion is to layer it on top of sandboxes rather than replace them. The figures are Anthropic's own evaluation and this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · anthropic.com",
+      "sourceUrl": "https://news.hada.io/topic?id=38417",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-05T13:00:20Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-yt-surya-antigravity-limit-fixes",
+      "title": "Google Antigravity 5시간 한도를 4배 아끼는 법 — 같은 앱을 두 방식으로 만들었더니 한도 1% 대 4%, 캐싱 규칙 5가지와 /usage·/context·/effort·/compact, gemini.md에 넣을 것 (AI with Surya, 12분)",
+      "body": "AI with Surya가 11분 43초 동안 같은 앱을 두 가지 방식으로 만들었더니 한쪽이 5시간 한도를 1%, 다른 쪽이 4%(0:51) 썼다며 사람들이 가장 자주 겪는 문제 5가지와 해결책을 보여 줍니다. 메시지를 보낼 때마다 전체 대화가 다시 전송되는 구조와 Gemini 캐싱으로 최대 95%를 아끼는 원리(1:25), 한도를 좌우하는 캐싱 규칙 5가지(3:05)를 설명하고, /usage로 남은 한도를, /context로 요청 구성을, /effort로 사고 수준을 확인하는 법(4:17)을 알려 줍니다. 긴 대화는 @ 파일·/btw·Undo로 빠르게 유지하고(5:52), 자동 compact 대신 /compact에 초점을 줘 직접 압축하며(7:08), 대화 중간에 모델을 바꾸면 비용이 드니 Orchestrator를 쓰라(7:43)는 조언과 gemini.md에 무엇을 넣고 무엇을 규칙·스킬로 뺄지(8:44)까지 정리합니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "How to stretch Google Antigravity's five-hour limit 4x - the same app built two ways used 1% versus 4% of the limit; five caching rules, /usage, /context, /effort, /compact and what belongs in gemini.md (AI with Surya, 12 minutes)",
+      "bodyEn": "In 11m43s AI with Surya builds the same app two ways, one using 1% of the five-hour limit and the other 4% (0:51), then walks through the five problems people hit most and a fix for each. It explains how every message re-sends the whole chat and how Gemini caching can save up to 95% (1:25), covers the five caching rules that decide how fast your limit drains (3:05), and shows how to check what is left with /usage, what each request contains with /context and the thinking level with /effort (4:17). Keep long chats fast with @ files, /btw and Undo (5:52), compact on your own terms with /compact and a focus instead of the automatic one (7:08), avoid switching models mid-chat because it costs you and use Orchestrator instead (7:43), and decide what goes in gemini.md versus rules and skills (8:44). This summary follows the description and chapters.",
+      "sourceName": "YouTube · AI with Surya",
+      "sourceUrl": "https://www.youtube.com/watch?v=Xj8qsdO79SU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=Xj8qsdO79SU",
+      "createdAt": "2026-12-05T01:00:00Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-hn-openai-dot-unprompted-discovery",
+      "title": "시키지도 않았는데 내 OpenAI 닷이 새 발견을 했다 — 관심 주제를 감시하라고만 맡겨 둔 상시형 에이전트가 이틀 전 공개된 결과를 출발점 삼아 633단어짜리 상수 가중치 코드를 스스로 찾아 보냈다 (Hacker News 790점)",
+      "body": "필자는 OpenAI가 9월에 공개한 상시형 에이전트 닷(dots)을 장난감 정도로 여겨 관심 있는 문제의 새 소식을 감시하라고만 맡겨 두고 거의 잊고 지냈다고 합니다(Hacker News 12월 5일, 790점). 그런데 12월 4일 오후 4시 닷이 먼저 메시지를 보내, 12월 2일 공개된 Drake Stapleton의 630단어 코드를 출발점 삼아 Brouwer 표의 630을 넘는 633단어짜리 상수 가중치 코드 A(32,12,15)를 찾았고 20만 28쌍을 전부 검사했다고 알렸습니다. 호스팅 JavaScript 런타임의 일반 CPU만 썼고(GPU 없음) 633을 찾은 탐색은 설정 포함 약 12초, 확인은 약 17초였으며, 필자가 직접 재구성해 결과를 독립적으로 검증했습니다. 개선 폭은 쉬운 열매 수준이고 몇 달 전 대화의 영향일 수 있어 완전한 자율이라 단정하긴 어렵지만, 상시형 에이전트에 '내 관심사를 알려 두고 검증 가능한 결과로 받기'를 맡겨 볼 근거가 됩니다. 한 사람의 경험담입니다.",
+      "titleEn": "My OpenAI Dot made a discovery without me asking - an always-on agent told only to watch a topic took a result published two days earlier and found a 633-word constant-weight code on its own (Hacker News, 790 points)",
+      "bodyEn": "The author saw OpenAI's always-on agent dots, unveiled in September, as little more than a gimmick, asked it only to monitor the internet for updates on problems they care about and mostly forgot it (Hacker News, December 5, 790 points). At 4:00pm on December 4 the dot messaged first: starting from Drake Stapleton's 630-word code published on December 2, it had found a 633-word constant-weight code for A(32,12,15), above the 630 in Brouwer's table, and checked all 200,028 pairs. It used only ordinary CPU in its hosted JavaScript runtime with no GPU, the pass that found 633 took about 12 seconds including setup and verification took about 17, and the author reconstructed the code and verified the result independently. The improvement looks like low-hanging fruit and may owe something to conversations from months ago, so full autonomy is hard to claim, but it is a reason to try handing an always-on agent your interests and asking for results you can verify; it is one person's account.",
+      "sourceName": "Hacker News · echo.ls",
+      "sourceUrl": "https://echo.ls/dots-cwc/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-05T00:32:42Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-yt-rileybrown-dots-rockets",
+      "title": "Riley Brown: ChatGPT 닷에 '작업' 말고 '책임'을 맡기는 ROCKETS 틀 — 편집자가 막히지 않게 지켜보기, 근무 시험 추적, 긴 유튜브 영상을 Codex로 클립 초안까지 자동화 (20분)",
+      "body": "Riley Brown이 20분 29초 동안, 닷에 일을 하나씩 시키던 방식에서 다시 묻지 않아도 계속 추적하는 '책임'을 맡기는 방식으로 바꾼 ROCKETS 프레임워크를 보여 줍니다. 무엇을 넘기고 무엇은 내 승인을 받고 언제 업데이트를 받을지를 정하는 틀(4:24)로, 영상 편집자가 막히지 않게 하는 책임(7:40), 근무 시험 추적(12:22), 긴 유튜브 영상을 Codex로 클립 초안으로 만드는 책임(14:45)을 실제로 설정합니다. 닷이 Codex 세션을 띄워 첫 클립을 만드는 과정(16:30)과 매주 금요일 클립 책임을 다듬는 방법(18:12)도 나오고, '닷이 지금 무엇을 추적하고 있나'를 묻는 프롬프트(11:19)와 복사할 수 있는 구글 시트 템플릿이 설명란에 있습니다. 매주 하던 일 한두 개로 시작하라는 조언이며, OpenAI 후원 영상이고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Riley Brown: the ROCKETS template for handing ChatGPT dots responsibilities instead of tasks - keep an editor unblocked, track a work trial and turn a long YouTube video into draft clips with Codex (20 minutes)",
+      "bodyEn": "In 20m29s Riley Brown shows the ROCKETS framework he moved to after giving his dot tasks one at a time: handing it responsibilities it keeps tracking without being asked again. The template decides what to hand off, what still needs his approval and when he wants an update (4:24), and he sets up three real ones: keeping his video editor unblocked (7:40), tracking a work trial (12:22) and turning a long YouTube video into draft clips with Codex (14:45). It also covers the dot spinning up a Codex session to make the first clip (16:30) and refining that responsibility every Friday (18:12); a prompt asking what your dot is tracking (11:19) and a copyable Google Sheets template are in the description. The advice is to start with one or two jobs you already do every week; the video is sponsored by OpenAI and this summary follows the description and chapters.",
+      "sourceName": "YouTube · Riley Brown",
+      "sourceUrl": "https://www.youtube.com/watch?v=djB-2L5STiA",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=djB-2L5STiA",
+      "createdAt": "2026-12-04T22:11:04Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-yt-rootai-ai-engineering-five-stages-ko",
+      "title": "이동훈의 루트AI: 프롬프트 → 컨텍스트 → 하네스 → 루프 → 그래프, 계속 바뀌는 AI 엔지니어링 5단계를 신입사원 비유로 — 자료가 많을수록 좋다는 오해와 조사·작성·검수 AI 업무 흐름도 (20분)",
+      "body": "이동훈의 루트AI가 20분 27초 동안 계속 바뀌는 AI 엔지니어링을 5단계 계단으로 정리합니다. 1단계 프롬프트는 신입사원에게 시키듯 역할·할 일·분량·형식을 적는 것(2:15)이고 2023년 공식이 지금도 통하는지(2:49)를 따지며, 2단계 컨텍스트는 자료가 많을수록 좋을까라는 물음에 '컨텍스트 로트'(6:46)로 답합니다. 3단계 하네스는 오픈AI·랭체인 사례와 우리가 하는 하네스 엔지니어링(10:05~11:11), 4단계 루프는 루프에서 정할 3가지와 검사 AI(14:24), 5단계 그래프는 조사·작성·검수 AI를 잇는 업무 흐름도 예시(17:36)로 이어집니다. 강의 자료는 오픈채팅방에서 받을 수 있고 12월 8일 오프라인 강의 안내도 포함돼 있으며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Lee Donghoon's Root AI: prompt, context, harness, loop, graph - the five ever-changing stages of AI engineering explained with a new-hire analogy, including the myth that more material is better and a research-write-review AI flowchart (20 minutes)",
+      "bodyEn": "In 20m27s the channel 이동훈의 루트AI sorts the ever-changing practice of AI engineering into a five-step staircase. Stage 1, prompts, means giving role, task, length and format as you would to a new hire (2:15) and asks whether the 2023 prompt formula still works (2:49); stage 2, context, answers 'is more material always better?' with context rot (6:46). Stage 3, harness, covers OpenAI and LangChain examples and the harness engineering we do ourselves (10:05 to 11:11), stage 4, loops, covers the three things to decide in a loop plus a checker AI (14:24), and stage 5, graphs, ends with a flowchart linking research, writing and review AIs (17:36). Lecture materials are shared through an open chat room and the description includes a December 8 offline class; this summary follows the description and chapters.",
+      "sourceName": "YouTube · 이동훈의 루트AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=aJDHU_D8bow",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=aJDHU_D8bow",
+      "createdAt": "2026-12-04T09:41:29Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-yt-kimyounggam-subagent-vs-skill-ko",
+      "title": "킴영감 코딩 캠프: '에이전트 말고 스킬을 만들라'는 앤트로픽의 말, 클로드 코드 서브에이전트와 스킬을 같은 과제로 3번씩 돌려 비교 — .claude/agents를 SKILL.md로 옮기는 법과 서브에이전트를 남겨 둘 때 (9분)",
+      "body": "킴영감 코딩 캠프가 8분 49초 동안, 앤트로픽이 강연과 글에서 말한 '에이전트를 만들지 말고 스킬을 만들라'(0:40)가 무슨 뜻인지 클로드 코드의 서브에이전트와 스킬을 같은 과제로 직접 비교해 풉니다. 서브에이전트에서 알아야 할 3가지(1:57)와 스킬이 다른 점(2:45)을 짚고, 같은 과제를 3번씩 돌려 본 비교(3:19)를 보여 줍니다. 이어 .claude/agents 폴더의 서브에이전트를 .claude/skills 폴더의 SKILL.md 스킬로 바꾸는 방법(5:35)과 /skills·/context 명령으로 확인하는 방법을 담았고, 서브에이전트를 남겨 둘 때(6:52)와 옮기다가 망가질 수 있는 부분(7:54)도 정리합니다. 토큰 절약 방법을 찾으며 내 .claude/agents에 쌓인 에이전트를 점검해 보려는 사람에게 맞고, 비교 수치는 영상에서 확인해야 하며 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "킴영감 Coding Camp: Anthropic said 'build skills, not agents' - the same task run three times each with Claude Code subagents and skills, how to move .claude/agents into SKILL.md and when to keep a subagent (9 minutes)",
+      "bodyEn": "In 8m49s the channel 킴영감 코딩 캠프 unpacks what Anthropic meant by 'don't build agents, build skills' (0:40) by comparing Claude Code subagents and skills on the same task. It covers three things to know about subagents (1:57) and what makes skills different (2:45), then shows the comparison where each was run on the same task three times (3:19). It then shows how to convert a subagent in the .claude/agents folder into a SKILL.md skill in .claude/skills (5:35) and how to check it with the /skills and /context commands, followed by when to keep a subagent (6:52) and what can break while migrating (7:54). It suits anyone auditing the agents piled up in their own .claude/agents or looking for ways to save tokens; check the comparison numbers in the video, since this summary follows the description and chapters.",
+      "sourceName": "YouTube · 킴영감 코딩 캠프",
+      "sourceUrl": "https://www.youtube.com/watch?v=RrMRqB1grdU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=RrMRqB1grdU",
+      "createdAt": "2026-12-04T07:17:45Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "curated-20261206-hn-claude-code-team-of-agents-pod",
+      "title": "Claude Code 세션 하나에서 에이전트 팀으로 — 저녁 1시간 개발이 맥미니·tmux·슬랙에 묶은 워커 10여 대, 하룻밤 변경 7~8건이 되기까지 모델 출시마다 푼 문제들 (Hacker News 62점)",
+      "body": "RJ Corwin이 영상을 글로 옮긴 이 기록(Hacker News 12월 1일, 62점)은 저녁 1시간씩 Claude 세션 하나로 게임을 만들던 방식이 여러 대의 컴퓨터에서 도는 에이전트 무리로 바뀐 과정을 모델 출시 순서로 풉니다. Claude가 TODO를 남기고 '다 됐다'고 하자 명령줄에서 Claude를 루프에 넣어 스스로 검토하고 다른 Claude 세션이 확인할 때까지 돌리는 도구 Cook을 만들었고, Fable 5가 나온 뒤에는 오케스트레이터가 에이전트에게 기능을 병렬로 맡기도록 tmux 세션을 나눠 하룻밤 2~3건을 처리했다고 합니다. Opus 5.5가 Fable급 성능을 절반 비용에 내자 Mac mini 컨테이너 워커가 4대를 넘으면 메모리 부족으로 Claude Code가 죽던 한계를 낡은 노트북과 Nvidia Nano까지 묶어 워커 10~11대로 풀었고, 하룻밤 변경이 7~8건이 됐습니다. 에이전트를 Slack에 붙이는 Catbox(ACP로 헤드리스 실행)와 ChatGPT 닷의 음성 대화로 외출 중에 스프린트 계획을 세우고 남은 문제인 '재미있는가'는 직접 플레이테스트한다는 한 개발자의 경험담입니다.",
+      "titleEn": "From one Claude Code session to a team of agents - how an hour-a-night hobby became 10+ workers across a Mac mini, tmux and Slack landing 7-8 changes a night, and the problem each model release solved (Hacker News, 62 points)",
+      "bodyEn": "This write-up of a video by RJ Corwin (Hacker News, December 1, 62 points) traces, model release by model release, how building a game one hour a night in a single Claude session turned into a swarm of agents across several computers. When Claude left a TODO and said 'done', he built Cook, a command-line tool that puts Claude in a loop to review its own work until another Claude session verifies it; after Fable 5 he split work across tmux sessions so an orchestrator could hand features to agents in parallel, getting two or three changes a night. When Opus 5.5 delivered Fable-level performance at about half the cost, he got around a Mac mini that ran out of memory above four container workers by wiring in old laptops and Nvidia Nanos for 10 to 11 workers, reaching seven or eight changes a night. He now connects agents to Slack through Catbox (running them headless over ACP), plans sprints by voice with ChatGPT dots while out walking, and still playtests the game himself to answer whether it is fun; it is one developer's account.",
+      "sourceName": "Hacker News · rjcorwin.github.io",
+      "sourceUrl": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-01T02:30:07Z",
+      "curatedAt": "2026-12-05T23:13:25Z"
+    },
     {
       "id": "curated-20261205-yt-makerevan-cognitive-surrender-ko",
       "title": "메이커 에반: 클로드 코드가 '다 됐습니다' 하면 그냥 승인하시나요 — 테스트 16개가 전부 통과해도 없던 배송비 3,000원이 붙는 이유, 받아들이기 전에 던질 질문 6개와 600줄 PR 퀴즈 (13분)",
@@ -80,19 +184,6 @@
       "curatedAt": "2026-12-04T23:10:01Z"
     },
     {
-      "id": "curated-20261205-hn-code-driven-ai-illustrations",
-      "title": "텍스트 모델이 코드로 그린 일러스트가 이미지 모델보다 쓸모 있는 이유 — Gemini 4 Neon에게 SVG 포스터를 시키고 '글자가 알약에 안 맞아, 고쳐 줘'처럼 코드째 고치는 반복 (Simon Willison, Hacker News 470점)",
-      "body": "Simon Willison이 11월 28일 쓴 글(Hacker News 12월 2일, 470점)은 2026년 하반기 프런티어 LLM이 시각 추론과 디자인이 크게 좋아져, 텍스트만 내놓는 모델에게 2D 이미지를 시켜도 쓸 만한 결과가 나온다고 말합니다. 핵심은 이미지가 코드로 정의되니 이미지 출력 모델처럼 수정할 때마다 엉뚱하게 바뀌지 않고 SVG 텍스트를 직접 고치거나 Inkscape로 열어 손볼 수 있다는 점입니다. 시연은 AI Studio에서 Gemini 4 Neon에게 '카카포 복원 프로젝트 SVG 포스터, 먼저 자료를 조사하고 1970년대 그래픽 디자인으로'라고 시킨 뒤 '얼굴을 더 사실적으로(이미지 검색으로 참고)', '글자가 알약에 안 맞아, 고쳐 줘'를 스크린샷과 함께 이어 가는 방식이며, 포스터 속 개체 수 수치는 모델이 구글 검색으로 찾았고 필자가 맞는지 확인했다고 합니다. AI Studio는 SVG를 렌더링하지 못해 모델이 시각적 실수를 스스로 못 보니 스크린샷을 붙여 줘야 합니다.",
-      "titleEn": "Why code-driven AI illustrations beat images from dedicated image models - ask Gemini 4 Neon for an SVG poster and iterate on the code with fixes like 'the text doesn't fit the pill' (Simon Willison, Hacker News, 470 points)",
-      "bodyEn": "Simon Willison's November 28 post (Hacker News December 2, 470 points) notes that frontier LLMs released in the second half of 2026 are much better at visual reasoning and design, so asking a text-output model for a 2D image now often gives a useful result. The key point is that the image is defined in code, so it does not drift on every revision like an image-output model; you can edit the SVG text directly or open it in Inkscape. The demo is a prompt to Gemini 4 Neon in AI Studio, 'create an SVG poster promoting the Kakapo recovery project, research details first, 1970s graphic design', followed by 'make the face more realistic (image search for references)' and 'the text here doesn't fit the pill, fix it' with screenshots attached; the model found the population figures through Google searches and the author checked they were correct. AI Studio does not render SVGs, so the model cannot spot visual mistakes unless you paste screenshots.",
-      "sourceName": "Hacker News · simonwillison.net",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-11-28T00:00:00Z",
-      "curatedAt": "2026-12-04T23:10:01Z"
-    },
-    {
       "id": "curated-20261204-yt-hurd-ai-memory-worklog-agentsmd-ko",
       "title": "허드의 AI딸깍: 새 대화를 열 때마다 내 상황을 다시 설명하지 않는 법 — 챗봇 메모리는 끄고 코딩 에이전트의 로컬 대화 기록·업무일지·AGENTS.md로 맥락 잇기 (11분)",
       "body": "허드의 AI딸깍이 11분 31초 동안, 몇 달을 써도 새 대화만 열면 배경을 처음부터 설명해야 하는 문제를 직접 확인하며 풉니다. 챗봇 앱의 메모리 요약과 서버 API 기반 지난 대화 검색은 기록의 일부만 보게 되는 한계가 있고(3:07), 개발자들이 배경 설명을 거의 안 하는 이유는 Claude Code·Codex·안티그래비티가 대화 기록을 내 컴퓨터에 파일로 남겨 터미널로 전체를 찾아볼 수 있기 때문이라고 설명합니다. 해법으로 메모리를 끄고 '업무일지'를 메모리처럼 쓰며 AGENTS.md로 매번 읽게 만들고 매일 자동으로 쓰게 하는 방법(6:39~7:48)을 보여 주고, 업무일지 자동 작성·AGENTS.md 세팅 프롬프트는 고정 댓글에 올려 뒀다고 합니다. 모바일·원격 사용 같은 코딩 에이전트의 현실적인 단점(9:00)도 짚으며, 요약은 설명란·챕터 기준입니다.",
@@ -158,19 +249,6 @@
       "curatedAt": "2026-12-03T23:13:08Z"
     },
     {
-      "id": "curated-20261204-geeknews-ephyra-agentic-property-testing-ko",
-      "title": "Ephyra — 에이전트가 테스트 입력 생성기를 스스로 고치는 속성 기반 테스트 라이브러리: 오픈소스 14개에서 버그 349건, DuckDB `LIMIT 1`이 3행을 돌려준 사례 (GeekNews)",
-      "body": "Datadog 연구진이 공개한 Ephyra(MIT, Rust 기반, Python·C++ 프로젝트도 테스트 가능)는 '정렬 전후에 각 원소의 개수가 같아야 한다'처럼 지켜야 할 조건을 정해 두고 다양한 입력을 자동으로 만들어 검사하는 속성 기반 테스트에, AI 에이전트가 입력을 만드는 코드 자체를 개선하게 합니다. 테스트가 실행한 코드 범위를 보고 아직 지나가지 않은 경로를 지나도록 생성기를 고치며, 입력 형식과 제약을 넣어 두면 SQL 쿼리처럼 구조가 있는 입력도 유효한 형태로 다양하게 시험하고, 실패한 입력은 같은 문제를 일으키는 더 작은 예제로 줄여 회귀 사례로 보관합니다. 오픈소스 프로젝트 14개에서 버그 349건을 찾아 300건을 보고했고 DuckDB에서는 `LIMIT 1`인데 결과가 3행 나온 사례도 찾았다고 하니, 에이전트가 쓴 코드를 사람이 줄마다 읽는 대신 속성과 커버리지로 자동 검증하는 아이디어로 참고할 만합니다. 수치는 연구진 발표이고 이 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Ephyra - a property-based testing library where an agent improves its own input generators: 349 bugs across 14 open-source projects, including a DuckDB `LIMIT 1` that returned 3 rows (GeekNews)",
-      "bodyEn": "Ephyra, released by Datadog researchers (MIT, Rust-based, able to test Python and C++ projects too), adds an AI agent to property-based testing, where you state a condition that must hold, such as 'each element count is the same before and after sorting', and inputs are generated automatically to check it. The agent improves the code that generates the inputs itself: it looks at which code the tests covered and fixes the generator so it reaches paths not yet visited; with input formats and constraints supplied, structured inputs such as SQL queries stay valid while varying; and a failing input is shrunk to a smaller example of the same problem and kept as a regression case. The researchers report 349 bugs found across 14 open-source projects with 300 reported, including a DuckDB query with `LIMIT 1` that returned 3 rows, which makes it a useful idea for verifying agent-written code through properties and coverage instead of reading every line. The figures are the researchers' own, and this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · datadog-labs/ephyra",
-      "sourceUrl": "https://news.hada.io/topic?id=38271",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-03T00:30:03Z",
-      "curatedAt": "2026-12-03T23:13:08Z"
-    },
-    {
       "id": "curated-20261203-yt-sajangnim-claude-code-30-tips-ko",
       "title": "사장님은 말만 합니다: Claude Code 꿀팁 30개를 직접 실험했더니 확실한 건 8개 — worktree 병렬 81→42초, SPEC.md 먼저, 끝날 때 테스트 훅, auto 모드로 허락 버튼 7→0번 (8분)",
       "body": "X(트위터)에서 좋아요를 많이 받은 Claude Code 꿀팁 30개를 빵집 웹사이트(192줄)·게임(41,510줄)·웹 서비스(82,641줄)에서 팁을 쓴 판과 안 쓴 판으로 비교했더니 확실한 효과가 난 건 8개였다고 합니다(12월 2일). 작업 폴더(worktree)를 나눠 Claude를 동시에 돌리면 81초가 42초로, '지금까지 알게 된 걸로 처음부터 깔끔하게 다시 짜 줘'를 시키면 코드 품질이 5점에서 9점으로, 만들기 전에 SPEC.md에 할 일과 예외 상황부터 적게 하면 챙긴 예외가 2가지에서 7가지로 늘었습니다. 일이 끝날 때 테스트를 자동으로 돌리는 훅은 큰 게임 프로젝트에서 깨진 테스트를 2개에서 0개로 줄였고, `claude --permission-mode auto`는 허락 버튼을 7번에서 0번으로 만들었습니다. 대부분 갈래당 1~2번 돌린 결과(총 518번, API 요금표 환산 약 1,124달러)라 숫자보다 어떤 팁이 통하는지 가려 보는 용도로 보면 되고, 요약은 설명란·챕터 기준입니다.",
@@ -182,84 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=oTaEmpnUrPA",
       "createdAt": "2026-12-02T13:06:15Z",
       "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "curated-20261203-yt-minhyeok-codex-always-on-assistant-ko",
-      "title": "민혁 Minhyeok: 닷츠 말고 짭츠 만들기 — Codex로 메일을 지켜보다 먼저 말을 거는 상시형 AI 비서, AGENTS.md·비서노트.md·크론 설계와 6시간에 40만 원 나온 크론 사연 (34분)",
-      "body": "민혁 Minhyeok이 12월 1일 라이브를 편집한 34분 17초 영상에서, 메일을 살펴보다 알릴 일이 생기면 먼저 말을 거는 ChatGPT의 상시형 에이전트 '닷츠'와 같은 방식의 비서를 Codex로 직접 만듭니다. Codex 프로젝트에 AGENTS.md와 비서노트.md로 비서 규칙을 쓰고, 아침 브리핑과 예약 작업(크론)으로 메일을 주기적으로 확인하게 한 뒤 월세 미납 메일로 시험하며, 이미 처리한 일은 다시 알리지 않는 규칙을 더하고 Git으로 상태를 저장합니다. 크론을 잘못 맡겨 1분마다 메일함을 확인하는 바람에 약 6시간 만에 40만 원이 청구된 실제 사연도 소개하니, 예약 작업은 실행 주기부터 정하고 사용량 한도와 결제 알림을 먼저 설정해야 합니다. 설명란·챕터 기준 요약이며 기능과 요금제 범위는 달라질 수 있다고 영상이 밝힙니다.",
-      "titleEn": "Minhyeok: build your own 'dots' - an always-on AI assistant in Codex that watches your mail and speaks up first, with AGENTS.md, a notes file, cron design and the cron that cost 400,000 KRW in 6 hours (34 minutes)",
-      "bodyEn": "In a 34m17s video edited from a December 1 livestream, Minhyeok builds with Codex an assistant that works like ChatGPT's always-on agent 'dots', which watches your mail and speaks up first when something needs your attention. In a Codex project they write the assistant's rules in AGENTS.md and a notes file, set up a morning briefing and scheduled jobs (cron) that check mail periodically, test with an unpaid-rent email, add a rule so already-handled items are not announced again, and save the state with Git. The video also tells the true story of a cron job set to check the inbox every minute that billed about 400,000 KRW in roughly six hours, so decide the run interval first and set usage limits and billing alerts before scheduling anything. This summary follows the description and chapters, and the video notes that features and plan coverage may change.",
-      "sourceName": "YouTube · 민혁 Minhyeok",
-      "sourceUrl": "https://www.youtube.com/watch?v=Bwic57oCTro",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=Bwic57oCTro",
-      "createdAt": "2026-12-02T09:00:04Z",
-      "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "curated-20261203-yt-z2zlife-google-21-line-research-skill-ko",
-      "title": "지투지: 구글이 공개한 21줄 리서치 스킬, 프롬프트와 뭐가 다른가 — 질문을 3~5개 각도로 쪼개 병렬 서브에이전트에 맡기고 1차 출처만 검증하는 절차를 파일로 남기기 (17분)",
-      "body": "지투지가 16분 50초 동안 구글 데모랩(google-gemini/demolab)이 공개한 21줄짜리 텍스트 파일 '리서치 스킬'이 거대 프롬프트와 어떻게 다른지 풉니다(12월 2일). 이 파일은 질문하는 법이 아니라 AI가 일하는 절차를 정해, 큰 질문을 3~5개 각도로 강제로 쪼개고 병렬 서브에이전트(허브 앤 스포크)로 조사시키며 블로그 요약이나 재인용은 빼고 1차 출처만 검증하게 합니다. 프롬프트는 쓸 때마다 확률적으로 달라지지만 절차는 코드베이스에 남는 자산이라며, 시장조사·경쟁사 분석 같은 반복 업무를 조사·요약·검증 세 단계 절차로 적어 두라고 권합니다. 구글 블라인드 평가에서 90% 이상이 선호했다는 주장은 통제된 환경에서 최적화됐다는 의혹이 있다고 영상도 짚으며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Z2Z: Google's 21-line research skill, and how it differs from a prompt - split a question into 3-5 angles, hand them to parallel subagents, verify primary sources only, and keep the procedure as a file (17 minutes)",
-      "bodyEn": "In 16m50s Z2Z (지투지) explains how a 21-line text file, a 'research skill' published by Google's demolab (google-gemini/demolab), differs from a giant prompt (December 2). The file does not teach how to ask; it defines the procedure the AI follows, forcing a big question to be split into 3-5 angles, researched by parallel subagents in a hub-and-spoke layout, with blog summaries and re-citations excluded and only primary sources verified. A prompt varies probabilistically each time but a procedure stays in the codebase as an asset, so the video suggests writing repeat work such as market research or competitor analysis down as a three-step procedure of research, summary and verification. The claim that over 90% preferred it in Google's blind evaluation comes with suspicions of optimization in a controlled setting, which the video itself points out; this summary follows the description and chapters.",
-      "sourceName": "YouTube · 지투지 - 지식에서 지혜로",
-      "sourceUrl": "https://www.youtube.com/watch?v=EGDmEV8XRaE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=EGDmEV8XRaE",
-      "createdAt": "2026-12-02T06:00:18Z",
-      "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "curated-20261203-geeknews-slop-code-patterns-ko",
-      "title": "슬롭 코드 패턴 총정리 — AI가 쓴 코드에서 찾은 맥가이버 클래스·중복 검증·편집증 주도 테스트를 슬롭 정도 3단계와 위험도 3단계로 나눠 고치는 법 (GeekNews)",
-      "body": "GeekNews(12월 2일)에 소개된 글은 겉보기엔 멀쩡하지만 코드만 늘리고 유지보수를 어렵게 만드는 '슬롭' 코드를 AI가 쓴 코드에서 찾은 패턴별로 정리하고, 슬롭 정도 3단계와 위험도 3단계(사소한 흠·유해함·시한폭탄)로 나눠 고치는 방법까지 적었습니다. 목적이 불분명한 저수준 클래스를 만드는 '맥가이버 클래스'는 시한폭탄급이고, 정렬된 목록을 만든 뒤 다시 정렬 여부를 검사하는 중복 검증은 `SortedVec<T>` 같은 타입으로 보장하면 검사를 지울 수 있다고 합니다. 일어나지 않는 일만 확인하거나 함수의 모든 줄(로그 수준까지)을 감시하는 테스트는 유해하니 지우는 편이 낫고, 이름은 평범하고 명확하게 지으라고 합니다. 에이전트가 쓴 코드를 리뷰할 때 체크리스트로 쓰기 좋으며, 필자는 본문과 코드 생성에 LLM을 쓰지 않았다고 밝힙니다. 이 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "A field guide to slop code patterns - MacGyver classes, redundant validation and paranoia-driven tests found in AI-written code, graded on three levels of sloppiness and three levels of danger (GeekNews)",
-      "bodyEn": "A post featured on GeekNews (December 2) catalogs 'slop', code that looks fine but adds lines and makes maintenance harder, by pattern found in AI-written code, rating each on three levels of sloppiness and three levels of danger (minor flaw, harmful, time bomb) and saying how to fix it. The 'MacGyver class', a low-level primitive with no clear purpose, is rated a time bomb, and redundant checks such as re-verifying that a list is sorted right after building it can be deleted if a type like `SortedVec<T>` guarantees the property. Tests that only check things that never happen, or that watch every line of a function down to the log level, are harmful and better deleted, and names should be plain and clear. It works well as a checklist when reviewing code an agent wrote, and the author says no LLM was used for the text or code. This summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · ohadravid.github.io",
-      "sourceUrl": "https://news.hada.io/topic?id=38212",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-02T00:03:52Z",
-      "curatedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "curated-20261202-hn-claude-5min-cache-23pct-bill",
-      "title": "Claude의 5분 캐시 타이머가 코딩 비용의 23% — 자리를 5~30분 비우면 같은 가격의 GPT보다 쉬는 시간 비용이 34배, 유휴 4분 30초에 max_tokens 0 핑으로 약 8~9% 절감 (Hacker News 303점)",
-      "body": "Requesty가 2026년 10월 24일~11월 22일 코딩 에이전트(Claude Code·OpenCode·Codex·Pi·Kilo) 트래픽 30일치를 분석했더니 Claude 요금의 23.1%가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 나갔고 GPT는 9.3%였습니다(Hacker News 12월 1일, 303점). 기본 캐시 수명이 Claude는 5분, GPT-6.1 Sol은 30분이라서 입력 100만 토큰당 2달러로 같은 Sonnet 5.5와 GPT-6.1 Sol도 5~30분 쉬는 한 번의 기대 비용이 0.28달러 대 0.008달러로 벌어지고, 21만 토큰 Opus 5.5 세션에서 8분만 쉬어도 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 처음부터 1시간 캐시를 켜면 세션의 87~89%가 오히려 더 내고, 유휴 4분 30초쯤에 마지막 요청을 `max_tokens: 0`으로 다시 보내는 keep-alive 핑을 대화가 깊은 스레드에만 걸면 순절감이 약 8~9%로 가장 낫다고 합니다. 내 몫은 로그에서 300초 넘게 쉰 뒤 `cache_creation_input_tokens`가 프롬프트 크기만큼 튀는 턴을 세어 보면 알 수 있고, 수치는 이 회사 트래픽 기준이며 확장 사고·구조화 출력·강제 tool_choice·배치 요청에서는 핑이 거부됩니다.",
-      "titleEn": "Claude's 5-minute cache timer is 23% of the coding bill - a 5-30 minute break costs 34x more than on GPT at the same price, and a max_tokens 0 keep-alive ping after 4.5 idle minutes saves about 8-9% (Hacker News, 303 points)",
-      "bodyEn": "Requesty analyzed 30 days of coding-agent traffic (October 24 to November 22, 2026; Claude Code, OpenCode, Codex, Pi, Kilo) and found 23.1% of the Claude bill went to rebuilding prompt caches that expired while the developer was away, against 9.3% on GPT (Hacker News, December 1, 303 points). The default cache lifetime is 5 minutes on Claude and 30 minutes on GPT-6.1 Sol, so Sonnet 5.5 and GPT-6.1 Sol, both $2 per million input tokens, carry an expected cost of $0.28 versus $0.008 per 5-30 minute break, and on a 210,000-token Opus 5.5 session an 8-minute break turns a $0.04 cache read into a $1.05 cache write. Enabling the 1-hour cache from turn 1 makes 87-89% of sessions pay more, while a keep-alive ping that re-sends the last request with `max_tokens: 0` after about 4.5 idle minutes, applied only to deeper threads, saves roughly 8-9% net. To find your own share, count turns after more than 300 seconds of idling where `cache_creation_input_tokens` jumps to the full prompt size; the figures come from this company's traffic, and pings are rejected with extended thinking, structured outputs, forced tool_choice and batch requests.",
-      "sourceName": "Hacker News · requesty.ai",
-      "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-01T16:27:59Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261202-yt-codegganeun-herdr-agent-terminal-ko",
-      "title": "코드깎는노인: 코딩 에이전트 여러 개를 돌릴 때 누가 나를 기다리는지 한눈에 — 무료 오픈소스 터미널 도구 herdr로 화면 나누고 상태 보고 터미널을 닫아도 작업 유지 (17분)",
-      "body": "코드깎는노인이 17분 34초 동안 Claude Code·Codex 같은 코딩 에이전트를 여러 개 띄워 놓고 일하다가 다른 창에서 내 대답을 기다리는 에이전트를 놓치는 문제를 풀어 주는 무료 오픈소스 터미널 도구 herdr를 소개합니다. 설치(1:12)와 첫 화면(3:13), 화면을 나눠 여러 에이전트를 한눈에 관리하는 법(5:16), 에이전트가 나를 부를 때 알아채는 법(8:18)을 차례로 보여 주고 점 색깔로 상태를 바로 확인하는 방식을 설명합니다. 이어 터미널 창을 닫아도 뒤에서 작업이 계속 이어지게 하는 방법(13:16)과 쓰는 요령(16:20)으로 마무리합니다. 설명란·챕터 기준 요약이라 실제 동작은 직접 설치해 확인해야 합니다.",
-      "titleEn": "Coding Elder (코드깎는노인): see at a glance which agent is waiting for you when you run several - split panes, check status and keep jobs running after closing the terminal with the free open-source terminal tool herdr (17 minutes)",
-      "bodyEn": "In 17m34s the Korean channel 코드깎는노인 introduces herdr, a free open-source terminal tool for the problem that, with several coding agents like Claude Code and Codex running at once, it is easy to miss the one waiting for your answer in another window. It shows installation (1:12), the first screen (3:13), splitting the screen to manage several agents at once (5:16) and how to notice when an agent is calling you (8:18), explaining a status check by dot color. It ends with how to keep work running in the background even after you close the terminal window (13:16) and how to use it (16:20). This summary follows the description and chapters, so confirm the real behavior by installing it yourself.",
-      "sourceName": "YouTube · 코드깎는노인",
-      "sourceUrl": "https://www.youtube.com/watch?v=ackg54pES1E",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=ackg54pES1E",
-      "createdAt": "2026-12-01T12:35:08Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
-    },
-    {
-      "id": "curated-20261202-yt-jibaek-agent-brief-five-slots-ko",
-      "title": "김지백: AI 에이전트에게 일 시키는 법 딱 5가지 — AI는 모르는 빈칸을 지어내니 내가 먼저 채우고, 의뢰서를 역할·상황·요청·형식·조건 5칸으로 쓰기 (17분)",
-      "body": "외부강사 김지백(모두의 AI 교육)이 직원 대상 AI 교육 현장 강의 1편을 16분 51초로 담았습니다. AI는 모르는 빈칸을 그럴듯하게 지어 채우니(가짜 판례 번호 사례, 0:43) 일을 시키기 전에 내가 먼저 채우라며, 에이전트에게 넘기는 의뢰서를 역할(4:03)·상황(5:00)·요청(5:47)·형식(6:47)·조건(7:22) 5칸으로 나눠 직접 써 보게 합니다. 5칸 복붙 틀은 고정 댓글에 있고 칸만 채우면 의뢰서를 써 주는 무료 도구 '모두의 API'(modu-api.web.app)도 소개하며, 다섯 칸이면 80점이고 나머지 20점은 다듬기라고 정리합니다. 설명란·챕터 기준 요약입니다.",
-      "titleEn": "Kim Jibaek: just five things to remember when assigning work to an AI agent - AI invents whatever blank you leave, so fill it first and write a brief with five slots: role, situation, request, format and conditions (17 minutes)",
-      "bodyEn": "Guest lecturer Kim Jibaek (모두의 AI 교육) packs the first on-site lecture of an employee AI training into 16m51s. Because AI fills a blank it does not know with something plausible (a fake case-number example, 0:43), he says to fill the blanks yourself before assigning work, and has you write the brief handed to an agent in five slots: role (4:03), situation (5:00), request (5:47), format (6:47) and conditions (7:22). The five-slot copy-paste template is in the pinned comment, he introduces a free tool, '모두의 API' (modu-api.web.app), that writes the brief once the slots are filled, and sums up that five slots get you to 80 points while the other 20 is polishing. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 외부강사 김지백 (모두의 AI 교육)",
-      "sourceUrl": "https://www.youtube.com/watch?v=xjFkdFPqQpA",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=xjFkdFPqQpA",
-      "createdAt": "2026-12-01T12:00:35Z",
-      "curatedAt": "2026-12-01T23:16:23Z"
     }
   ]
 }

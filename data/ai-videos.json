@@ -1,6 +1,90 @@
 {
-  "generatedAt": "2026-12-04T23:10:01Z",
+  "generatedAt": "2026-12-05T23:13:25Z",
   "videos": [
+    {
+      "id": "vid-izih-hurd-overnight-skill-ko",
+      "youtubeId": "IzIhztqYAMc",
+      "category": "tip",
+      "title": "내가 빠져야 AI가 밤새 일합니다 (스킬 포함)",
+      "titleEn": "AI Works Overnight Only When You Step Out (Skill Included)",
+      "descKo": "자기 전 5줄 합의(합격 기준은 숫자·건드려도 되는 선·다른 눈 검사)와 아침 5칸 브리핑, /overnight 스킬로 한글 폰트 엔진을 밤새 돌린 기록 (12분, 설명란·챕터 기준).",
+      "descEn": "A five-line bedtime agreement (numeric pass criteria, off-limits lines, an independent check), a five-slot morning briefing and a real overnight run of the /overnight skill on a Hangul font engine (12 minutes, Korean; summarized from the description and chapters).",
+      "channel": "허드의 AI딸깍",
+      "publishedAt": "2026-12-05T15:47:56Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-xj8q-surya-antigravity-rate-limit-fixes",
+      "youtubeId": "Xj8qsdO79SU",
+      "category": "tip",
+      "title": "Google Antigravity 사용량 한도, 4배 아끼는 5가지 해결책",
+      "titleEn": "Google Antigravity Rate Limit? 5 Fixes That Saved Me 4X",
+      "descKo": "같은 앱을 두 방식으로 만들어 한도 1% 대 4%를 비교하고, Gemini 캐싱 규칙 5가지, /usage·/context·/effort·/compact, 모델 전환 대신 Orchestrator, gemini.md에 넣을 것을 정리 (12분, 설명란·챕터 기준).",
+      "descEn": "Builds the same app two ways to compare 1% versus 4% of the limit, then covers five Gemini caching rules, /usage, /context, /effort and /compact, using Orchestrator instead of switching models, and what belongs in gemini.md (12 minutes; summarized from the description and chapters).",
+      "channel": "AI with Surya",
+      "publishedAt": "2026-12-05T01:00:00Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-djb-rileybrown-chatgpt-dots-rockets",
+      "youtubeId": "djB-2L5STiA",
+      "category": "usecase",
+      "title": "ChatGPT 닷, 드디어 제대로 쓰는 법 (작업 대신 책임을 맡기는 ROCKETS 틀)",
+      "titleEn": "I Finally Figured Out ChatGPT Dots (It's Scary Good)",
+      "descKo": "무엇을 넘기고 무엇은 승인받고 언제 업데이트를 받을지 정하는 ROCKETS 틀로 편집자 막힘 감시·근무 시험 추적·긴 영상 자동 클립을 닷에 맡기는 법 (20분, 설명란·챕터 기준, OpenAI 후원 영상).",
+      "descEn": "The ROCKETS template for deciding what to hand off, what needs approval and when to get updates, applied to keeping an editor unblocked, tracking a work trial and auto-clipping long videos with Codex (20 minutes; summarized from the description and chapters; sponsored by OpenAI).",
+      "channel": "Riley Brown",
+      "publishedAt": "2026-12-04T22:11:04Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-dgdj-freecodecamp-parallel-agents-mobile-apps",
+      "youtubeId": "DGDjlGCrHB0",
+      "category": "usecase",
+      "title": "병렬 AI 에이전트로 iOS·Android 앱 만들기 (Claude Code·Expo QA Swarm)",
+      "titleEn": "Build iOS & Android Apps Using Parallel AI Agents",
+      "descKo": "Claude Code·React Native·Expo로 여행 플래너 앱을 계획부터 만들고, 브라우저의 클라우드 iOS·Android 시뮬레이터에서 Expo QA Swarm의 병렬 에이전트가 기능을 자동 테스트 (41분, 설명란·챕터 기준, 스폰서·강의 홍보 포함).",
+      "descEn": "Builds a travel planner app with Claude Code, React Native and Expo from the plan onward, then lets parallel agents in Expo's QA Swarm test it automatically on cloud iOS and Android simulators in the browser (41 minutes; summarized from the description and chapters; includes sponsor and course promotion).",
+      "channel": "freeCodeCamp.org",
+      "publishedAt": "2026-12-04T15:25:01Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-ajdh-rootai-ai-engineering-five-stages-ko",
+      "youtubeId": "aJDHU_D8bow",
+      "category": "lecture",
+      "title": "비개발자를 위한 AI 엔지니어링 5단계, 프롬프트부터 그래프까지 20분 정리",
+      "titleEn": "AI Engineering in 5 Stages for Non-Developers: From Prompts to Graphs in 20 Minutes",
+      "descKo": "프롬프트·컨텍스트(컨텍스트 로트)·하네스·루프(검사 AI)·그래프 엔지니어링을 신입사원 비유와 조사·작성·검수 업무 흐름도로 정리한 입문 강의 (20분, 설명란·챕터 기준, 오프라인 강의 안내 포함).",
+      "descEn": "An introductory lesson on prompt, context (including context rot), harness, loop (with a checker AI) and graph engineering using a new-hire analogy and a research-write-review workflow chart (20 minutes, Korean; summarized from the description and chapters; includes an offline class notice).",
+      "channel": "이동훈의 루트AI",
+      "publishedAt": "2026-12-04T09:41:29Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-rrmr-kimyounggam-subagent-vs-skill-ko",
+      "youtubeId": "RrMRqB1grdU",
+      "category": "tip",
+      "title": "클로드 코드 에이전트 스킬, 앤트로픽은 왜 \"에이전트 말고 스킬\"을 만들라고 했을까?",
+      "titleEn": "Claude Code Agent Skills: Why Did Anthropic Say \"Build Skills, Not Agents\"?",
+      "descKo": "서브에이전트와 스킬을 같은 과제로 3번씩 비교하고, .claude/agents의 서브에이전트를 SKILL.md로 옮기는 법과 /skills·/context 확인법, 서브에이전트를 남겨 둘 때를 정리 (9분, 설명란·챕터 기준).",
+      "descEn": "Compares subagents and skills on the same task three times each, then shows how to turn a .claude/agents subagent into a SKILL.md, check it with /skills and /context, and when to keep a subagent (9 minutes, Korean; summarized from the description and chapters).",
+      "channel": "킴영감 코딩 캠프",
+      "publishedAt": "2026-12-04T07:17:45Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
+    {
+      "id": "vid-xa72-aneun-gaebalja-vibe-coding-beginner-ko",
+      "youtubeId": "xa72PFAZMPI",
+      "category": "lecture",
+      "title": "바이브코딩에 \"바\"도 모르시는 분들 오세요 (2027ver)",
+      "titleEn": "Vibe Coding for Absolute Beginners (2027 Version)",
+      "descKo": "바이브코딩이 무엇인지, 어떤 도구를 구독할지, 데스크톱 앱 설치와 첫 명령, 같은 명령인데 결과가 다른 이유, 결과 개선과 배포, 본질 3가지와 왕초보 팁 (15분, 설명란·챕터 기준).",
+      "descEn": "What vibe coding is, which tool to subscribe to, installing the desktop app and giving the first command, why the same command gives different results, improving and deploying the result, plus three core ideas and beginner tips (15 minutes, Korean; summarized from the description and chapters).",
+      "channel": "아는개발자",
+      "publishedAt": "2026-12-03T12:38:09Z",
+      "addedAt": "2026-12-05T23:13:25Z"
+    },
     {
       "id": "vid-lykk-makerevan-cognitive-surrender-ko",
       "youtubeId": "lyKkF1N8r4I",
@@ -74,18 +158,6 @@
       "addedAt": "2026-12-04T23:10:01Z"
     },
     {
-      "id": "vid-7e5u-hurd-ai-memory-worklog-agentsmd-ko",
-      "youtubeId": "7e5uTb3jXX0",
-      "category": "tip",
-      "title": "AI가 지난 대화를 전부 기억하게 만드는 법",
-      "titleEn": "How to Make AI Remember All of Your Past Conversations",
-      "descKo": "챗봇 메모리·지난 대화 검색의 한계를 확인하고, 코딩 에이전트의 로컬 대화 기록을 터미널로 탐색하며 메모리 대신 '업무일지'와 AGENTS.md로 맥락을 잇고 매일 자동화하는 방법 (12분, 설명란·챕터 기준).",
-      "descEn": "Checks the limits of chatbot memory and past-chat search, then shows how to search a coding agent's local chat logs from the terminal and carry context with a 'work journal' and AGENTS.md updated daily instead of memory (12 minutes, Korean; summarized from the description and chapters).",
-      "channel": "허드의 AI딸깍",
-      "publishedAt": "2026-12-02T23:51:46Z",
-      "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
       "id": "vid-asvl-codegganeun-codex-agent-internals-ko",
       "youtubeId": "AsvlDbocZVE",
       "category": "lecture",
@@ -108,78 +180,6 @@
       "channel": "마일드코드",
       "publishedAt": "2026-12-03T11:06:58Z",
       "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
-      "id": "vid-suql-aimilkit-harness-mcp-skills-ko",
-      "youtubeId": "sUqLhdyivj8",
-      "category": "lecture",
-      "title": "AI한테 일 시키려면 이 3개는 달아야 합니다 | 하네스·MCP·스킬 20분 정리 (비개발자용)",
-      "titleEn": "You Need to Attach These 3 Things to Make AI Work | Harness, MCP and Skills in 20 Minutes (for Non-Developers)",
-      "descKo": "같은 클로드에 같은 부탁을 해도 폴더 접근 여부에 따라 결과가 갈리는 사례로 하네스·MCP(무료 계정 캘린더 연결 실습)·스킬(SKILL.md)의 역할을 풀고 뭐부터 하면 되는지 정리 (20분, 설명란·챕터 기준).",
-      "descEn": "Uses the same request to Claude giving different results depending on folder access to explain what a harness, MCP (with a calendar hands-on on a free account) and skills (SKILL.md) each do and where to start (20 minutes, Korean; summarized from the description and chapters).",
-      "channel": "AI 밀키트",
-      "publishedAt": "2026-12-02T06:48:31Z",
-      "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
-      "id": "vid-q2ey-bytegrad-ai-software-factory-port",
-      "youtubeId": "q_2Ey-gZEYI",
-      "category": "usecase",
-      "title": "시니어 엔지니어는 AI 소프트웨어 공장을 이렇게 만든다",
-      "titleEn": "How Senior Engineers Build An AI Software Factory",
-      "descKo": "Port의 Context Lake·저장소 기록과 티켓 워크플로로 실제 버그 티켓을 GitHub Actions의 Claude Code가 초안 PR로 고치고 사람이 리뷰·테스트하는 흐름 시연 (13분, 설명란·챕터 기준, Port 후원 영상).",
-      "descEn": "Demonstrates a ticket workflow with Port's Context Lake and repository records in which Claude Code in GitHub Actions turns a real bug ticket into a draft PR that a human reviews and tests (13 minutes; summarized from the description and chapters; sponsored by Port).",
-      "channel": "ByteGrad",
-      "publishedAt": "2026-12-02T07:56:28Z",
-      "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
-      "id": "vid-kwlb-outskill-claude-code-5-rules",
-      "youtubeId": "KwlbUcj6Gic",
-      "category": "lecture",
-      "title": "Claude Code 제대로 쓰는 법: 프롬프트 5가지 규칙 (Claude Code 마스터리 1강)",
-      "titleEn": "How to Use Claude Code Like a Pro (Just 5 Rules)",
-      "descKo": "엑셀·CSV·메모 22개를 판매 대시보드로 바꾸며 5가지 규칙(작업자의 첫날처럼 브리핑, 이유까지 설명, 하지 말 것 먼저, 만들기 전에 계획, 반복)과 원본이 그대로인지 확인하는 신뢰 점검을 보여 주는 입문 강의 (22분, 설명란 기준).",
-      "descEn": "A beginner lesson that turns 22 Excel, CSV and note files into a sales dashboard while teaching five rules - brief it like the builder's first day, give the why, set the don'ts, plan before building, iterate - plus a check that the original files stayed untouched (22 minutes; summarized from the description).",
-      "channel": "Outskill",
-      "publishedAt": "2026-12-02T14:30:10Z",
-      "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-otae-sajangnim-claude-code-30-tips-8-work-ko",
-      "youtubeId": "oTaEmpnUrPA",
-      "category": "tip",
-      "title": "클로드 코드 초보가 꼭 알아야 할 꿀팁 | 30개 직접 해 봤더니 확실한 건 8개",
-      "titleEn": "Claude Code Beginner Tips You Must Know | I Tested 30, Only 8 Clearly Work",
-      "descKo": "X에서 인기 있는 꿀팁 30개를 팁 없이·팁 쓰고 비교해 worktree 병렬 81→42초, SPEC.md 먼저, 끝날 때 테스트 훅, auto 모드 등 확실한 8개를 추림 (8분, 설명란·챕터 기준).",
-      "descEn": "Thirty popular X tips tested with and without each one: parallel worktrees 81s to 42s, SPEC.md first, a run-tests-when-done hook and auto mode were the clear winners (8 minutes, Korean; summarized from the description and chapters).",
-      "channel": "사장님은 말만 합니다",
-      "publishedAt": "2026-12-02T13:06:15Z",
-      "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-bwic-minhyeok-codex-always-on-assistant-ko",
-      "youtubeId": "Bwic57oCTro",
-      "category": "usecase",
-      "title": "닷츠 말고 짭츠 만들기｜Codex로 나만의 상시형 AI 비서 만들어 보기",
-      "titleEn": "Make Your Own 'Dots' Clone: Building an Always-On Personal AI Assistant with Codex",
-      "descKo": "AGENTS.md·비서노트.md로 규칙을 만들고 아침 브리핑과 예약 작업(크론)으로 메일을 확인하는 비서를 만들며, 크론 주기를 잘못 잡아 6시간에 40만 원이 나온 사연과 Git 상태 저장까지 (34분, 설명란·챕터 기준).",
-      "descEn": "Building a Codex assistant with AGENTS.md and a notes file, a morning briefing and cron-scheduled mail checks, including the story of a cron set to run every minute that cost 400,000 KRW in six hours, and saving state with Git (34 minutes, Korean; summarized from the description and chapters).",
-      "channel": "민혁 Minhyeok",
-      "publishedAt": "2026-12-02T09:00:04Z",
-      "addedAt": "2026-12-02T23:14:39Z"
-    },
-    {
-      "id": "vid-egdm-z2zlife-google-21-line-research-skill-ko",
-      "youtubeId": "EGDmEV8XRaE",
-      "category": "tip",
-      "title": "구글이 공개한 21줄 리서치 스킬, 프롬프트와 뭐가 다른가",
-      "titleEn": "Google's 21-Line Research Skill: How Is It Different from a Prompt?",
-      "descKo": "프롬프트는 확률적 생성, 스킬은 고정된 절차라며 큰 질문을 3~5개 각도로 쪼개 병렬 서브에이전트가 조사하고 1차 출처만 검증하게 하는 구글 데모랩 스킬을 해설하고 90% 선호도 주장에 대한 비판도 짚음 (17분, 설명란·챕터 기준).",
-      "descEn": "Explains a 21-line Google demolab skill that splits a big question into 3-5 angles, researches them with parallel subagents and verifies primary sources only - a procedure rather than a prompt - and notes the criticism of its 90% preference claim (17 minutes, Korean; summarized from the description and chapters).",
-      "channel": "지투지 - 지식에서 지혜로",
-      "publishedAt": "2026-12-02T06:00:18Z",
-      "addedAt": "2026-12-02T23:14:39Z"
     }
   ]
 }
