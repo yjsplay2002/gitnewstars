@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-05T23:13:25Z",
+  "generatedAt": "2026-12-06T23:12:00Z",
   "videos": [
+    {
+      "id": "vid-o7dn-maddyzhang-claude-code-outdated",
+      "youtubeId": "O7DN7V65F4k",
+      "category": "tip",
+      "title": "클로드 코드에 대해 알던 건 이미 낡았습니다 — 시니어 엔지니어의 최신 사용법",
+      "titleEn": "Everything You Know About Claude Code Is OUTDATED",
+      "descKo": "시니어 소프트웨어 엔지니어가 데스크톱 앱·병렬 세션·음성 모드, 플랜 모드와 Auto Mode, 훅·테스트·goal로 스스로 검증시키기, Code Review, CLAUDE.md·스킬·MCP 구조, 예약 작업 자동화까지 정리 (12분, 영어, 설명란·챕터 기준, Claude Code 체험 링크 포함).",
+      "descEn": "A senior software engineer covers the desktop app, parallel sessions and voice mode, plan mode and Auto Mode, making Claude verify its own work with hooks, tests and goal, Code Review, structuring CLAUDE.md, skills and MCP, and scheduled tasks (12 minutes; summarized from the description and chapters; includes a Claude Code trial link).",
+      "channel": "Maddy Zhang",
+      "publishedAt": "2026-12-06T16:00:40Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
+    {
+      "id": "vid-zqgo-jason-antigravity-swarm-vs-run-workflow-ko",
+      "youtubeId": "zQgOxh8PgT0",
+      "category": "tip",
+      "title": "구글 안티그래비티 /swarm vs /run-workflow 완벽 정리, 속도 3배·비용 10배 언제 뭘 켜야 이득일까?",
+      "titleEn": "Google Antigravity /swarm vs /run-workflow Explained: 3x Speed, 10x Cost - When to Use Which?",
+      "descKo": "공용 게시판 TF팀 /swarm과 조립 라인 /run-workflow의 구조와 4대 블록, 7대 작업 모드 선택 기준, 설명란이 인용한 12시간 벤치마크(속도 3배+ 대 토큰 10.2배, 규칙 없는 /swarm 65.8점)와 읽기 전용 첫 체험 프롬프트 (17분, 설명란·챕터 기준).",
+      "descEn": "Explains /swarm (a task force on a shared board) versus /run-workflow (an assembly line of four blocks), a 7-mode selection guide, the 12-hour benchmark the description cites (3x+ speed versus 10.2x tokens, 65.8 for /swarm without rules) and read-only first-try prompts (17 minutes, Korean; summarized from the description and chapters; figures are the description's claims).",
+      "channel": "제이슨의 AI 이야기",
+      "publishedAt": "2026-12-06T00:30:53Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
+    {
+      "id": "vid-ahpa-citizendev9c-claude-code-beginner-ko",
+      "youtubeId": "ahpARmQGRZ0",
+      "category": "lecture",
+      "title": "클로드 코드 처음이면 이 영상부터 보세요! (초보자 실습 가이드 포함)",
+      "titleEn": "Start Here If You're New to Claude Code (Beginner Practice Guide Included)",
+      "descKo": "데스크톱 앱에서 Code 열기, CLAUDE.md로 규칙 정하기, Gmail 커넥터, 깃 저장점, 플러그인과 skill-creator로 내 스킬 만들고 시험하기, 훅으로 메일 발송 막기, 로컬·클라우드 예약 실행을 연습 파일로 따라 하기 (48분, 설명란·챕터 기준).",
+      "descEn": "Open Code in the desktop app, set rules in CLAUDE.md, connect Gmail, use git save points, build and test your own skill with plugins and skill-creator, block mail sending with a hook and schedule local and cloud runs, following practice files (48 minutes, Korean; summarized from the description and chapters).",
+      "channel": "시민개발자 구씨",
+      "publishedAt": "2026-12-05T11:30:08Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
+    {
+      "id": "vid-65tt-jaychoi-claude-code-mode-token-78-ko",
+      "youtubeId": "65TTOLYFYh8",
+      "category": "tip",
+      "title": "클로드 한도가 빨리 닳는 진짜 이유, 설정 한 줄로 토큰 78% 줄였습니다",
+      "titleEn": "The Real Reason Your Claude Limit Runs Out Fast: One Setting Cut Tokens by 78%",
+      "descKo": "앤트로픽이 클로드 코드에 내놓은 Code Mode로 같은 일의 토큰이 51만에서 11만으로 줄어든 비교와 토큰이 새는 곳, 원리, 켤 때를 정리 (7분, 설명란·챕터 기준).",
+      "descEn": "Compares Anthropic's Code Mode in Claude Code, where the same job dropped from 510,000 to 110,000 tokens, plus where tokens leak, how it works and when to turn it on (7 minutes, Korean; summarized from the description and chapters).",
+      "channel": "Jay Choi | 인디해커 라이프",
+      "publishedAt": "2026-12-05T10:00:37Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
+    {
+      "id": "vid-gcuo-kimflip-skills-over-mcp-ko",
+      "youtubeId": "gcUO4aQHc3I",
+      "category": "lecture",
+      "title": "MCP 그만좀 죽여주세요. 업글되어 돌아 왔다. — Skills over MCP 파헤치기",
+      "titleEn": "Stop Killing MCP, It Came Back Upgraded: Digging into Skills over MCP",
+      "descKo": "MCP 서버가 skill:// 리소스로 스킬을 내려 주는 Skills over MCP의 구조, pull-request-code-review 스킬 뜯어보기, Claude Code에서 달라지는 3가지, 컨텍스트 비판에 대한 답과 주의점 (11분, 설명란·챕터 기준, 저자 책 홍보 포함).",
+      "descEn": "How Skills over MCP lets an MCP server serve skills as skill:// resources, a teardown of a pull-request-code-review skill, three changes in Claude Code, the answer to the context-cost criticism and caveats (11 minutes, Korean; summarized from the description and chapters; promotes the author's book).",
+      "channel": "김플립 - LLM 코딩",
+      "publishedAt": "2026-12-01T03:30:18Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
+    {
+      "id": "vid-ia6t-csdojo-7-agent-orchestration-patterns",
+      "youtubeId": "IA6tr2Vq-3s",
+      "category": "lecture",
+      "title": "연구로 뒷받침된 에이전트 오케스트레이션 패턴 7가지",
+      "titleEn": "7 Agent Orchestration Patterns Backed by Research",
+      "descKo": "빌더와 검증자 분리, 병렬 레인, 자동 평가 Best of N, 모델 위원회, 전문 리뷰어 팀, 지시를 그대로 전달, 슈퍼 팀 에이전트 루프 7가지 패턴과 패턴 고르는 순서도 (14분, 영어, 설명란·챕터 기준).",
+      "descEn": "Seven orchestration patterns for multi-agent coding - separate builder and verifier, parallel lanes, best-of-N with automated evals, a council of models, a team of specialist reviewers, passing instructions verbatim and a super-team agent loop - plus a flowchart for choosing one (14 minutes; summarized from the description and chapters).",
+      "channel": "CS Dojo",
+      "publishedAt": "2026-11-30T14:30:23Z",
+      "addedAt": "2026-12-06T23:12:00Z"
+    },
     {
       "id": "vid-izih-hurd-overnight-skill-ko",
       "youtubeId": "IzIhztqYAMc",
@@ -74,30 +146,6 @@
       "addedAt": "2026-12-05T23:13:25Z"
     },
     {
-      "id": "vid-xa72-aneun-gaebalja-vibe-coding-beginner-ko",
-      "youtubeId": "xa72PFAZMPI",
-      "category": "lecture",
-      "title": "바이브코딩에 \"바\"도 모르시는 분들 오세요 (2027ver)",
-      "titleEn": "Vibe Coding for Absolute Beginners (2027 Version)",
-      "descKo": "바이브코딩이 무엇인지, 어떤 도구를 구독할지, 데스크톱 앱 설치와 첫 명령, 같은 명령인데 결과가 다른 이유, 결과 개선과 배포, 본질 3가지와 왕초보 팁 (15분, 설명란·챕터 기준).",
-      "descEn": "What vibe coding is, which tool to subscribe to, installing the desktop app and giving the first command, why the same command gives different results, improving and deploying the result, plus three core ideas and beginner tips (15 minutes, Korean; summarized from the description and chapters).",
-      "channel": "아는개발자",
-      "publishedAt": "2026-12-03T12:38:09Z",
-      "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
-      "id": "vid-lykk-makerevan-cognitive-surrender-ko",
-      "youtubeId": "lyKkF1N8r4I",
-      "category": "tip",
-      "title": "클로드 코드가 \"다 됐습니다\" 하면 그냥 승인하시는 분 (1,191만 뷰 글 해설)",
-      "titleEn": "If You Just Approve Whenever Claude Code Says \"Done\" (Breaking Down the 11.91M-View Post)",
-      "descKo": "테스트 16개가 전부 통과했는데도 없던 배송비가 붙는 사례로 시작해 맡김·의존·항복 3단계, 결과를 받아들이기 전에 던질 질문 6개, 600줄 PR 퀴즈를 풀어 줌 (13분, 설명란·챕터 기준).",
-      "descEn": "Starts from a case where all 16 tests pass yet an unspecified shipping fee appears, then covers three stages (delegate, depend, surrender), six questions before accepting results and a quiz on a 600-line PR (13 minutes, Korean; summarized from the description and chapters).",
-      "channel": "메이커 에반 | Maker Evan",
-      "publishedAt": "2026-12-03T03:03:42Z",
-      "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
       "id": "vid-tah8-makerevan-design-system-ai-smell-ko",
       "youtubeId": "tah83BblNJU",
       "category": "usecase",
@@ -122,18 +170,6 @@
       "addedAt": "2026-12-04T23:10:01Z"
     },
     {
-      "id": "vid-tdpf-aicodeking-pocock-skills-engineering-system",
-      "youtubeId": "Tdpf7fKePpo",
-      "category": "tip",
-      "title": "Claude Code를 엔지니어링 시스템으로 바꾸는 스킬 6가지",
-      "titleEn": "WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM",
-      "descKo": "Matt Pocock 스킬 저장소(11월 27일 기준)를 plugins·npx skills로 설치해 wayfinder·to-tickets로 일을 세로 조각으로 쪼개고, implement-spec이 티켓마다 워크트리와 새 서브에이전트로 구현·리뷰하게 하는 흐름 (8분, 설명란 기준).",
-      "descEn": "Walks through Matt Pocock's skills repo (November 27 snapshot): install via plugins or npx skills, split work into vertical slices with wayfinder and to-tickets, and let implement-spec run each ticket in its own worktree with fresh subagents and a review (8 minutes; summarized from the description).",
-      "channel": "AICodeKing",
-      "publishedAt": "2026-12-04T09:15:19Z",
-      "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
       "id": "vid-lqgv-leonvanzyl-claude-code-ship-real-app",
       "youtubeId": "LqgvLRF5O4k",
       "category": "lecture",
@@ -144,42 +180,6 @@
       "channel": "Leon van Zyl",
       "publishedAt": "2026-12-04T12:00:14Z",
       "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
-      "id": "vid-givf-rain-claude-13min-essentials-ko",
-      "youtubeId": "GIVf8SyXi8I",
-      "category": "lecture",
-      "title": "클로드 제대로 쓰는 법, 이 영상 13분으로 끝내세요",
-      "titleEn": "How to Use Claude Properly: Finish It in This 13-Minute Video",
-      "descKo": "채팅과 클로드 코드의 차이, SOP·최종 목표 지시, CLAUDE.md는 목차로, 플랜 모드, 목표 프롬프트 5요소, skill-creator로 스킬 만들기와 재귀적 개선으로 수정 요청 80곳을 8곳으로 (13분, 설명란·챕터 기준, 유료 강의 링크 포함).",
-      "descEn": "Chat versus Claude Code, SOP versus end-goal instructions, CLAUDE.md as a table of contents, plan mode, five goal-prompt elements, building skills with skill-creator and recursive improvement that cut revision requests from 80+ places to 8 (13 minutes, Korean; summarized from the description and chapters; links a paid course).",
-      "channel": "레인 | AI 바이브코딩",
-      "publishedAt": "2026-12-03T08:15:17Z",
-      "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
-      "id": "vid-asvl-codegganeun-codex-agent-internals-ko",
-      "youtubeId": "AsvlDbocZVE",
-      "category": "lecture",
-      "title": "코딩 에이전트 작동 원리 완전 해부, Codex AI는 어떻게 코딩을 잘 할 수 있었을까?",
-      "titleEn": "Dissecting How a Coding Agent Works: How Does Codex Code So Well?",
-      "descKo": "소스가 공개된 Codex를 뜯어 AI가 컴퓨터에 일을 시키는 법, 쪽지가 오가고 멈추는 때, 코드를 읽고 고치는 도구, 위험한 명령 차단, 너무 길어진 대화 처리까지 여섯 질문으로 따라가기 (29분, 설명란·챕터 기준).",
-      "descEn": "Reads the open-source Codex through six questions - how the AI tells the computer what to do, when messages pass and stop, the tools that read and edit code, blocking dangerous commands and handling an over-long conversation (29 minutes, Korean; summarized from the description and chapters).",
-      "channel": "코드깎는노인",
-      "publishedAt": "2026-12-03T08:55:36Z",
-      "addedAt": "2026-12-03T23:13:08Z"
-    },
-    {
-      "id": "vid-kbqm-mildcode-done-criteria-claude-code-ko",
-      "youtubeId": "KBqmfGGMcQk",
-      "category": "tip",
-      "title": "AI가 내 의도를 완벽하게 파악하는 단 한가지 기술 | 클로드 코드 완료 기준",
-      "titleEn": "The One Technique That Makes AI Understand Your Intent | Claude Code Done Criteria",
-      "descKo": "만들기 전에 클로드 코드에게 질문을 받으며 완료 기준을 채우고, 그 기준을 테스트로 남겨 새 대화에서도 이어 가고 맞지 않으면 커밋이 거부되게 하는 방법 (13분, 설명란·챕터 기준, 설명란에 강의 안내 포함).",
-      "descEn": "Fill in 'done criteria' by letting Claude Code interview you before it builds, keep them as tests so they carry into new conversations, and reject commits that do not meet them (13 minutes, Korean; summarized from the description and chapters; the description links a course).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-12-03T11:06:58Z",
-      "addedAt": "2026-12-03T23:13:08Z"
     }
   ]
 }
