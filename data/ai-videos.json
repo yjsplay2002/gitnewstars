@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-06T23:12:00Z",
+  "generatedAt": "2026-12-07T23:13:00Z",
   "videos": [
+    {
+      "id": "vid-ao9i-mildcode-agent-9-concepts-ko",
+      "youtubeId": "AO9IMY-7d5k",
+      "category": "lecture",
+      "title": "클로드 쓰는데 아직 AI 에이전트 제대로 모르신다면 — 에이전트 필수 개념 9가지 (2027년 최신판)",
+      "titleEn": "If You Use Claude but Still Don't Really Get AI Agents: 9 Essential Agent Concepts (2027 Edition)",
+      "descKo": "에이전트 루프·하네스, CLAUDE.md와 훅의 차이, 컨텍스트 엔지니어링, 플랜 모드, 신뢰성과 Stop 훅 검증, 힐 클라이밍, 휴먼 온 더 루프, 자동화 편향까지 에이전트 필수 개념 9가지 (13분, 설명란·챕터 기준).",
+      "descEn": "Nine essential agent concepts: the agent loop and harness, CLAUDE.md versus hooks, context engineering, plan mode, reliability and Stop-hook verification, hill climbing, human-on-the-loop and automation bias (13 minutes, Korean; summarized from the description and chapters).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-12-07T16:08:53Z",
+      "addedAt": "2026-12-07T23:13:00Z"
+    },
+    {
+      "id": "vid-4u6u-jeffsu-gemini-antigravity-15min",
+      "youtubeId": "4U6uNznuO98",
+      "category": "lecture",
+      "title": "새로운 구글 제미나이, 15분 만에 마스터하기 (안티그래비티·내장 스킬·개인정보 설정)",
+      "titleEn": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+      "descKo": "제미나이를 안티그래비티와 함께 쓰는 일상 업무 설정, 기본 모델 고르는 법, /grill-me·/btw 같은 내장 스킬, 바꿔야 할 개인정보 설정과 플러그인 부재·버그 같은 주의점 (15분, 영어, 설명란·챕터 기준, 뉴스레터·강의 홍보 포함).",
+      "descEn": "How Google Antigravity changes what Gemini can do for everyday work, which model to default to, built-in skills such as /grill-me and /btw, privacy settings to change and caveats like missing plugins and bugs (15 minutes; summarized from the description and chapters; includes newsletter and course promotion).",
+      "channel": "Jeff Su",
+      "publishedAt": "2026-12-07T13:00:33Z",
+      "addedAt": "2026-12-07T23:13:00Z"
+    },
+    {
+      "id": "vid-2jlv-ai-ga-algosipda-team-lead-test-ko",
+      "youtubeId": "2jlvf6v0gsE",
+      "category": "usecase",
+      "title": "AI 팀장 붙였더니 점수는 그대로, 시간과 한도만 늘었어요 | 클로드 코드·안티그래비티·오르카 같은 일 시험",
+      "titleEn": "Adding an AI Team Lead Kept the Score the Same and Only Added Time and Usage: Claude Code, Antigravity and Orca on the Same Job",
+      "descKo": "같은 일(카페 매출 589줄·리뷰 60개)을 6가지 방식으로 시켜 20점 정답표로 채점: 카페 1곳은 끝까지 간 11번 모두 만점이고 팀장을 붙이면 더 느리고 사용량 2~3배, 오르카는 막힘을 풀자 211초 만점, 팀장을 붙일 때 정리 (11분, 설명란·챕터 기준, 수치는 영상 속 한 번의 실험).",
+      "descEn": "Runs the same job (589 rows of cafe sales and 60 reviews) six ways and grades on a 20-point key: one cafe is full marks for every finished run, a team lead is slower at 2 to 3x the usage, Orca scores full marks in 211 seconds once unblocked, and when a team lead is worth adding (11 minutes, Korean; summarized from the description and chapters; figures are from one experiment).",
+      "channel": "Ai가 알고싶다",
+      "publishedAt": "2026-12-06T02:30:15Z",
+      "addedAt": "2026-12-07T23:13:00Z"
+    },
+    {
+      "id": "vid-9wpq-kangssaem-gemini-tasks-ko",
+      "youtubeId": "9wpQsOsYIoY",
+      "category": "usecase",
+      "title": "제미나이에 일을 통째로 맡겼더니… 무료 태스크, 예약까지 됩니다 (스킬 무료 공개)",
+      "titleEn": "I Handed a Whole Job to Gemini... Free Tasks, Even Scheduling (Free Skill Included)",
+      "descKo": "제미나이 무료 계정 태스크로 공휴일·연차 표, 분식집 연말 이벤트, 송년회 식당 표, 매주 예약을 실습하고 task-prompt-builder 스킬과 프롬프트 전문을 무료 공개 (11분, 설명란·챕터 기준).",
+      "descEn": "Hands-on runs of Gemini Tasks on a free account - a holiday and leave sheet, a snack shop's year-end event, a dinner shortlist and weekly scheduling - with the task-prompt-builder skill and full prompts shared free (11 minutes, Korean; summarized from the description and chapters).",
+      "channel": "강쌤의 앱 완전정복",
+      "publishedAt": "2026-12-05T09:00:37Z",
+      "addedAt": "2026-12-07T23:13:00Z"
+    },
+    {
+      "id": "vid-hdff-nateherk-39-claude-code-tricks",
+      "youtubeId": "hdFfDdPXRVk",
+      "category": "tip",
+      "title": "클로드 코드 꿀팁 39가지, 17분 만에 정리 — 설정 고치기부터 앤트로픽식 확장까지",
+      "titleEn": "39 Essential Claude Code Tricks in Just 17 Minutes",
+      "descKo": "클로드 코드 꿀팁 39가지를 설정 고치기·더 잘 말하기·직원처럼 관리하기·앤트로픽식 확장 4단계로 정리하며 auto mode, effort, /goal, /advisor, 백그라운드 세션, Projects를 다룸 (18분, 영어, 설명란·챕터 기준, 제휴·무료 템플릿 링크 포함).",
+      "descEn": "39 Claude Code tricks in four levels - fixing your setup, talking to it better, managing it like an employee and scaling it the way Anthropic's engineers do - covering auto mode, effort, artifacts, review panels, background sessions, /goal, /advisor and Claude Code Projects (18 minutes; summarized from the description and chapters; includes affiliate and free-template links).",
+      "channel": "Nate Herk | AI Automation",
+      "publishedAt": "2026-12-04T13:00:47Z",
+      "addedAt": "2026-12-07T23:13:00Z"
+    },
     {
       "id": "vid-o7dn-maddyzhang-claude-code-outdated",
       "youtubeId": "O7DN7V65F4k",
@@ -50,30 +110,6 @@
       "addedAt": "2026-12-06T23:12:00Z"
     },
     {
-      "id": "vid-gcuo-kimflip-skills-over-mcp-ko",
-      "youtubeId": "gcUO4aQHc3I",
-      "category": "lecture",
-      "title": "MCP 그만좀 죽여주세요. 업글되어 돌아 왔다. — Skills over MCP 파헤치기",
-      "titleEn": "Stop Killing MCP, It Came Back Upgraded: Digging into Skills over MCP",
-      "descKo": "MCP 서버가 skill:// 리소스로 스킬을 내려 주는 Skills over MCP의 구조, pull-request-code-review 스킬 뜯어보기, Claude Code에서 달라지는 3가지, 컨텍스트 비판에 대한 답과 주의점 (11분, 설명란·챕터 기준, 저자 책 홍보 포함).",
-      "descEn": "How Skills over MCP lets an MCP server serve skills as skill:// resources, a teardown of a pull-request-code-review skill, three changes in Claude Code, the answer to the context-cost criticism and caveats (11 minutes, Korean; summarized from the description and chapters; promotes the author's book).",
-      "channel": "김플립 - LLM 코딩",
-      "publishedAt": "2026-12-01T03:30:18Z",
-      "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
-      "id": "vid-ia6t-csdojo-7-agent-orchestration-patterns",
-      "youtubeId": "IA6tr2Vq-3s",
-      "category": "lecture",
-      "title": "연구로 뒷받침된 에이전트 오케스트레이션 패턴 7가지",
-      "titleEn": "7 Agent Orchestration Patterns Backed by Research",
-      "descKo": "빌더와 검증자 분리, 병렬 레인, 자동 평가 Best of N, 모델 위원회, 전문 리뷰어 팀, 지시를 그대로 전달, 슈퍼 팀 에이전트 루프 7가지 패턴과 패턴 고르는 순서도 (14분, 영어, 설명란·챕터 기준).",
-      "descEn": "Seven orchestration patterns for multi-agent coding - separate builder and verifier, parallel lanes, best-of-N with automated evals, a council of models, a team of specialist reviewers, passing instructions verbatim and a super-team agent loop - plus a flowchart for choosing one (14 minutes; summarized from the description and chapters).",
-      "channel": "CS Dojo",
-      "publishedAt": "2026-11-30T14:30:23Z",
-      "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
       "id": "vid-izih-hurd-overnight-skill-ko",
       "youtubeId": "IzIhztqYAMc",
       "category": "tip",
@@ -110,18 +146,6 @@
       "addedAt": "2026-12-05T23:13:25Z"
     },
     {
-      "id": "vid-dgdj-freecodecamp-parallel-agents-mobile-apps",
-      "youtubeId": "DGDjlGCrHB0",
-      "category": "usecase",
-      "title": "병렬 AI 에이전트로 iOS·Android 앱 만들기 (Claude Code·Expo QA Swarm)",
-      "titleEn": "Build iOS & Android Apps Using Parallel AI Agents",
-      "descKo": "Claude Code·React Native·Expo로 여행 플래너 앱을 계획부터 만들고, 브라우저의 클라우드 iOS·Android 시뮬레이터에서 Expo QA Swarm의 병렬 에이전트가 기능을 자동 테스트 (41분, 설명란·챕터 기준, 스폰서·강의 홍보 포함).",
-      "descEn": "Builds a travel planner app with Claude Code, React Native and Expo from the plan onward, then lets parallel agents in Expo's QA Swarm test it automatically on cloud iOS and Android simulators in the browser (41 minutes; summarized from the description and chapters; includes sponsor and course promotion).",
-      "channel": "freeCodeCamp.org",
-      "publishedAt": "2026-12-04T15:25:01Z",
-      "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
       "id": "vid-ajdh-rootai-ai-engineering-five-stages-ko",
       "youtubeId": "aJDHU_D8bow",
       "category": "lecture",
@@ -155,30 +179,6 @@
       "descEn": "Builds the same booking app with no design system, Wanted Montage and Daangn SEED, then removes the AI look in four steps - rules file, real photos, screenshots and pointing at specifics (11 minutes, Korean; summarized from the description and chapters).",
       "channel": "메이커 에반 | Maker Evan",
       "publishedAt": "2026-12-03T23:40:05Z",
-      "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
-      "id": "vid-r6or-directorsai-obsidian-second-brain-ko",
-      "youtubeId": "r6orGD-ptOA",
-      "category": "usecase",
-      "title": "옵시디언 세컨브레인 세팅, AI에게 기억 주는 법 (클로드·코덱스·안티그래비티)",
-      "titleEn": "Setting Up an Obsidian Second Brain: How to Give AI a Memory (Claude, Codex, Antigravity)",
-      "descKo": "클로드·코덱스·안티그래비티가 매일 밤 일지를 옵시디언 폴더 하나에 쓰고 아침에 읽어 고치게 하는 세컨브레인의 첫 세팅, 폴더 구조, 인박스·아웃박스 운영 (11분, 설명란·챕터 기준, 자체 서비스 홍보 포함).",
-      "descEn": "Shows how Claude, Codex and Antigravity write a nightly log to one Obsidian folder and read it each morning: first setup, folder structure and an inbox/outbox flow (11 minutes, Korean; summarized from the description and chapters; includes promotion of the channel's own products).",
-      "channel": "디렉터스AI",
-      "publishedAt": "2026-12-04T12:30:28Z",
-      "addedAt": "2026-12-04T23:10:01Z"
-    },
-    {
-      "id": "vid-lqgv-leonvanzyl-claude-code-ship-real-app",
-      "youtubeId": "LqgvLRF5O4k",
-      "category": "lecture",
-      "title": "클로드 코드, 이렇게 쓰기 시작하세요 — Git·PR·CI·Vercel로 진짜 앱 배포까지",
-      "titleEn": "You Need to Start Using Claude Code Like This",
-      "descKo": "시크릿 산타 앱(DB·구글 로그인)을 Git 브랜치·GitHub 이슈와 PR·테스트 CI·Vercel 배포로 만들고 AGENTS.md·VISION.md, 보안 리뷰, 소프트웨어 팩토리 넘기기까지 (48분, 설명란·챕터 기준, 스폰서·강의 홍보 포함).",
-      "descEn": "Builds a Secret Santa app with a database and Google sign-in using Git branches, GitHub issues and PRs, tests as CI checks and Vercel deploys, plus AGENTS.md and VISION.md, a security review and a software-factory handoff (48 minutes; summarized from the description and chapters; includes a sponsor segment and course promotion).",
-      "channel": "Leon van Zyl",
-      "publishedAt": "2026-12-04T12:00:14Z",
       "addedAt": "2026-12-04T23:10:01Z"
     }
   ]
