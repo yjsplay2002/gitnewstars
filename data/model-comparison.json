@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "note": "SWE-bench Verified 점수는 vals.ai 리더보드(2026-07-17) + 벤더 발표 기준. 가격·컨텍스트는 OpenRouter API에서 매일 자동 갱신($/1M 토큰). 점수가 없는 신규 모델은 표에만 표시.",
   "ignoredIds": [
     "anthropic/claude-opus-4.7-fast",
@@ -320,8 +320,8 @@
       "or": "qwen/qwen3.7-plus",
       "vendor": "Qwen",
       "name": "Qwen3.7 Plus",
-      "priceIn": 0.32,
-      "priceOut": 1.28,
+      "priceIn": 0.22,
+      "priceOut": 0.88,
       "context": "1M",
       "swe": null,
       "sweApprox": false,
