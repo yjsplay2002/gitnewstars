@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-07T23:13:00Z",
+  "generatedAt": "2026-12-08T23:15:05Z",
   "videos": [
+    {
+      "id": "vid-diow-hurd-multi-model-orchestration-ko",
+      "youtubeId": "DIOWx683NdU",
+      "category": "usecase",
+      "title": "클로드·코덱스·제미나이 한 팀으로 굴리는 법 — 실전 5가지 (프롬프트·스킬 공개)",
+      "titleEn": "Running Claude, Codex and Gemini as One Team: 5 Practical Orchestration Patterns (Prompts and Skill Included)",
+      "descKo": "T3 Code 한 화면에서 지휘 AI가 다른 모델에 구현 맡기기, 메타 프롬프팅 핸드오프, 만든 AI와 검수 AI 교차 리뷰, 겹치지 않는 작업 병렬 처리, 위임을 스킬로 자동화하는 5가지 방식과 단점 (13분, 설명란·챕터 기준).",
+      "descEn": "Five orchestration patterns in one T3 Code screen - a lead AI delegating builds to other models, meta-prompting handoffs, cross-review by a different model, parallel non-overlapping work and a skill for repeat delegation - plus the downsides (13 minutes, Korean; summarized from the description and chapters).",
+      "channel": "허드 AI",
+      "publishedAt": "2026-12-08T14:51:11Z",
+      "addedAt": "2026-12-08T23:15:05Z"
+    },
+    {
+      "id": "vid-psxn-mindung-neon-context-habits-ko",
+      "youtubeId": "PSxNk7_A1uk",
+      "category": "tip",
+      "title": "딥마인드 엔지니어가 제미나이 4 네온 쓰며 버린 습관 5가지 | 클로드코드·코덱스도 똑같습니다",
+      "titleEn": "Five Habits a DeepMind Engineer Dropped While Using Gemini 4 Neon - Same for Claude Code and Codex",
+      "descKo": "필립 슈미트가 정리한 다섯 가지 작업 방식: 금지 규칙 대신 상위 원칙, 도구 설명은 한 곳에만, 스킬은 필요한 순간에만, 말 대신 화면으로, 압축 대신 인수인계 (9분, 설명란·챕터 기준).",
+      "descEn": "Philipp Schmid's five changes in how he works: high-level principles instead of prohibition rules, tool descriptions in one place, skills only when needed, screens instead of words and handoff instead of compaction (9 minutes, Korean; summarized from the description and chapters).",
+      "channel": "AI학과 민둥이 | 요즘 AI 사용법",
+      "publishedAt": "2026-12-08T01:34:50Z",
+      "addedAt": "2026-12-08T23:15:05Z"
+    },
+    {
+      "id": "vid-ycrs-archigent-codex-chatgpt-guide-ko",
+      "youtubeId": "ycRS_2rTuHY",
+      "category": "lecture",
+      "title": "챗GPT 유료면 코덱스 꼭 켜세요, 내 컴퓨터에 일 맡기는 법 30분 총정리",
+      "titleEn": "If You Pay for ChatGPT, Turn On Codex: A 30-Minute Guide to Delegating Work on Your Own Computer",
+      "descKo": "코덱스 설치와 권한 설정부터 파일 정리, 지점 엑셀 통합과 웹 페이지화, 예약 실행, 회의록 스킬, 컴퓨터 사용 장부 입력까지 열 가지 실습을 연습 폴더로 따라 하기 (29분, 설명란·챕터 기준).",
+      "descEn": "Ten hands-on tasks with a practice folder, from installing Codex and setting permissions to sorting files, merging branch spreadsheets into a web page, scheduled runs, a meeting-minutes skill and computer-use ledger entry (29 minutes, Korean; summarized from the description and chapters).",
+      "channel": "아키젠트 Archigent",
+      "publishedAt": "2026-12-07T09:00:05Z",
+      "addedAt": "2026-12-08T23:15:05Z"
+    },
+    {
+      "id": "vid-eh8j-nangmanbuilder-skill-folder-5-steps-ko",
+      "youtubeId": "eH8jh4U2euc",
+      "category": "lecture",
+      "title": "AI 에이전트 그만 만드세요, 스킬 폴더 5단계면 됩니다",
+      "titleEn": "Stop Building AI Agents: Five Steps to a Skill Folder",
+      "descKo": "지루한 일 하나를 골라 인터뷰 프롬프트로 첫 스킬을 만들고, 도구함·검사·스킬 고치기를 거쳐 스케줄에 거는 코딩 없는 5단계 (14분, 설명란·챕터 기준, 상담·가이드 링크 포함).",
+      "descEn": "A no-code five-step path: pick one boring task, build a first skill with an interview prompt, add a toolbox and checks, fix the skill instead of the chat and put it on a schedule (14 minutes, Korean; summarized from the description and chapters; includes consulting and guide links).",
+      "channel": "낭만빌더 김스듴",
+      "publishedAt": "2026-12-05T10:00:34Z",
+      "addedAt": "2026-12-08T23:15:05Z"
+    },
+    {
+      "id": "vid-bkpk-rileybrown-9-ai-use-cases-2027",
+      "youtubeId": "bkPkPmwCaU0",
+      "category": "usecase",
+      "title": "똑똑한 사람들은 2027년에 AI를 이렇게 씁니다 (유즈케이스 9가지)",
+      "titleEn": "How Smart People Use AI in 2027 (9 Insane Use Cases)",
+      "descKo": "클로드 코드로 영상 편집, 하드웨어(TV·지프·램프) 해킹, ChatGPT 안의 에이전트 앱, 에이전트에 컴퓨터 주기, AI가 AI 작업 검수, 직원으로서의 에이전트(ROCKETS 틀) 등 9가지 활용 (37분, 영어, 설명란·챕터 기준, 가이드 링크 포함).",
+      "descEn": "Nine uses: editing video with Claude Code, hacking hardware (a TV, a Jeep, a lamp), agent-native apps inside ChatGPT, giving agents compute, making AI check AI's work, agents as employees with the ROCKETS framework and more (37 minutes; summarized from the description and chapters; includes a guide link).",
+      "channel": "Riley Brown",
+      "publishedAt": "2026-12-02T23:07:19Z",
+      "addedAt": "2026-12-08T23:15:05Z"
+    },
     {
       "id": "vid-ao9i-mildcode-agent-9-concepts-ko",
       "youtubeId": "AO9IMY-7d5k",
@@ -48,30 +108,6 @@
       "channel": "강쌤의 앱 완전정복",
       "publishedAt": "2026-12-05T09:00:37Z",
       "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-hdff-nateherk-39-claude-code-tricks",
-      "youtubeId": "hdFfDdPXRVk",
-      "category": "tip",
-      "title": "클로드 코드 꿀팁 39가지, 17분 만에 정리 — 설정 고치기부터 앤트로픽식 확장까지",
-      "titleEn": "39 Essential Claude Code Tricks in Just 17 Minutes",
-      "descKo": "클로드 코드 꿀팁 39가지를 설정 고치기·더 잘 말하기·직원처럼 관리하기·앤트로픽식 확장 4단계로 정리하며 auto mode, effort, /goal, /advisor, 백그라운드 세션, Projects를 다룸 (18분, 영어, 설명란·챕터 기준, 제휴·무료 템플릿 링크 포함).",
-      "descEn": "39 Claude Code tricks in four levels - fixing your setup, talking to it better, managing it like an employee and scaling it the way Anthropic's engineers do - covering auto mode, effort, artifacts, review panels, background sessions, /goal, /advisor and Claude Code Projects (18 minutes; summarized from the description and chapters; includes affiliate and free-template links).",
-      "channel": "Nate Herk | AI Automation",
-      "publishedAt": "2026-12-04T13:00:47Z",
-      "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-o7dn-maddyzhang-claude-code-outdated",
-      "youtubeId": "O7DN7V65F4k",
-      "category": "tip",
-      "title": "클로드 코드에 대해 알던 건 이미 낡았습니다 — 시니어 엔지니어의 최신 사용법",
-      "titleEn": "Everything You Know About Claude Code Is OUTDATED",
-      "descKo": "시니어 소프트웨어 엔지니어가 데스크톱 앱·병렬 세션·음성 모드, 플랜 모드와 Auto Mode, 훅·테스트·goal로 스스로 검증시키기, Code Review, CLAUDE.md·스킬·MCP 구조, 예약 작업 자동화까지 정리 (12분, 영어, 설명란·챕터 기준, Claude Code 체험 링크 포함).",
-      "descEn": "A senior software engineer covers the desktop app, parallel sessions and voice mode, plan mode and Auto Mode, making Claude verify its own work with hooks, tests and goal, Code Review, structuring CLAUDE.md, skills and MCP, and scheduled tasks (12 minutes; summarized from the description and chapters; includes a Claude Code trial link).",
-      "channel": "Maddy Zhang",
-      "publishedAt": "2026-12-06T16:00:40Z",
-      "addedAt": "2026-12-06T23:12:00Z"
     },
     {
       "id": "vid-zqgo-jason-antigravity-swarm-vs-run-workflow-ko",
@@ -134,30 +170,6 @@
       "addedAt": "2026-12-05T23:13:25Z"
     },
     {
-      "id": "vid-djb-rileybrown-chatgpt-dots-rockets",
-      "youtubeId": "djB-2L5STiA",
-      "category": "usecase",
-      "title": "ChatGPT 닷, 드디어 제대로 쓰는 법 (작업 대신 책임을 맡기는 ROCKETS 틀)",
-      "titleEn": "I Finally Figured Out ChatGPT Dots (It's Scary Good)",
-      "descKo": "무엇을 넘기고 무엇은 승인받고 언제 업데이트를 받을지 정하는 ROCKETS 틀로 편집자 막힘 감시·근무 시험 추적·긴 영상 자동 클립을 닷에 맡기는 법 (20분, 설명란·챕터 기준, OpenAI 후원 영상).",
-      "descEn": "The ROCKETS template for deciding what to hand off, what needs approval and when to get updates, applied to keeping an editor unblocked, tracking a work trial and auto-clipping long videos with Codex (20 minutes; summarized from the description and chapters; sponsored by OpenAI).",
-      "channel": "Riley Brown",
-      "publishedAt": "2026-12-04T22:11:04Z",
-      "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
-      "id": "vid-ajdh-rootai-ai-engineering-five-stages-ko",
-      "youtubeId": "aJDHU_D8bow",
-      "category": "lecture",
-      "title": "비개발자를 위한 AI 엔지니어링 5단계, 프롬프트부터 그래프까지 20분 정리",
-      "titleEn": "AI Engineering in 5 Stages for Non-Developers: From Prompts to Graphs in 20 Minutes",
-      "descKo": "프롬프트·컨텍스트(컨텍스트 로트)·하네스·루프(검사 AI)·그래프 엔지니어링을 신입사원 비유와 조사·작성·검수 업무 흐름도로 정리한 입문 강의 (20분, 설명란·챕터 기준, 오프라인 강의 안내 포함).",
-      "descEn": "An introductory lesson on prompt, context (including context rot), harness, loop (with a checker AI) and graph engineering using a new-hire analogy and a research-write-review workflow chart (20 minutes, Korean; summarized from the description and chapters; includes an offline class notice).",
-      "channel": "이동훈의 루트AI",
-      "publishedAt": "2026-12-04T09:41:29Z",
-      "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
       "id": "vid-rrmr-kimyounggam-subagent-vs-skill-ko",
       "youtubeId": "RrMRqB1grdU",
       "category": "tip",
@@ -168,18 +180,6 @@
       "channel": "킴영감 코딩 캠프",
       "publishedAt": "2026-12-04T07:17:45Z",
       "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
-      "id": "vid-tah8-makerevan-design-system-ai-smell-ko",
-      "youtubeId": "tah83BblNJU",
-      "category": "usecase",
-      "title": "바이브코딩 하는데 디자인에서 AI 냄새 나시는 분 (당근·원티드 디자인 시스템으로 지우는 법)",
-      "titleEn": "Vibe Coding but the Design Smells Like AI? Erase It with the Daangn and Wanted Design Systems",
-      "descKo": "같은 예약 앱을 시스템 없이·원티드 Montage·당근 SEED로 만들어 비교하고, 규칙 파일·진짜 사진·화면 캡처·콕 집어 말하기 4단계로 AI 냄새를 지우는 실험 (11분, 설명란·챕터 기준).",
-      "descEn": "Builds the same booking app with no design system, Wanted Montage and Daangn SEED, then removes the AI look in four steps - rules file, real photos, screenshots and pointing at specifics (11 minutes, Korean; summarized from the description and chapters).",
-      "channel": "메이커 에반 | Maker Evan",
-      "publishedAt": "2026-12-03T23:40:05Z",
-      "addedAt": "2026-12-04T23:10:01Z"
     }
   ]
 }
