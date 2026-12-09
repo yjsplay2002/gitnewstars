@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-08T23:15:05Z",
+  "generatedAt": "2026-12-09T23:15:25Z",
   "videos": [
+    {
+      "id": "vid-0dgm-woowa-orchestration-langgraph-ko",
+      "youtubeId": "0dGMMowYbWc",
+      "category": "usecase",
+      "title": "[10분 테코톡] 동키의 세션이 바뀌어도 개발 작업을 이어가는 AI 오케스트레이션",
+      "titleEn": "[10-Minute TecoTalk] Donkey's AI Orchestration That Keeps Development Going When the Session Changes",
+      "descKo": "오케스트레이션을 작업 실행과 정보 흐름의 조율로 정의하고, AI가 AI를 조율하는 경우와 코드가 AI를 조율하는 경우를 비교하며, 상태 없는 PR 리뷰 봇의 재시도·사람 승인 문제를 LangGraph 노드·엣지·상태·체크포인트·인터럽트로 풀어 보는 설계 (8분, 자막 기준).",
+      "descEn": "Defines orchestration as coordinating execution and information flow, compares AI orchestrating AI with code orchestrating AI, and walks through a proposed LangGraph design (nodes, edges, state, checkpoints, interrupts) for a stateless PR-review bot's retry and human-approval problems (8 minutes, Korean; summarized from the video captions).",
+      "channel": "우아한테크",
+      "publishedAt": "2026-12-09T09:00:28Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
+    {
+      "id": "vid-wrrp-googledevs-gemini-4-neon-builds",
+      "youtubeId": "wr_RP850CIY",
+      "category": "usecase",
+      "title": "구글 개발자들이 제미나이 4 네온으로 만든 것들",
+      "titleEn": "What Googlers built with Gemini 4 Neon",
+      "descKo": "몽블랑 고도 데이터로 만든 스키 시뮬레이터, 안티그래비티 멀티 에이전트 스웜이 3D로 되살린 튜링의 서재, Blender MCP로 만든 화학 실험대, 시트 수식만으로 돌린 컴퓨터 비전, 100만 토큰 컨텍스트로 만든 영상 보관함 등 7가지 (7분, 영어, 설명란 기준).",
+      "descEn": "Seven builds: a ski simulator from Mont Blanc elevation data, Turing's study rebuilt in 3D by a multi-agent swarm in Antigravity, a chemistry lab bench made in Blender through its MCP server, computer vision with only Sheets formulas, a camera-roll archive using the 1 million token context and more (7 minutes; summarized from the description).",
+      "channel": "Google for Developers",
+      "publishedAt": "2026-12-09T00:00:37Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
+    {
+      "id": "vid-wp5l-jungbubujang-antigravity-sheets-ko",
+      "youtubeId": "WP5l2V0ySUA",
+      "category": "usecase",
+      "title": "안티그래비티 X 구글 시트: 자료 취합부터 한글 파일 일괄 생성까지 한 번에 (실습파일 제공)",
+      "titleEn": "Antigravity x Google Sheets: From Collecting Data to Batch-Generating HWP (Hancom Hangul) Files (Practice File Included)",
+      "descKo": "안티그래비티에 구글 시트·구글 드라이브 플러그인을 설치해 자료를 취합하고 취합한 내용을 한글 파일로 만드는 방법을 폴더 ID·시트 ID 확인법과 실습 파일로 따라 하기 (15분, 설명란·챕터 기준).",
+      "descEn": "Install the Google Sheets and Drive plugins in Antigravity, collect data into a sheet and turn it into HWP (Hancom Hangul) files, with how to find folder and sheet IDs and a practice file (15 minutes, Korean; summarized from the description and chapters).",
+      "channel": "우리학교 정보부장",
+      "publishedAt": "2026-12-09T06:55:53Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
+    {
+      "id": "vid-ozc-aicheatcode-cloudflare-deploy-ko",
+      "youtubeId": "OZc_wR5QS30",
+      "category": "tip",
+      "title": "GPT·클로드 코드로 앱 만들고 어디에 배포하지? Cloudflare 올인원 완벽 비교 (+에러 방지 프롬프트)",
+      "titleEn": "You Built an App with GPT or Claude Code, Where to Deploy? A Full Cloudflare All-in-One Comparison (+ Error-Prevention Prompt)",
+      "descKo": "Vercel·Supabase·Netlify·Railway 무료 플랜의 제약과 Cloudflare Workers+D1+R2 구성을 비교하고, V8 Isolate 호환 같은 단점 4가지와 배포 에러를 줄이는 복붙용 첫 줄 프롬프트 (10분, 설명란·챕터 기준).",
+      "descEn": "Compares free-plan limits on Vercel, Supabase, Netlify and Railway with a Cloudflare Workers, D1 and R2 setup, then covers four downsides such as V8 Isolate compatibility and a copy-paste first-line prompt that reduces deploy errors (10 minutes, Korean; summarized from the description and chapters).",
+      "channel": "AI 치트코드 | AI Cheat Code",
+      "publishedAt": "2026-12-08T06:15:46Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
+    {
+      "id": "vid-yrtb-buzdugan-claude-code-debug-tricks",
+      "youtubeId": "yRTBtEt1ul0",
+      "category": "tip",
+      "title": "Claude Code를 오히려 망치는 인기 요령 4가지 (디버깅 요령 360번 채점)",
+      "titleEn": "4 Claude Code tricks that secretly make it worse",
+      "descKo": "Claude Code(Haiku 4.5)에 디버깅 요령 10가지를 각 18번씩 360번 채점: git bisect 16/18 대 5/18, 코드만 되돌리고 대화 유지 11/13 대 7/14, 버그부터 설명하기는 4/18 대 10/18로 악화 (9분, 영어, 설명란·챕터 기준, 후원 포함).",
+      "descEn": "Tests 10 debugging tricks on Claude Code with Haiku 4.5, 18 runs per side over 360 graded runs: git bisect 16 of 18 versus 5, keeping the chat after a code rewind 11 of 13 versus 7 of 14, and explaining the bug first worse at 4 of 18 versus 10 (9 minutes; summarized from the description and chapters; includes a sponsor spot).",
+      "channel": "Sebastian Buzdugan",
+      "publishedAt": "2026-12-08T18:10:20Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
+    {
+      "id": "vid-0a7p-deno-ai-drama-role-split-ko",
+      "youtubeId": "0A7p8kHjslQ",
+      "category": "usecase",
+      "title": "AI 드라마 완성도를 높이기 위한 워크플로우 - 스토리 작가, 감독, 구현 담당 에이전트",
+      "titleEn": "A Workflow for Better AI Dramas: Story Writer, Director and Implementer Agents",
+      "descKo": "AI 숏드라마를 작가·감독·구현 담당 세션으로 나눠 만들며 감독에게 대화 대신 완성된 소설 파일만 넘기는 방식, 힉스필드 스튜디오·MCP 연동, 작가 세션 지침 전문 (14분, 설명란·챕터 기준, 힉스필드 지원 영상).",
+      "descEn": "Builds an AI short drama with separate writer, director and implementer sessions, handing the director only the finished novel file instead of the chat, with Higgsfield studio and MCP steps and the full writer-session instructions (14 minutes, Korean; summarized from the description and chapters; supported by Higgsfield).",
+      "channel": "Deno",
+      "publishedAt": "2026-12-06T18:21:08Z",
+      "addedAt": "2026-12-09T23:15:25Z"
+    },
     {
       "id": "vid-diow-hurd-multi-model-orchestration-ko",
       "youtubeId": "DIOWx683NdU",
@@ -50,18 +122,6 @@
       "addedAt": "2026-12-08T23:15:05Z"
     },
     {
-      "id": "vid-bkpk-rileybrown-9-ai-use-cases-2027",
-      "youtubeId": "bkPkPmwCaU0",
-      "category": "usecase",
-      "title": "똑똑한 사람들은 2027년에 AI를 이렇게 씁니다 (유즈케이스 9가지)",
-      "titleEn": "How Smart People Use AI in 2027 (9 Insane Use Cases)",
-      "descKo": "클로드 코드로 영상 편집, 하드웨어(TV·지프·램프) 해킹, ChatGPT 안의 에이전트 앱, 에이전트에 컴퓨터 주기, AI가 AI 작업 검수, 직원으로서의 에이전트(ROCKETS 틀) 등 9가지 활용 (37분, 영어, 설명란·챕터 기준, 가이드 링크 포함).",
-      "descEn": "Nine uses: editing video with Claude Code, hacking hardware (a TV, a Jeep, a lamp), agent-native apps inside ChatGPT, giving agents compute, making AI check AI's work, agents as employees with the ROCKETS framework and more (37 minutes; summarized from the description and chapters; includes a guide link).",
-      "channel": "Riley Brown",
-      "publishedAt": "2026-12-02T23:07:19Z",
-      "addedAt": "2026-12-08T23:15:05Z"
-    },
-    {
       "id": "vid-ao9i-mildcode-agent-9-concepts-ko",
       "youtubeId": "AO9IMY-7d5k",
       "category": "lecture",
@@ -98,30 +158,6 @@
       "addedAt": "2026-12-07T23:13:00Z"
     },
     {
-      "id": "vid-9wpq-kangssaem-gemini-tasks-ko",
-      "youtubeId": "9wpQsOsYIoY",
-      "category": "usecase",
-      "title": "제미나이에 일을 통째로 맡겼더니… 무료 태스크, 예약까지 됩니다 (스킬 무료 공개)",
-      "titleEn": "I Handed a Whole Job to Gemini... Free Tasks, Even Scheduling (Free Skill Included)",
-      "descKo": "제미나이 무료 계정 태스크로 공휴일·연차 표, 분식집 연말 이벤트, 송년회 식당 표, 매주 예약을 실습하고 task-prompt-builder 스킬과 프롬프트 전문을 무료 공개 (11분, 설명란·챕터 기준).",
-      "descEn": "Hands-on runs of Gemini Tasks on a free account - a holiday and leave sheet, a snack shop's year-end event, a dinner shortlist and weekly scheduling - with the task-prompt-builder skill and full prompts shared free (11 minutes, Korean; summarized from the description and chapters).",
-      "channel": "강쌤의 앱 완전정복",
-      "publishedAt": "2026-12-05T09:00:37Z",
-      "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-zqgo-jason-antigravity-swarm-vs-run-workflow-ko",
-      "youtubeId": "zQgOxh8PgT0",
-      "category": "tip",
-      "title": "구글 안티그래비티 /swarm vs /run-workflow 완벽 정리, 속도 3배·비용 10배 언제 뭘 켜야 이득일까?",
-      "titleEn": "Google Antigravity /swarm vs /run-workflow Explained: 3x Speed, 10x Cost - When to Use Which?",
-      "descKo": "공용 게시판 TF팀 /swarm과 조립 라인 /run-workflow의 구조와 4대 블록, 7대 작업 모드 선택 기준, 설명란이 인용한 12시간 벤치마크(속도 3배+ 대 토큰 10.2배, 규칙 없는 /swarm 65.8점)와 읽기 전용 첫 체험 프롬프트 (17분, 설명란·챕터 기준).",
-      "descEn": "Explains /swarm (a task force on a shared board) versus /run-workflow (an assembly line of four blocks), a 7-mode selection guide, the 12-hour benchmark the description cites (3x+ speed versus 10.2x tokens, 65.8 for /swarm without rules) and read-only first-try prompts (17 minutes, Korean; summarized from the description and chapters; figures are the description's claims).",
-      "channel": "제이슨의 AI 이야기",
-      "publishedAt": "2026-12-06T00:30:53Z",
-      "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
       "id": "vid-ahpa-citizendev9c-claude-code-beginner-ko",
       "youtubeId": "ahpARmQGRZ0",
       "category": "lecture",
@@ -132,42 +168,6 @@
       "channel": "시민개발자 구씨",
       "publishedAt": "2026-12-05T11:30:08Z",
       "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
-      "id": "vid-65tt-jaychoi-claude-code-mode-token-78-ko",
-      "youtubeId": "65TTOLYFYh8",
-      "category": "tip",
-      "title": "클로드 한도가 빨리 닳는 진짜 이유, 설정 한 줄로 토큰 78% 줄였습니다",
-      "titleEn": "The Real Reason Your Claude Limit Runs Out Fast: One Setting Cut Tokens by 78%",
-      "descKo": "앤트로픽이 클로드 코드에 내놓은 Code Mode로 같은 일의 토큰이 51만에서 11만으로 줄어든 비교와 토큰이 새는 곳, 원리, 켤 때를 정리 (7분, 설명란·챕터 기준).",
-      "descEn": "Compares Anthropic's Code Mode in Claude Code, where the same job dropped from 510,000 to 110,000 tokens, plus where tokens leak, how it works and when to turn it on (7 minutes, Korean; summarized from the description and chapters).",
-      "channel": "Jay Choi | 인디해커 라이프",
-      "publishedAt": "2026-12-05T10:00:37Z",
-      "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
-      "id": "vid-izih-hurd-overnight-skill-ko",
-      "youtubeId": "IzIhztqYAMc",
-      "category": "tip",
-      "title": "내가 빠져야 AI가 밤새 일합니다 (스킬 포함)",
-      "titleEn": "AI Works Overnight Only When You Step Out (Skill Included)",
-      "descKo": "자기 전 5줄 합의(합격 기준은 숫자·건드려도 되는 선·다른 눈 검사)와 아침 5칸 브리핑, /overnight 스킬로 한글 폰트 엔진을 밤새 돌린 기록 (12분, 설명란·챕터 기준).",
-      "descEn": "A five-line bedtime agreement (numeric pass criteria, off-limits lines, an independent check), a five-slot morning briefing and a real overnight run of the /overnight skill on a Hangul font engine (12 minutes, Korean; summarized from the description and chapters).",
-      "channel": "허드의 AI딸깍",
-      "publishedAt": "2026-12-05T15:47:56Z",
-      "addedAt": "2026-12-05T23:13:25Z"
-    },
-    {
-      "id": "vid-xj8q-surya-antigravity-rate-limit-fixes",
-      "youtubeId": "Xj8qsdO79SU",
-      "category": "tip",
-      "title": "Google Antigravity 사용량 한도, 4배 아끼는 5가지 해결책",
-      "titleEn": "Google Antigravity Rate Limit? 5 Fixes That Saved Me 4X",
-      "descKo": "같은 앱을 두 방식으로 만들어 한도 1% 대 4%를 비교하고, Gemini 캐싱 규칙 5가지, /usage·/context·/effort·/compact, 모델 전환 대신 Orchestrator, gemini.md에 넣을 것을 정리 (12분, 설명란·챕터 기준).",
-      "descEn": "Builds the same app two ways to compare 1% versus 4% of the limit, then covers five Gemini caching rules, /usage, /context, /effort and /compact, using Orchestrator instead of switching models, and what belongs in gemini.md (12 minutes; summarized from the description and chapters).",
-      "channel": "AI with Surya",
-      "publishedAt": "2026-12-05T01:00:00Z",
-      "addedAt": "2026-12-05T23:13:25Z"
     },
     {
       "id": "vid-rrmr-kimyounggam-subagent-vs-skill-ko",
