@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-09T23:15:25Z",
+  "generatedAt": "2026-12-10T23:17:01Z",
   "videos": [
+    {
+      "id": "vid-m4ae-lukebarousse-claude-code-beginners",
+      "youtubeId": "M4AEsP5EX4Y",
+      "category": "lecture",
+      "title": "클로드 코드 입문 풀 튜토리얼 (설치·권한·서브에이전트·CLAUDE.md·스킬·훅·플러그인)",
+      "titleEn": "Claude Code for Beginners: Full Tutorial",
+      "descKo": "설치, 권한·프롬프팅, 도구, 컨텍스트, 서브에이전트, CLAUDE.md, 스킬, 훅, 플러그인을 11개 챕터로 차례대로 익히는 입문 튜토리얼이며 DuckDB 데이터셋 파일로 따라 하기 (41분, 영어, 설명란·챕터 기준, 강의 홍보 포함).",
+      "descEn": "A beginner tutorial in 11 chapters covering setup, permissions and prompting, tools, context, subagents, CLAUDE.md, skills, hooks and plugins, with a DuckDB dataset file to follow along (41 minutes; summarized from the description and chapters; includes course promotion).",
+      "channel": "Luke Barousse",
+      "publishedAt": "2026-12-09T13:00:08Z",
+      "addedAt": "2026-12-10T23:17:01Z"
+    },
+    {
+      "id": "vid-ivql-greenkokki-ai-drama-skill-ko",
+      "youtubeId": "iVqllSHuSog",
+      "category": "usecase",
+      "title": "작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다",
+      "titleEn": "A Claude Skill Built to Make AI Short Dramas, Released Free",
+      "descKo": "소재 발굴·스토리 기획·대본·캐릭터·영상 제작·모션그래픽을 하나의 클로드 스킬에 담아, 스킬 설치와 힉스필드 연동부터 이야기 후보 고르기, 캐릭터 시트, 장소·소품, 영상 만들기까지 따라 하기 (13분, 설명란·챕터 기준, 힉스필드 지원 영상).",
+      "descEn": "One Claude skill covering topic discovery, story planning, scripting, characters, video production and motion graphics, followed from installing the skill and linking Higgsfield through picking story candidates, character sheets, locations and props to the final video (13 minutes, Korean; summarized from the description and chapters; paid by Higgsfield).",
+      "channel": "Greenkokki AI",
+      "publishedAt": "2026-12-09T00:44:39Z",
+      "addedAt": "2026-12-10T23:17:01Z"
+    },
+    {
+      "id": "vid-o7dn-maddyzhang-claude-code-workflow",
+      "youtubeId": "O7DN7V65F4k",
+      "category": "tip",
+      "title": "Claude Code를 1000시간 잘못 쓴 뒤 바꾼 방식 — 시니어 엔지니어의 클로드 코드 워크플로우",
+      "titleEn": "I Wasted 1000+ Hours using Claude Code Wrong. Here's What I'd Do Instead",
+      "descKo": "데스크톱 앱·병렬 세션·음성 모드 설정, 프롬프트와 플랜 모드, Auto Mode와 훅·테스트·goal로 스스로 검증시키기, CLAUDE.md·스킬·MCP 구성, 예약 작업 자동화 (12분, 영어, 설명란·챕터 기준, Anthropic 제휴 영상).",
+      "descEn": "How a senior engineer sets up the desktop app, parallel sessions and voice mode, writes prompts and uses Plan Mode, runs Auto Mode and makes Claude verify itself with hooks, tests and goal, structures CLAUDE.md, skills and MCP servers, and automates work with scheduled tasks (12 minutes; summarized from the description and chapters; partnered with Anthropic).",
+      "channel": "Maddy Zhang",
+      "publishedAt": "2026-12-06T16:00:40Z",
+      "addedAt": "2026-12-10T23:17:01Z"
+    },
+    {
+      "id": "vid-u9hc-honjabs-claude-subscription-service-ko",
+      "youtubeId": "U9HcbNs_h6g",
+      "category": "usecase",
+      "title": "클로드 바이브코딩 구독서비스 제작편 | A-Z까지 따라 할 수 있도록 지도한장으로 끝내기",
+      "titleEn": "Claude Vibe Coding: Building a Subscription Service, A to Z on One Map",
+      "descKo": "클로드 PC 앱 코드 탭에서 요청문 7개로 구독 서비스를 만들고 GitHub·Vercel 배포, Supabase 회원, 토스페이먼츠 자동결제, 보안 점검 4가지와 비용 총정리까지 따라 하기 (10분, 설명란·챕터 기준).",
+      "descEn": "Build a subscription service from seven prompts in the Claude desktop app's Code tab, then deploy with GitHub and Vercel, add Supabase accounts and Toss Payments recurring billing, run four security checks and review costs (10 minutes, Korean; summarized from the description and chapters).",
+      "channel": "혼잡스",
+      "publishedAt": "2026-12-05T23:15:07Z",
+      "addedAt": "2026-12-10T23:17:01Z"
+    },
+    {
+      "id": "vid-1xzb-aker-gemini4-six-features-ko",
+      "youtubeId": "1xZbgyh54qk",
+      "category": "tip",
+      "title": "야근이 사라지는 제미나이 4 핵심기능 6가지 실전 활용법 (무료 프롬프트 공유)",
+      "titleEn": "Six Gemini 4 Features That End Overtime: Hands-On Use (Free Prompts Shared)",
+      "descKo": "제미나이 4의 신규 모델·필수 설정과 태스크, 결과물 수정, 스킬, 노트북, 예약 6가지를 경비 정산 예시와 복붙 프롬프트로 보여 주고, 다른 AI 기억 가져오기·채팅 브랜치 꿀팁 2가지 (14분, 설명란·챕터 기준).",
+      "descEn": "Six Gemini 4 features - new models and key settings, Tasks, editing results, skills, notebooks and scheduling - shown with an expense-settlement example and copy-paste prompts, plus two tips on importing another AI's memory and branching a chat (14 minutes, Korean; summarized from the description and chapters).",
+      "channel": "에이커, 돈이되는 AI와 이커머스",
+      "publishedAt": "2026-12-05T07:00:05Z",
+      "addedAt": "2026-12-10T23:17:01Z"
+    },
     {
       "id": "vid-0dgm-woowa-orchestration-langgraph-ko",
       "youtubeId": "0dGMMowYbWc",
@@ -62,18 +122,6 @@
       "addedAt": "2026-12-09T23:15:25Z"
     },
     {
-      "id": "vid-0a7p-deno-ai-drama-role-split-ko",
-      "youtubeId": "0A7p8kHjslQ",
-      "category": "usecase",
-      "title": "AI 드라마 완성도를 높이기 위한 워크플로우 - 스토리 작가, 감독, 구현 담당 에이전트",
-      "titleEn": "A Workflow for Better AI Dramas: Story Writer, Director and Implementer Agents",
-      "descKo": "AI 숏드라마를 작가·감독·구현 담당 세션으로 나눠 만들며 감독에게 대화 대신 완성된 소설 파일만 넘기는 방식, 힉스필드 스튜디오·MCP 연동, 작가 세션 지침 전문 (14분, 설명란·챕터 기준, 힉스필드 지원 영상).",
-      "descEn": "Builds an AI short drama with separate writer, director and implementer sessions, handing the director only the finished novel file instead of the chat, with Higgsfield studio and MCP steps and the full writer-session instructions (14 minutes, Korean; summarized from the description and chapters; supported by Higgsfield).",
-      "channel": "Deno",
-      "publishedAt": "2026-12-06T18:21:08Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
       "id": "vid-diow-hurd-multi-model-orchestration-ko",
       "youtubeId": "DIOWx683NdU",
       "category": "usecase",
@@ -110,18 +158,6 @@
       "addedAt": "2026-12-08T23:15:05Z"
     },
     {
-      "id": "vid-eh8j-nangmanbuilder-skill-folder-5-steps-ko",
-      "youtubeId": "eH8jh4U2euc",
-      "category": "lecture",
-      "title": "AI 에이전트 그만 만드세요, 스킬 폴더 5단계면 됩니다",
-      "titleEn": "Stop Building AI Agents: Five Steps to a Skill Folder",
-      "descKo": "지루한 일 하나를 골라 인터뷰 프롬프트로 첫 스킬을 만들고, 도구함·검사·스킬 고치기를 거쳐 스케줄에 거는 코딩 없는 5단계 (14분, 설명란·챕터 기준, 상담·가이드 링크 포함).",
-      "descEn": "A no-code five-step path: pick one boring task, build a first skill with an interview prompt, add a toolbox and checks, fix the skill instead of the chat and put it on a schedule (14 minutes, Korean; summarized from the description and chapters; includes consulting and guide links).",
-      "channel": "낭만빌더 김스듴",
-      "publishedAt": "2026-12-05T10:00:34Z",
-      "addedAt": "2026-12-08T23:15:05Z"
-    },
-    {
       "id": "vid-ao9i-mildcode-agent-9-concepts-ko",
       "youtubeId": "AO9IMY-7d5k",
       "category": "lecture",
@@ -144,42 +180,6 @@
       "channel": "Jeff Su",
       "publishedAt": "2026-12-07T13:00:33Z",
       "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-2jlv-ai-ga-algosipda-team-lead-test-ko",
-      "youtubeId": "2jlvf6v0gsE",
-      "category": "usecase",
-      "title": "AI 팀장 붙였더니 점수는 그대로, 시간과 한도만 늘었어요 | 클로드 코드·안티그래비티·오르카 같은 일 시험",
-      "titleEn": "Adding an AI Team Lead Kept the Score the Same and Only Added Time and Usage: Claude Code, Antigravity and Orca on the Same Job",
-      "descKo": "같은 일(카페 매출 589줄·리뷰 60개)을 6가지 방식으로 시켜 20점 정답표로 채점: 카페 1곳은 끝까지 간 11번 모두 만점이고 팀장을 붙이면 더 느리고 사용량 2~3배, 오르카는 막힘을 풀자 211초 만점, 팀장을 붙일 때 정리 (11분, 설명란·챕터 기준, 수치는 영상 속 한 번의 실험).",
-      "descEn": "Runs the same job (589 rows of cafe sales and 60 reviews) six ways and grades on a 20-point key: one cafe is full marks for every finished run, a team lead is slower at 2 to 3x the usage, Orca scores full marks in 211 seconds once unblocked, and when a team lead is worth adding (11 minutes, Korean; summarized from the description and chapters; figures are from one experiment).",
-      "channel": "Ai가 알고싶다",
-      "publishedAt": "2026-12-06T02:30:15Z",
-      "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-ahpa-citizendev9c-claude-code-beginner-ko",
-      "youtubeId": "ahpARmQGRZ0",
-      "category": "lecture",
-      "title": "클로드 코드 처음이면 이 영상부터 보세요! (초보자 실습 가이드 포함)",
-      "titleEn": "Start Here If You're New to Claude Code (Beginner Practice Guide Included)",
-      "descKo": "데스크톱 앱에서 Code 열기, CLAUDE.md로 규칙 정하기, Gmail 커넥터, 깃 저장점, 플러그인과 skill-creator로 내 스킬 만들고 시험하기, 훅으로 메일 발송 막기, 로컬·클라우드 예약 실행을 연습 파일로 따라 하기 (48분, 설명란·챕터 기준).",
-      "descEn": "Open Code in the desktop app, set rules in CLAUDE.md, connect Gmail, use git save points, build and test your own skill with plugins and skill-creator, block mail sending with a hook and schedule local and cloud runs, following practice files (48 minutes, Korean; summarized from the description and chapters).",
-      "channel": "시민개발자 구씨",
-      "publishedAt": "2026-12-05T11:30:08Z",
-      "addedAt": "2026-12-06T23:12:00Z"
-    },
-    {
-      "id": "vid-rrmr-kimyounggam-subagent-vs-skill-ko",
-      "youtubeId": "RrMRqB1grdU",
-      "category": "tip",
-      "title": "클로드 코드 에이전트 스킬, 앤트로픽은 왜 \"에이전트 말고 스킬\"을 만들라고 했을까?",
-      "titleEn": "Claude Code Agent Skills: Why Did Anthropic Say \"Build Skills, Not Agents\"?",
-      "descKo": "서브에이전트와 스킬을 같은 과제로 3번씩 비교하고, .claude/agents의 서브에이전트를 SKILL.md로 옮기는 법과 /skills·/context 확인법, 서브에이전트를 남겨 둘 때를 정리 (9분, 설명란·챕터 기준).",
-      "descEn": "Compares subagents and skills on the same task three times each, then shows how to turn a .claude/agents subagent into a SKILL.md, check it with /skills and /context, and when to keep a subagent (9 minutes, Korean; summarized from the description and chapters).",
-      "channel": "킴영감 코딩 캠프",
-      "publishedAt": "2026-12-04T07:17:45Z",
-      "addedAt": "2026-12-05T23:13:25Z"
     }
   ]
 }
