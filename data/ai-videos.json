@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-10T23:17:01Z",
+  "generatedAt": "2026-12-11T23:15:19Z",
   "videos": [
+    {
+      "id": "vid-tnup-colemedin-second-brain",
+      "youtubeId": "TNUPV_hMCo0",
+      "category": "usecase",
+      "title": "클로드 코드 세컨드 브레인으로 주 25시간 아끼기 — 구조 전체 공개와 주간 리뷰 스킬 라이브 빌드",
+      "titleEn": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
+      "descKo": "LLM 위키·핵심 메모리 파일·일일 로그의 컨텍스트, 연결, 스킬, 정기 실행 4가지 C 구조와 주간 리뷰 스킬을 플랜 모드로 만들어 컴퓨터가 꺼져도 도는 루틴으로 바꾸기 (18분, 영어, 설명란·챕터 기준, Anthropic 후원·강의 홍보 포함).",
+      "descEn": "The four-C structure of context (LLM wiki, core memory files, daily logs), connections, skills and cadence, plus a weekly-review skill built in plan mode and turned into a routine that runs while the computer is off (18 minutes; summarized from the description and chapters; sponsored by Anthropic; includes bootcamp promotion).",
+      "channel": "Cole Medin",
+      "publishedAt": "2026-12-11T19:00:07Z",
+      "addedAt": "2026-12-11T23:15:19Z"
+    },
+    {
+      "id": "vid-de7m-mildcode-addy-ambition-ko",
+      "youtubeId": "DE7mCsIqc8s",
+      "category": "tip",
+      "title": "클로드코드에 대한 상식을 뒤엎는 조회수 800만짜리 글 (feat. 애디 오스마니)",
+      "titleEn": "The 8-Million-View Post That Overturns What You Thought About Claude Code (feat. Addy Osmani)",
+      "descKo": "'당신의 야망이 에이전트의 병목'을 풀어, 단계 대신 목표·넘으면 안 되는 선·완료 기준으로 프롬프트하기, 프로젝트 문서로 재설명 줄이기, 리버스 프롬프팅, 스펙 문서와 단계별 확인 (12분, 설명란·챕터 기준, 강의 홍보 포함).",
+      "descEn": "Unpacks Addy Osmani's 'Your Ambition is your Agent's Bottleneck': prompt with a goal, a line not to cross and done criteria instead of steps, cut re-explaining with project docs, use reverse prompting, and check against a spec at each stage (12 minutes, Korean; summarized from the description and chapters; includes course promotion).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-12-11T12:33:21Z",
+      "addedAt": "2026-12-11T23:15:19Z"
+    },
+    {
+      "id": "vid-fled-makerevan-claudemd-trim-ko",
+      "youtubeId": "FLED_fwGe6E",
+      "category": "tip",
+      "title": "왜 다들 CLAUDE.md를 줄이고 있을까? '다시 확인해' 한 줄이 비용 23%",
+      "titleEn": "Why Is Everyone Trimming CLAUDE.md? One 'Double-Check' Line Costs 23% More",
+      "descKo": "Anthropic이 Claude Code 시스템 프롬프트를 80% 넘게 지운 배경을 공식 블로그 실험으로 풀어, 다시 확인해·단계별 리뷰어·반드시/절대·서브에이전트 강제가 비용만 올리는 이유와 /doctor prompt-audit 점검법, 자기 CLAUDE.md 313줄 검사 (15분, 설명란·챕터 기준).",
+      "descEn": "Uses Anthropic's own blog experiments to explain why it cut over 80% of Claude Code's system prompt, why double-check lines, per-step reviewers, must/never boosters and forced subagents only raise cost, how to run /doctor prompt-audit, and an audit of his own 313-line CLAUDE.md (15 minutes, Korean; summarized from the description and chapters).",
+      "channel": "메이커 에반 | Maker Evan",
+      "publishedAt": "2026-12-10T09:00:24Z",
+      "addedAt": "2026-12-11T23:15:19Z"
+    },
+    {
+      "id": "vid-us5q-jjodanjang-agenticos-office-ko",
+      "youtubeId": "US5qa2MFcMU",
+      "category": "usecase",
+      "title": "클로드·코덱스·제미나이 AI 직원 협업 | AI 사무실 실제 모습 (Joe's AgenticOS)",
+      "titleEn": "Claude, Codex and Gemini as AI Staff: A Look Inside a Real AI Office (Joe's AgenticOS)",
+      "descKo": "코딩 없이 AI 팀장들과 작은 회사를 운영하는 환경: 아침 경쟁분석 보고서 배달, 블로그 글 하나로 롱폼·카드뉴스·숏폼을 만드는 마케팅 자동화, 계약서 사진 처리, 옵시디언 공통 기억과 AI 토론방, 텔레그램 결정 카드 (8분, 설명란·챕터 기준).",
+      "descEn": "How a small company runs on AI team leads without coding: a competitor report delivered each morning, marketing automation that turns one blog post into long-form, card news and shorts, contract photo handling, a shared Obsidian memory with an AI debate room and Telegram decision cards (8 minutes, Korean; summarized from the description and chapters).",
+      "channel": "AI수작단 쪼단장",
+      "publishedAt": "2026-12-10T04:38:49Z",
+      "addedAt": "2026-12-11T23:15:19Z"
+    },
+    {
+      "id": "vid-g0c1-aneundev-vibe-masterclass-ko",
+      "youtubeId": "g0c1YEPpTmM",
+      "category": "lecture",
+      "title": "[5시간반] 바이브코딩 기본기 마스터클래스 2027 ver | 바이브코딩PT 과정 전부 무료 공개",
+      "titleEn": "[5.5 Hours] Vibe Coding Fundamentals Masterclass (2027 Ver.): The Whole Vibe Coding PT Course, Free",
+      "descKo": "프론트엔드·백엔드·데이터베이스·배포(DNS, CDN)·모바일 앱·보안부터 클로드 코드 입문, 필수 스킬 6개, 토큰 절약 팁 52가지, 하네스 엔지니어링까지 14개 파트 (5시간 20분, 설명란·챕터 기준, 멤버십 PDF 안내 포함).",
+      "descEn": "Fourteen parts from frontend, backend, databases, deployment (DNS, CDN), mobile apps and security through a Claude Code intro, six must-have skills, 52 token-saving tips and harness engineering (5 hours 20 minutes, Korean; summarized from the description and chapters; includes a membership PDF offer).",
+      "channel": "아는개발자",
+      "publishedAt": "2026-12-07T11:51:26Z",
+      "addedAt": "2026-12-11T23:15:19Z"
+    },
     {
       "id": "vid-m4ae-lukebarousse-claude-code-beginners",
       "youtubeId": "M4AEsP5EX4Y",
@@ -26,42 +86,6 @@
       "addedAt": "2026-12-10T23:17:01Z"
     },
     {
-      "id": "vid-o7dn-maddyzhang-claude-code-workflow",
-      "youtubeId": "O7DN7V65F4k",
-      "category": "tip",
-      "title": "Claude Code를 1000시간 잘못 쓴 뒤 바꾼 방식 — 시니어 엔지니어의 클로드 코드 워크플로우",
-      "titleEn": "I Wasted 1000+ Hours using Claude Code Wrong. Here's What I'd Do Instead",
-      "descKo": "데스크톱 앱·병렬 세션·음성 모드 설정, 프롬프트와 플랜 모드, Auto Mode와 훅·테스트·goal로 스스로 검증시키기, CLAUDE.md·스킬·MCP 구성, 예약 작업 자동화 (12분, 영어, 설명란·챕터 기준, Anthropic 제휴 영상).",
-      "descEn": "How a senior engineer sets up the desktop app, parallel sessions and voice mode, writes prompts and uses Plan Mode, runs Auto Mode and makes Claude verify itself with hooks, tests and goal, structures CLAUDE.md, skills and MCP servers, and automates work with scheduled tasks (12 minutes; summarized from the description and chapters; partnered with Anthropic).",
-      "channel": "Maddy Zhang",
-      "publishedAt": "2026-12-06T16:00:40Z",
-      "addedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "vid-u9hc-honjabs-claude-subscription-service-ko",
-      "youtubeId": "U9HcbNs_h6g",
-      "category": "usecase",
-      "title": "클로드 바이브코딩 구독서비스 제작편 | A-Z까지 따라 할 수 있도록 지도한장으로 끝내기",
-      "titleEn": "Claude Vibe Coding: Building a Subscription Service, A to Z on One Map",
-      "descKo": "클로드 PC 앱 코드 탭에서 요청문 7개로 구독 서비스를 만들고 GitHub·Vercel 배포, Supabase 회원, 토스페이먼츠 자동결제, 보안 점검 4가지와 비용 총정리까지 따라 하기 (10분, 설명란·챕터 기준).",
-      "descEn": "Build a subscription service from seven prompts in the Claude desktop app's Code tab, then deploy with GitHub and Vercel, add Supabase accounts and Toss Payments recurring billing, run four security checks and review costs (10 minutes, Korean; summarized from the description and chapters).",
-      "channel": "혼잡스",
-      "publishedAt": "2026-12-05T23:15:07Z",
-      "addedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "vid-1xzb-aker-gemini4-six-features-ko",
-      "youtubeId": "1xZbgyh54qk",
-      "category": "tip",
-      "title": "야근이 사라지는 제미나이 4 핵심기능 6가지 실전 활용법 (무료 프롬프트 공유)",
-      "titleEn": "Six Gemini 4 Features That End Overtime: Hands-On Use (Free Prompts Shared)",
-      "descKo": "제미나이 4의 신규 모델·필수 설정과 태스크, 결과물 수정, 스킬, 노트북, 예약 6가지를 경비 정산 예시와 복붙 프롬프트로 보여 주고, 다른 AI 기억 가져오기·채팅 브랜치 꿀팁 2가지 (14분, 설명란·챕터 기준).",
-      "descEn": "Six Gemini 4 features - new models and key settings, Tasks, editing results, skills, notebooks and scheduling - shown with an expense-settlement example and copy-paste prompts, plus two tips on importing another AI's memory and branching a chat (14 minutes, Korean; summarized from the description and chapters).",
-      "channel": "에이커, 돈이되는 AI와 이커머스",
-      "publishedAt": "2026-12-05T07:00:05Z",
-      "addedAt": "2026-12-10T23:17:01Z"
-    },
-    {
       "id": "vid-0dgm-woowa-orchestration-langgraph-ko",
       "youtubeId": "0dGMMowYbWc",
       "category": "usecase",
@@ -71,18 +95,6 @@
       "descEn": "Defines orchestration as coordinating execution and information flow, compares AI orchestrating AI with code orchestrating AI, and walks through a proposed LangGraph design (nodes, edges, state, checkpoints, interrupts) for a stateless PR-review bot's retry and human-approval problems (8 minutes, Korean; summarized from the video captions).",
       "channel": "우아한테크",
       "publishedAt": "2026-12-09T09:00:28Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "vid-wrrp-googledevs-gemini-4-neon-builds",
-      "youtubeId": "wr_RP850CIY",
-      "category": "usecase",
-      "title": "구글 개발자들이 제미나이 4 네온으로 만든 것들",
-      "titleEn": "What Googlers built with Gemini 4 Neon",
-      "descKo": "몽블랑 고도 데이터로 만든 스키 시뮬레이터, 안티그래비티 멀티 에이전트 스웜이 3D로 되살린 튜링의 서재, Blender MCP로 만든 화학 실험대, 시트 수식만으로 돌린 컴퓨터 비전, 100만 토큰 컨텍스트로 만든 영상 보관함 등 7가지 (7분, 영어, 설명란 기준).",
-      "descEn": "Seven builds: a ski simulator from Mont Blanc elevation data, Turing's study rebuilt in 3D by a multi-agent swarm in Antigravity, a chemistry lab bench made in Blender through its MCP server, computer vision with only Sheets formulas, a camera-roll archive using the 1 million token context and more (7 minutes; summarized from the description).",
-      "channel": "Google for Developers",
-      "publishedAt": "2026-12-09T00:00:37Z",
       "addedAt": "2026-12-09T23:15:25Z"
     },
     {
@@ -167,18 +179,6 @@
       "descEn": "Nine essential agent concepts: the agent loop and harness, CLAUDE.md versus hooks, context engineering, plan mode, reliability and Stop-hook verification, hill climbing, human-on-the-loop and automation bias (13 minutes, Korean; summarized from the description and chapters).",
       "channel": "마일드코드",
       "publishedAt": "2026-12-07T16:08:53Z",
-      "addedAt": "2026-12-07T23:13:00Z"
-    },
-    {
-      "id": "vid-4u6u-jeffsu-gemini-antigravity-15min",
-      "youtubeId": "4U6uNznuO98",
-      "category": "lecture",
-      "title": "새로운 구글 제미나이, 15분 만에 마스터하기 (안티그래비티·내장 스킬·개인정보 설정)",
-      "titleEn": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-      "descKo": "제미나이를 안티그래비티와 함께 쓰는 일상 업무 설정, 기본 모델 고르는 법, /grill-me·/btw 같은 내장 스킬, 바꿔야 할 개인정보 설정과 플러그인 부재·버그 같은 주의점 (15분, 영어, 설명란·챕터 기준, 뉴스레터·강의 홍보 포함).",
-      "descEn": "How Google Antigravity changes what Gemini can do for everyday work, which model to default to, built-in skills such as /grill-me and /btw, privacy settings to change and caveats like missing plugins and bugs (15 minutes; summarized from the description and chapters; includes newsletter and course promotion).",
-      "channel": "Jeff Su",
-      "publishedAt": "2026-12-07T13:00:33Z",
       "addedAt": "2026-12-07T23:13:00Z"
     }
   ]
