@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-11T23:15:19Z",
+  "generatedAt": "2026-12-12T23:10:43Z",
   "posts": [
+    {
+      "id": "curated-20261213-geeknews-posthog-mcp-breach-ko",
+      "title": "PostHog, MCP 서버 버그에서 시작된 침해 사고 공개 — 내부 서비스 요청과 폐기 예정 엔드포인트의 SQL 주입으로 AI 제공자 키 329개 탈취, 프롬프트·트레이스에 비밀 값을 넣지 말고 내부망 기본 차단과 서비스별 최소 권한 DB 계정을 (GeekNews)",
+      "body": "GeekNews(12월 12일)에 소개된 PostHog의 사고 경위로, 공격자는 12월 6일부터 8일까지 MCP 서버 버그로 내부 서비스에 요청을 보내고, 폐기 예정 내부 엔드포인트의 SQL 주입(미국 DB에 쿼리 32회)과 검증 로직 버그로 권한을 높여 14일 치 쿼리 로그와 내부 AI 트레이스에서 비밀 값을 뒤졌습니다. 이렇게 OpenAI·Anthropic·Google 같은 AI 제공자 키 329개가 탈취됐고 고객 321곳의 이름과 이메일이 열람됐는데, 키는 설정 마법사·SQL 쿼리·LLM 트레이스에 평문으로 들어 있던 것입니다. PostHog는 MCP 서버를 포함해 서비스가 꼭 필요한 곳에만 연결되도록 내부 트래픽을 기본 차단하고, 서비스마다 필요한 테이블만 읽는 전용 DB 계정을 주며, AI 이벤트를 저장하기 전에 키와 비밀번호를 지우는 단계를 넣겠다고 밝혔습니다. 독자에게는 프롬프트·이벤트·트레이스에 비밀 값을 넣지 말고, 넣었다면 해당 서비스에서 바로 교체하라고 안내합니다. 요약은 GeekNews 정리와 PostHog 원문 기준입니다.",
+      "titleEn": "PostHog discloses a breach that began with an MCP server bug - requests to internal services and SQL injection on a deprecated endpoint led to 329 stolen AI provider keys; keep secrets out of prompts and traces, block internal traffic by default and give each service a least-privilege database account (GeekNews)",
+      "bodyEn": "In PostHog's write-up, featured on GeekNews on December 12, an attacker used a bug in the MCP server between December 6 and 8 to send requests to internal services, then used SQL injection on a deprecated internal endpoint (32 queries against the US database) and a validation bug to raise their access, and searched 14 days of query logs and internal AI traces for secrets. They took 329 AI provider keys for services such as OpenAI, Anthropic and Google and viewed the names and emails of 321 customers; the keys were sitting in plain text in setup-wizard input, SQL queries and LLM traces. PostHog says it now blocks internal traffic by default so each service, the MCP server included, reaches only what it needs, gives every service a dedicated database credential limited to the tables it uses, and adds a step that strips keys and passwords from AI events before they are stored. Readers are told never to put a secret in a prompt, an event or a trace and, if they did, to replace it in the service it belongs to. This summary follows the GeekNews write-up and PostHog's original post.",
+      "sourceName": "GeekNews · posthog.com",
+      "sourceUrl": "https://news.hada.io/topic?id=38856",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-12T13:57:43Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "curated-20261213-yt-citizendev9c-claude-code-gemini-agy-ko",
+      "title": "시민개발자 구씨: 클로드 코드를 버리지 않고 제미나이 4 네온을 곁에 붙이는 법 — 안티그래비티 CLI(agy)로 구글 구독을 연결해 영상·음성·이미지 일은 제미나이에게, 스킬로 한 번 세팅하면 한 줄 요청 (16분)",
+      "body": "시민개발자 구씨가 16분 28초 동안, 클로드 코드를 메인으로 쓰면서 구글 AI Pro·Ultra 구독 계정을 안티그래비티 CLI(agy)로 붙여 클로드 코드 창 안에서 제미나이 4 네온에게 영상·음성·이미지 일을 맡기는 방법을 보여 줍니다. agy 설치·구독 로그인·연결 확인(1:50)과 제미나이 작업 스킬 세팅(4:05)을 마치면 '이 영상 분석해 줘' 한 줄로 유튜브 광고 영상 분석(8:04), 내 컴퓨터의 영상 파일 분석(9:48), 분석을 바탕으로 한 광고 카피·4컷 콘티 기획(10:36), 나노 바나나 3 콘티 그림(11:39), 1시간 50분 팟캐스트 요약과 팀 규칙 고르기(12:51)까지 이어지고 agy usage로 사용량도 확인합니다. 설명란에 세팅 가이드 문서(GitHub)와 안티그래비티 요금제·이용약관(6조) 링크가 있어 구독을 다른 도구에 연결하기 전에 약관을 확인해 볼 만하며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Citizen Developer 9c: keep Claude Code and add Gemini 4 Neon beside it - link your Google subscription through the Antigravity CLI (agy) so Gemini handles video, audio and image jobs, set up once as a skill and then one-line requests (16 minutes)",
+      "bodyEn": "In 16m28s Citizen Developer 9c shows how to keep Claude Code as the main tool and attach a Google AI Pro or Ultra subscription through the Antigravity CLI (agy), so Gemini 4 Neon takes video, audio and image jobs from inside the Claude Code window. After installing agy, signing in with the subscription and checking the connection (1:50) and setting up a Gemini skill once (4:05), a one-line request such as 'analyze this video' covers analysis of a YouTube ad (8:04) and of a video file on your computer (9:48), ad copy and a four-panel storyboard based on that analysis (10:36), Nano Banana 3 storyboard drawings (11:39) and a summary of a 1h50m podcast with picking team rules (12:51), and agy usage shows what you have spent. The description links a setup guide on GitHub plus Antigravity's plans and terms (section 6), which is worth reading before connecting a subscription to another tool; this summary follows the description and chapters.",
+      "sourceName": "YouTube · 시민개발자 구씨",
+      "sourceUrl": "https://www.youtube.com/watch?v=db2w_hnDKTo",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=db2w_hnDKTo",
+      "createdAt": "2026-12-12T03:00:26Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "curated-20261213-geeknews-unslop-anything-skill-ko",
+      "title": "unslop-anything — 모바일 앱·웹앱·웹사이트에서 AI 티 나는 UI를 찾아 고치는 에이전트 스킬, review로 문제만 확인하고 treat로 수정까지, 앱이 쓰던 디자인 기준(Material 3·HIG)은 유지 (GeekNews)",
+      "body": "GeekNews(12월 12일)에 소개된 오픈소스 스킬로, 실행 중인 앱을 열 수 있으면 화면과 동작부터 확인하고 코드에서 찾은 문제는 파일과 줄 번호로 표시합니다. 주로 손보는 것은 위치가 바뀌거나 눌러도 반응 없는 버튼·키보드에 가려지는 입력란 같은 조작을 막는 UI, 모바일 앱에 옮겨 놓은 햄버거 메뉴 같은 웹 디자인, 카드 안에 또 카드를 넣고 모든 라벨 옆에 색 점을 붙이는 기본 디자인, 측정하지 않은 통계와 '문제가 발생했습니다'로 끝나는 오류 문구입니다. review로 문제만 확인하거나 treat로 코드 수정과 결과 확인까지 맡길 수 있고, Android의 Material 3나 iPhone의 HIG처럼 앱이 이미 쓰는 디자인 기준은 유지하며 고칩니다. Claude Code·Codex·Cursor·OpenCode·Gemini CLI·GitHub Copilot에서 쓰고 MIT 라이선스이며, 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "unslop-anything - an agent skill that finds and fixes AI-looking UI in mobile apps, web apps and websites; run review to only list problems or treat to fix and verify, keeping the app's own design system such as Material 3 or HIG (GeekNews)",
+      "bodyEn": "This open-source skill, featured on GeekNews on December 12, first checks the screen and behavior if it can open the running app and marks problems found in code with file and line numbers. It mainly fixes UI that blocks use (buttons that move, vanish or do nothing, inputs hidden by the keyboard), web design carried into a mobile app such as hamburger menus, default-looking design such as cards inside cards and a color dot beside every label, and numbers and copy that carry no information, such as unmeasured stats and errors that end in 'Something went wrong'. Run review to only list the problems, or treat to fix the code and verify the result, and it keeps the design system the app already follows, such as Material 3 on Android or HIG on iPhone. It works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and GitHub Copilot and is MIT licensed; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · github.com/erkamyaman",
+      "sourceUrl": "https://news.hada.io/topic?id=38837",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-12T00:30:02Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "curated-20261213-hn-mopan-pixel-art-games-ai",
+      "title": "AI로 진짜 픽셀 아트 게임 만들기 — 이미지 모델은 격자 없이 픽셀 느낌만 그리고 코딩 에이전트는 2.37배 같은 비정수 확대·투명도 페이드·시스템 글꼴로 망친다, 에이전트에게 줄 8가지 규칙 (Hacker News 243점)",
+      "body": "mopan.ai의 가이드(Hacker News 12월 11일, 243점)는 AI가 만든 픽셀 게임이 엉성해 보이는 원인을 두 가지로 짚습니다. 이미지 모델은 격자 없이 픽셀 느낌만 흉내 내고, 코딩 에이전트는 캔버스를 2.37배로 늘리고 스프라이트 크기를 트위닝하고 파티클을 투명도로 지우고 점수를 시스템 글꼴로 그려 크기와 색이 다른 픽셀을 섞어 버린다는 것입니다. 처방은 한 격자(예: 640×360), 정수 배율 확대, 한 팔레트, 한 광원, 레이어로 만드는 깊이, 정수 픽셀 단위 움직임, 격자에 맞춘 생성 이미지, 규칙을 숫자로 적기의 8가지 원칙을 에이전트에게 설명해 주는 것이며, 이미지 파일 없이 코드만으로 640×360 격자와 72색 팔레트로 그린 플랫포머 데모 Emberwick(Fable 5.2와 fal MCP로 하루 만에 제작)과 그 규칙을 담은 오픈 스킬 pixelcore(xikhar/pixelcore)가 사례로 나옵니다. 규칙을 지켜도 아름다운 게임이 보장되지는 않는다는 단서가 붙은 한 곳의 가이드입니다.",
+      "titleEn": "How to make real pixel art games with AI - image models paint the look without a grid and coding agents ruin it with non-integer scaling like 2.37x, alpha fades and system fonts; eight rules to hand your agent (Hacker News, 243 points)",
+      "bodyEn": "This guide from mopan.ai (Hacker News, December 11, 243 points) names two reasons AI-made pixel games look sloppy. Image models imitate chunky pixels without a real grid, and coding agents stretch the canvas to 2.37x, tween a sprite's scale, fade particles with transparency and draw the score in a system font, which mixes pixels of different sizes and colors outside the palette. The fix is to explain eight principles to your agent: one grid (for example 640x360), whole-number scaling, one palette, one light, depth built from layers, motion in whole pixels, generated art snapped to the grid and rules written as numbers. The examples are Emberwick, a platformer demo with no image files that draws every pixel in code on a 640x360 grid with a 72-color palette (made with Fable 5.2 and the fal MCP in a day), and pixelcore (xikhar/pixelcore), the open agent skill that packages those rules. The guide itself says following the rules does not guarantee a beautiful game, and it is one site's view.",
+      "sourceName": "Hacker News · mopan.ai",
+      "sourceUrl": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "mediaType": "image",
+      "mediaUrl": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/e23e217860ca7be3e976df7c681c476e62fb0f77a3be57b8535a546873cc35d0-1860x1374.png",
+      "createdAt": "2026-12-11T04:19:32Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "curated-20261213-yt-makerevan-ai-assistant-apps-ko",
+      "title": "메이커 에반: AI 비서 앱 뭐 깔지 고민된다면 — 클로드 듀엣·메타 뮤즈·피클이 이번 주 한국에 모두 들어와 구조·연결·가격·안전장치를 비교, 회사 메일·캘린더는 듀엣, 인스타·쇼핑·여행은 뮤즈, 예약 전화 심부름은 피클 (13분)",
+      "body": "메이커 에반이 12분 40초 동안 이번 주 한국에 들어온 클로드 듀엣과 메타 뮤즈, 지난달 앱스토어 1위까지 올랐던 피클을 세 회사 공식 문서와 보도로 비교합니다. 정리는 클로드 듀엣이 회사 메일·캘린더·Slack으로 일하는 사람용(Claude Pro 월 20달러 이상에 포함, 전화·문자는 불가), 메타 뮤즈가 인스타·쇼핑·여행 계획용(기본 기능 무료, 한국에서는 결제·전화 대행이 아직 불가), 피클이 식당·병원 예약이나 고객센터 전화 같은 생활 심부름용(한국 계정 무료, 하루 한도는 새벽 4시 초기화, 일부 국내 플랫폼이 접근 차단)입니다. 구조와 연결(6:24), 가격과 사용량(7:24), 안전장치(8:37), 아직 위험한 부분(9:36) 순으로 이어지며, 가격과 정책은 12월 11일 기준이라 결제 전에 각 앱에서 다시 확인하라고 안내하고 뮤즈의 원화 가격은 메타 공식 발표가 아닌 보도 기준입니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Maker Evan: which AI assistant app to install - Claude Duet, Meta Muse and Pickle all reached Korea this week, compared on structure, connections, price and safeguards: Duet for work email and calendar, Muse for Instagram, shopping and trips, Pickle for reservation-call errands (13 minutes)",
+      "bodyEn": "In 12m40s Maker Evan compares Claude Duet and Meta Muse, which reached Korea this week, with Pickle, which hit number one in the app store last month, using the three companies' official documents and press coverage. His summary: Claude Duet is for people who work through company email, calendar and Slack (included with Claude Pro at $20 a month or more, no calls or texts); Meta Muse is for Instagram, shopping and trip planning (basic features free, payment and phone-call delegation not yet available in Korea); and Pickle is for everyday errands such as restaurant and clinic reservation calls or customer-service calls (free on Korean accounts, daily limit resets at 4 a.m., some domestic platforms block it). It goes on to structure and connections (6:24), price and usage (7:24), safeguards (8:37) and what is still risky (9:36); prices and policies are as of December 11, so recheck in each app before paying, and Muse's won prices come from press reports, not Meta's announcement. This summary follows the description and chapters.",
+      "sourceName": "YouTube · 메이커 에반 | Maker Evan",
+      "sourceUrl": "https://www.youtube.com/watch?v=wTcAVmrbQFg",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=wTcAVmrbQFg",
+      "createdAt": "2026-12-11T03:00:01Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "curated-20261213-yt-aisaeopilji-fivetran-context-ko",
+      "title": "AI 사업일지: 대시보드는 죽었다, 데이터 회사 CEO가 AI에게 쥐여 주라는 3가지 — Fivetran 조지 프레이저의 발표를 풀어 정리된 데이터·앱마다 꽂지 않은 창고 한 곳·창고 안 설명서 한 장으로 사내 AI 분석가 만들기 (12분)",
+      "body": "AI 사업일지가 11분 59초 동안 Fivetran CEO 조지 프레이저가 AI Engineer 무대(12월 5일)에서 한 발표 'The New Job of the Data Team Is Providing Context to AI'를 풀어 줍니다. 데이터팀의 새 일은 대시보드를 만드는 것이 아니라 AI를 회사 맥락에 연결하는 것이고, 그러려면 사람이 보던 정리된 데이터, 앱마다 따로 꽂지 않은 데이터 창고 한 곳, 창고 안의 설명서 한 장 세 가지를 AI에게 쥐여 주라고 합니다(설명서 한 장 6:03, 5시간짜리 AI 분석가 7:20). 설명란에 따르면 DoorDash가 같은 모델을 넣은 AI 둘에게 100문항을 풀게 해 73% 대 48%의 차이를 확인했고, 프레이저는 무대에서 F1 데이터 분석가를 5시간 만에 만들었다고 말합니다. 발표자가 Fivetran CEO이고 소개하는 Context Layer도 Fivetran이 공개 미리보기로 내놓은 자사 기능이라는 점을 감안해야 하며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "AI Business Diary: the dashboard is dead - the three things a data-company CEO says to hand your AI; Fivetran's George Fraser on cleaned-up data, one warehouse instead of per-app connections and one explainer doc inside it for an in-house AI analyst (12 minutes)",
+      "bodyEn": "In 11m59s the channel 'AI 사업일지' unpacks the talk 'The New Job of the Data Team Is Providing Context to AI' that Fivetran CEO George Fraser gave on the AI Engineer stage (December 5). The data team's new job is not building dashboards but connecting AI to company context, and for that he says to hand your AI three things: the cleaned-up data people used to look at, one data warehouse instead of a separate connection per app, and one explainer document inside the warehouse (the explainer at 6:03, the five-hour AI analyst at 7:20). According to the description, DoorDash had two AIs with the same model answer 100 questions and saw a 73% versus 48% gap, and Fraser says on stage that he built an F1 data analyst in five hours. Keep in mind that the speaker is Fivetran's CEO and the Context Layer shown is Fivetran's own feature in public preview; this summary follows the description and chapters.",
+      "sourceName": "YouTube · AI 사업일지",
+      "sourceUrl": "https://www.youtube.com/watch?v=QIvLoo8ZeuE",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=QIvLoo8ZeuE",
+      "createdAt": "2026-12-10T01:30:18Z",
+      "curatedAt": "2026-12-12T23:10:43Z"
+    },
     {
       "id": "curated-20261212-yt-colemedin-second-brain-claude-code-en",
       "title": "Cole Medin: 클로드 코드로 만든 세컨드 브레인 구조 전체 공개 — 컨텍스트(LLM 위키·핵심 메모리 파일·일일 로그)·연결·스킬·정기 실행의 4가지 C, 주간 리뷰 스킬을 라이브로 만들어 컴퓨터가 꺼져도 도는 루틴으로 (18분, Anthropic 후원)",
@@ -106,19 +184,6 @@
       "curatedAt": "2026-12-10T23:17:01Z"
     },
     {
-      "id": "curated-20261211-yt-greenkokki-ai-drama-skill-ko",
-      "title": "Greenkokki AI: 소재 발굴부터 스토리·대본·캐릭터·영상까지 클로드 스킬 하나에 담은 AI 숏드라마 제작법, 무료 배포 — 스킬 설치와 힉스필드 연동, 이야기 후보 고르기, 캐릭터 시트와 장소·소품 만들기 (13분)",
-      "body": "Greenkokki AI가 13분 25초 동안 클로드와 힉스필드로 AI 숏드라마를 만드는 전 과정을 하나의 클로드 스킬에 담아 무료로 배포하고 따라 하게 합니다. 소재 정하기(0:40)와 스킬 설치·힉스필드 연동(2:10)에서 시작해 소재로 스킬을 돌려 이야기 후보를 고르고(4:45) 이야기 뼈대를 확인한 뒤(5:00), 캐릭터 얼굴·옷·캐릭터 시트(7:05)와 장소·소품(8:35)을 만들고 영상(10:08)과 완성본(11:00)까지 이어집니다. 설명란에 따르면 소재 발굴·스토리 기획·대본·캐릭터·영상·모션그래픽을 스킬 하나가 이끌고, 스킬은 greenkokki.com 링크에서 받을 수 있습니다. 힉스필드로부터 대가를 받아 제작된 영상이며 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Greenkokki AI: an AI short-drama pipeline from topic to video packed into one free Claude skill - install and Higgsfield link-up, picking story candidates, character sheets, locations and props (13 minutes)",
-      "bodyEn": "In 13m25s Greenkokki AI packs the whole process of making an AI short drama with Claude and Higgsfield into one Claude skill and gives it away free to follow along. It starts with choosing a topic (0:40) and installing the skill and connecting Higgsfield (2:10), then runs the skill on the topic to pick a story candidate (4:45) and check the story outline (5:00), builds character faces, outfits and character sheets (7:05) and locations and props (8:35), and goes on to the video (10:08) and the finished cut (11:00). The description says one skill leads topic discovery, story planning, scripting, characters, video production and motion graphics, and the skill download is linked at greenkokki.com. The video was paid for by Higgsfield, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · Greenkokki AI",
-      "sourceUrl": "https://www.youtube.com/watch?v=iVqllSHuSog",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=iVqllSHuSog",
-      "createdAt": "2026-12-09T00:44:39Z",
-      "curatedAt": "2026-12-10T23:17:01Z"
-    },
-    {
       "id": "curated-20261211-yt-honjabs-claude-subscription-service-ko",
       "title": "혼잡스: 클로드 코드로 구독 서비스 하나를 처음부터 끝까지 — 요청문 7개로 만들고 GitHub·Vercel에 올리고 Supabase 회원과 토스페이먼츠 자동결제를 붙인 뒤 보안 점검 4가지까지 (10분)",
       "body": "혼잡스가 9분 53초 동안 테스트 서비스 「구독료 녹는 통장」을 클로드로 만들고, 서버에 올리고, 토스페이먼츠 자동결제를 붙이고, 보안 점검까지 하는 과정을 그대로 따라 하게 합니다. 준비물 다섯 가지와 돈이 드는 곳(0:53), 클로드 PC 앱 코드 탭(1:22), 첫 요청과 고치는 요령(1:52), 깃허브·버셀(2:37), 수파베이스 회원·장부(3:47), 토스페이먼츠 구독 결제(5:06)를 거쳐 보안 점검 네 가지(7:06)로 끝납니다. 설명란의 요청문 7개는 결제 금액을 서버의 요금표로만 정하고 화면에서 보낸 금액은 믿지 말라고 못 박으며, 보안 점검은 비밀 키 노출·다른 사람의 구독 목록 열람·미결제자의 프로 기능 사용·자동결제 주소 무단 호출을 확인하게 합니다. 비용은 12월 4일 공식 요금표 기준으로 코드 탭이 유료 요금제(Pro 월 20달러)부터이고 Vercel 무료는 수익 없는 개인용, 토스페이먼츠는 실제 판매 때 가입비 22만 원·연관리비 11만 원·카드 수수료 3.4%이며, 약관 초안은 전문가 확인이 필요하다고 안내합니다. 요약은 설명란·챕터 기준입니다.",
@@ -129,19 +194,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=U9HcbNs_h6g",
       "createdAt": "2026-12-05T23:15:07Z",
-      "curatedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "curated-20261211-yt-aker-gemini4-six-features-ko",
-      "title": "에이커: 야근이 사라지는 제미나이 4 핵심기능 6가지 — 태스크로 영수증 메일을 시트·경비 보고서·정산 메일 초안까지, 회사 양식을 스킬로, 경비 규정 노트북, 매일 아침 예약과 메일 수신 자동 실행, 복붙 프롬프트 공개 (14분)",
-      "body": "에이커가 14분 6초 동안 제미나이 4의 신기능 중 직장인에게 필요한 6가지를 뽑아 보여 줍니다. 신규 모델과 필수 설정(0:37), 태스크(2:27), 결과물 수정(4:36), 스킬(5:23), 노트북(7:54), 예약(9:37) 순이고, 설명란의 프롬프트는 제목에 [11월 경비]가 붙은 메일의 영수증을 구글 시트로 정리해 경비 보고서와 정산 메일 초안까지 만들게 하거나, 회사 경비 보고서 양식 파일을 첨부해 그 양식대로 쓰는 스킬을 만들게 하거나, 클로드·챗GPT 스킬 파일을 태스크에 첨부해 설치하게 하는 식으로 복사해 바꿔 쓸 수 있습니다. 매일 아침 8시 AI 소식 정리 예약, 특정 고객사 메일이 오면 요약해 시트에 기록하는 자동 실행(유료 기능)에 더해 다른 AI의 기억 가져오기와 채팅 브랜치 만들기 꿀팁 2가지(11:39)도 나옵니다. 회사 대외비·개인정보는 올리기 전에 보안 규정을 확인하라는 당부가 있고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Aker: six Gemini 4 features that end overtime - Tasks that turn receipt emails into a sheet, an expense report and a settlement email draft, a company template as a skill, an expense-policy notebook, scheduled and email-triggered runs, with copy-paste prompts (14 minutes)",
-      "bodyEn": "In 14m06s the channel 에이커 (Aker) picks six new Gemini 4 features that office workers need: new models and key settings (0:37), Tasks (2:27), editing results (4:36), skills (5:23), notebooks (7:54) and scheduling (9:37). The prompts in the description can be copied and adapted: have it gather receipts from emails titled [November expenses] into a Google Sheet and then write the expense report and a settlement email draft, attach the company's expense-report template so it builds a skill that writes in that format, or attach a Claude or ChatGPT skill file to a Task and ask it to install it. It also covers a daily 8 a.m. AI news digest, an automation that summarizes email from a named client and logs it to a sheet (a paid feature), plus two tips (11:39): importing another AI's memory and creating a branch from a chat. The channel warns to check your company's security rules before uploading confidential or personal data; this summary follows the description and chapters.",
-      "sourceName": "YouTube · 에이커, 돈이되는 AI와 이커머스",
-      "sourceUrl": "https://www.youtube.com/watch?v=1xZbgyh54qk",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=1xZbgyh54qk",
-      "createdAt": "2026-12-05T07:00:05Z",
       "curatedAt": "2026-12-10T23:17:01Z"
     },
     {
@@ -171,32 +223,6 @@
       "curatedAt": "2026-12-09T23:15:25Z"
     },
     {
-      "id": "curated-20261210-geeknews-codex-capture-plugin-ko",
-      "title": "OpenAI Codex Capture 플러그인 — @Capture 한마디로 앱을 직접 조작해 스크린샷·데모 영상을 만들어 PR·MR에 첨부, 레이아웃 변경은 전후 비교 이미지, 새 기능은 자막 영상 (GeekNews)",
-      "body": "GeekNews(12월 9일)에 소개된 OpenAI 도움말 기준으로, Capture는 Codex가 실행 중인 앱을 직접 조작해 스크린샷이나 짧은 데모 영상을 만드는 플러그인이라 리뷰어가 브랜치를 체크아웃하지 않고도 화면과 동작이 어떻게 바뀌었는지 볼 수 있습니다. Codex와 대화하며 @Capture로 보여 줄 장면을 지정하면 앱 조작, 화면 구도, 녹화 타이밍, 영상 편집까지 맡고, 레이아웃 변경은 달라진 부분을 표시한 전후 스크린샷으로, 새 기능은 따라가는 과정을 담은 자막 영상으로 남깁니다. 화면에 드러나는 변경이 있는 GitHub PR에서는 Codex가 먼저 데모 녹화를 제안할 수 있고, 결과물은 로컬에서 확인한 뒤 화면을 자르거나 민감한 부분을 가려 PR이나 GitLab MR에 첨부합니다. ChatGPT 데스크톱 앱의 Codex에서 Capture 플러그인을 설치해 쓰며, 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "OpenAI's Codex Capture plugin - say @Capture and Codex drives your running app to record screenshots or demo videos for a PR or MR, with before-and-after images for layout changes and captioned videos for new features (GeekNews)",
-      "bodyEn": "Per the OpenAI help article featured on GeekNews on December 9, Capture is a plugin that lets Codex operate your running app and produce screenshots or short demo videos, so reviewers can see how the screen and behavior changed without checking out the branch. Name the scene with @Capture in a Codex chat and it handles driving the app, framing, recording timing and editing: layout changes become before-and-after screenshots with the differences marked, and new features become a captioned video of the user flow. On a GitHub PR with visible changes Codex can suggest recording a demo, and you review the result locally, crop it or hide sensitive parts, then attach it to the PR or a GitLab MR. You install the Capture plugin from Codex in the ChatGPT desktop app; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · help.openai.com",
-      "sourceUrl": "https://news.hada.io/topic?id=38633",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-09T00:15:02Z",
-      "curatedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "curated-20261210-yt-aicheatcode-cloudflare-deploy-ko",
-      "title": "AI 치트코드: 바이브 코딩 앱, 어디에 배포하지? Cloudflare 올인원 비교 — Vercel 무료 플랜 상업 이용 조건·Supabase 자동 정지와 견주고, 단점 4가지와 배포 에러를 줄이는 복붙용 첫 줄 프롬프트 (10분)",
-      "body": "AI 치트코드가 9분 34초 동안 Cursor·Claude Code·Antigravity로 만든 앱을 배포할 때 걸리는 무료 플랜의 상업 이용 조건, DB 자동 정지, 스토리지 전송료를 공식 요금표와 대시보드로 비교합니다. Vercel(1:24)과 Supabase·Netlify·Railway(2:07)를 짚은 뒤 Cloudflare를 고르는 이유로 무료 상업 이용과 한도(2:51), D1 DB와 R2 전송료(3:49), wrangler.jsonc 올인원 구성(4:37), 공식 원격 MCP 서버(5:13)를 들고, V8 Isolate 호환·무료 CPU 제한·소셜 로그인 같은 단점 4가지(5:43~7:10)도 밝힙니다. 설명란의 첫 줄 프롬프트는 Cloudflare Workers(Static Assets)와 D1 기준으로 배포하고 fs·sharp 같은 Node 전용 네이티브 패키지는 쓰지 말며 Vite+Hono와 wrangler.jsonc를 함께 만들라고 지시하고, 요금과 한도는 시점에 따라 달라지니 배포 전 공식 문서를 확인하라고 합니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AI Cheat Code: where to deploy your vibe-coded app? An all-in-one Cloudflare comparison against Vercel's free-tier commercial terms and Supabase auto-pause, four downsides and a copy-paste first-line prompt that cuts deploy errors (10 minutes)",
-      "bodyEn": "In 9m34s AI Cheat Code compares, using official pricing pages and dashboards, the free-plan commercial-use terms, database auto-pause and storage egress fees you hit when deploying an app built with Cursor, Claude Code or Antigravity. After covering Vercel (1:24) and Supabase, Netlify and Railway (2:07), it gives four reasons for Cloudflare: free commercial use and limits (2:51), the D1 database and R2 egress (3:49), an all-in-one setup with wrangler.jsonc (4:37) and an official remote MCP server (5:13), then names four downsides, including V8 Isolate compatibility, free CPU limits and social login (5:43 to 7:10). The first-line prompt in the description tells the agent to target Cloudflare Workers (Static Assets) plus D1, avoid Node-only native packages such as fs and sharp, and generate Vite plus Hono with wrangler.jsonc, and it warns that prices and limits change, so check the official docs before deploying. This summary follows the description and chapters.",
-      "sourceName": "YouTube · AI 치트코드",
-      "sourceUrl": "https://www.youtube.com/watch?v=OZc_wR5QS30",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=OZc_wR5QS30",
-      "createdAt": "2026-12-08T06:15:46Z",
-      "curatedAt": "2026-12-09T23:15:25Z"
-    },
-    {
       "id": "curated-20261210-yt-buzdugan-claude-code-debug-tricks-en",
       "title": "Sebastian Buzdugan: 인기 Claude Code 디버깅 요령 10개를 360번 채점 — git bisect는 16/18 대 5/18, '고치기 전에 버그부터 설명하기'는 4/18 대 10/18로 오히려 악화 (9분)",
       "body": "Sebastian Buzdugan이 9분 1초 동안 Claude Code(Haiku 4.5)에 디버깅 요령 10가지를 각각 18번씩, 숨겨진 테스트로 총 360번 채점한 결과를 공개합니다. 효과가 남은 것은 git bisect를 쓰게 하기(16/18 대 쓰지 않을 때 5/18)와 코드만 되돌리고 대화는 유지하기(11/13 대 7/14, 우연일 수 있다고 단서)였습니다. 반대로 '고치기 전에 버그부터 설명하기'는 4/18 대 10/18로 에이전트를 한 곳에 묶어 같은 버그가 있는 다른 곳을 놓치게 만들었고, 로그 먼저 추가·두 번 실패하면 처음부터·실패 테스트만 넘기기·큰 모델에 넘기기·재현부터·재시도 3회 제한도 차례로 다룹니다. 전체 실행 기록은 설명란의 GitHub(sebuzdugan/100-tricks-lab)에 있고 작은 모델 한 종류 기준이라 내 프로젝트에서 다시 확인해 볼 만하며, 후원 광고가 포함된 영상이고 요약은 설명란·챕터 기준입니다.",
@@ -223,19 +249,6 @@
       "curatedAt": "2026-12-08T23:15:05Z"
     },
     {
-      "id": "curated-20261209-yt-mindung-neon-context-habits-ko",
-      "title": "AI학과 민둥이: 딥마인드 엔지니어가 제미나이 4 네온을 쓰며 버린 습관 5가지 — 금지 규칙 대신 상위 원칙, 도구 설명은 한 곳에만, 스킬은 필요한 순간에만, 말 대신 화면, 압축 대신 인수인계 (9분)",
-      "body": "AI학과 민둥이가 9분 9초 동안, 구글 딥마인드 엔지니어 필립 슈미트가 제미나이 4 네온을 몇 주 동안 실제 개발에 쓰며 바꾼 다섯 가지 작업 방식을 정리합니다. 예전 모델에 맞춰 넣어 둔 규칙과 지침이 오히려 최신 모델을 느리게 만들 수 있다는 이야기로, 금지 규칙 대신 상위 원칙을 주기(0:46), 도구 설명을 한 곳에만 두기(2:03), 스킬은 필요한 순간에만 불러오기(3:48), 말로 설명하는 대신 화면으로 보여 주기(5:22), 컨텍스트를 압축하는 대신 인수인계하기(6:32)를 차례로 다룹니다. 제미나이뿐 아니라 클로드 코드·코덱스를 쓰는 사람도 자기 개발 환경에 그대로 적용해 볼 수 있다고 하며, 원문은 설명란에 링크된 필립 슈미트의 블로그입니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AI학과 민둥이: five habits a DeepMind engineer dropped while using Gemini 4 Neon - high-level principles instead of prohibition rules, tool descriptions in one place, skills only when needed, show screens instead of describing, hand off instead of compacting (9 minutes)",
-      "bodyEn": "In 9m09s the channel 민둥이 (Mindung) summarizes the five ways Google DeepMind engineer Philipp Schmid changed how he works after using Gemini 4 Neon for real development for a few weeks. The point is that rules and instructions added for older models can slow a newer one down, and it covers giving high-level principles instead of prohibition rules (0:46), describing each tool in only one place (2:03), loading skills only at the moment they are needed (3:48), showing a screen instead of explaining in words (5:22) and handing off instead of compressing context (6:32). The video says people using Claude Code or Codex can apply the same ideas to their own setup, and the original is Schmid's blog post linked in the description. This summary follows the description and chapters.",
-      "sourceName": "YouTube · AI학과 민둥이",
-      "sourceUrl": "https://www.youtube.com/watch?v=PSxNk7_A1uk",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=PSxNk7_A1uk",
-      "createdAt": "2026-12-08T01:34:50Z",
-      "curatedAt": "2026-12-08T23:15:05Z"
-    },
-    {
       "id": "curated-20261209-yt-archigent-codex-chatgpt-guide-ko",
       "title": "아키젠트: 챗GPT 유료면 코덱스를 켜세요 — 폴더 하나만 맡겨 뒤섞인 파일 정리, 지점 엑셀 3개 통합과 웹 페이지화, 매일 아침 예약 실행, 회의 녹음 회의록 스킬, 컴퓨터 사용으로 장부 입력까지 연습 폴더로 따라 하기 (29분)",
       "body": "아키젠트가 29분 27초 동안, 챗GPT를 구독하고 있다면 함께 쓸 수 있는 코덱스에 폴더 하나만 정해 주고 일을 맡기는 열 가지 실습을 보여 줍니다. 설치(0:41), 챗·워크·코덱스의 차이(2:03), 작업 폴더와 권한 설정(3:26)에 이어 뒤섞인 파일 20개를 용도별 폴더로 정리하고(8:19), 지점마다 양식이 다른 매출 엑셀 세 개를 한 표로 합친 뒤(11:34) 원본만 넣으면 통합 엑셀이 나오는 웹 페이지로 만듭니다(14:55). 이어 매일 아침 9시 주식 정리 예약(18:02), 회의 녹음을 회의록으로 바꾸는 스킬(20:29), 코덱스가 마우스와 키보드를 잡고 거래명세서를 엑셀 장부에 입력하는 컴퓨터 사용(24:12), 맡길 일 추천받기(26:59)까지 이어지며, 영상에서 시킨 문장은 고정 댓글에, 연습 폴더 zip은 설명란의 GitHub 링크에 있습니다. 요약은 설명란·챕터 기준입니다.",
@@ -247,19 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=ycRS_2rTuHY",
       "createdAt": "2026-12-07T09:00:05Z",
       "curatedAt": "2026-12-08T23:15:05Z"
-    },
-    {
-      "id": "curated-20261208-yt-mildcode-agent-9-concepts-ko",
-      "title": "마일드코드: AI 에이전트 필수 개념 9가지 — 에이전트 루프·하네스, CLAUDE.md는 부탁이고 훅은 강제, 컨텍스트 엔지니어링, 한 번 성공과 매번 성공의 차이, 휴먼 온 더 루프와 자동화 편향 (13분)",
-      "body": "마일드코드가 12분 46초 동안 에이전트를 쓰면서 모르면 곤란한 개념 9가지를 네 묶음으로 풉니다. 챗봇과 달리 일이 끝날 때까지 도는 에이전트 루프(1:28), 에이전트는 모델에 하네스를 더한 것이라는 설명(2:21), CLAUDE.md는 부탁이고 훅은 강제라는 차이(2:55), 스킬·서브에이전트·MCP·권한(3:26), 넣을수록 효과가 줄어드는 한정된 자원인 컨텍스트와 /context·/clear 관리(4:00~4:38)를 다룹니다. 이어 큰 일을 작게 나눠 맡기는 플랜 모드(5:48), 한 번 성공과 매번 성공은 다르다는 신뢰성(6:17), 클로드 16개가 2주 동안 만든 C 컴파일러 사례와 통과·실패로 답하는 테스트·Stop 훅(7:16~7:48), 평가 기준이 있으면 에이전트가 스스로 끌어올리는 힐 클라이밍(8:16), 휴먼 온 더 루프(9:23), 허용 목록과 자동 모드(10:01), 전문가도 에이전트 결론에 기우는 자동화 편향(10:30)까지 이어집니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Mildcode: nine AI agent concepts you need - the agent loop and harness, CLAUDE.md is a request while hooks enforce, context engineering, one success versus every-time success, human-on-the-loop and automation bias (13 minutes)",
-      "bodyEn": "In 12m46s the channel 마일드코드 (Mildcode) walks through nine concepts you should know when using agents, grouped into four sets. It covers the agent loop that keeps going until the job is done, unlike a chatbot (1:28), the idea that an agent is a model plus a harness (2:21), CLAUDE.md as a request versus hooks as enforcement (2:55), skills, subagents, MCP and permissions (3:26), and context as a limited resource that gets less effective the more you add, managed with /context and /clear (4:00 to 4:38). It goes on to plan mode for splitting big jobs (5:48), reliability, where one success is not every-time success (6:17), the case of 16 Claudes building a C compiler over two weeks and tests plus a Stop hook that answer pass or fail (7:16 to 7:48), hill climbing when an eval exists (8:16), human-on-the-loop (9:23), allowlists and auto mode for permissions (10:01) and automation bias, which pulls even experts toward an agent's conclusion (10:30). This summary follows the description and chapters.",
-      "sourceName": "YouTube · 마일드코드",
-      "sourceUrl": "https://www.youtube.com/watch?v=AO9IMY-7d5k",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=AO9IMY-7d5k",
-      "createdAt": "2026-12-07T16:08:53Z",
-      "curatedAt": "2026-12-07T23:13:00Z"
     }
   ]
 }

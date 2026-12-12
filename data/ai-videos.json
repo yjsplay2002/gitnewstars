@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-11T23:15:19Z",
+  "generatedAt": "2026-12-12T23:10:43Z",
   "videos": [
+    {
+      "id": "vid-db2w-citizendev9c-claude-code-gemini-agy-ko",
+      "youtubeId": "db2w_hnDKTo",
+      "category": "tip",
+      "title": "클로드 코드 쓰는데 제미나이 4로 갈아탈까? 구글과 클로드 코드 장점 조합하는 법",
+      "titleEn": "Using Claude Code but Tempted by Gemini 4? How to Combine Google and Claude Code",
+      "descKo": "구글 AI Pro·Ultra 구독을 안티그래비티 CLI(agy)로 클로드 코드에 연결해 영상 분석·나노 바나나 3 콘티 그림·1시간 50분 팟캐스트 요약을 한 줄 요청으로 맡기는 세팅과 사용량 확인법 (16분, 설명란·챕터 기준).",
+      "descEn": "Connect a Google AI Pro or Ultra subscription to Claude Code through the Antigravity CLI (agy) and hand video analysis, Nano Banana 3 storyboards and a 1h50m podcast summary to Gemini with one-line requests, plus how to check usage (16 minutes, Korean; summarized from the description and chapters).",
+      "channel": "시민개발자 구씨",
+      "publishedAt": "2026-12-12T03:00:26Z",
+      "addedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "vid-ocdk-owainlewis-antigravity-course",
+      "youtubeId": "ocDKAY0W8fw",
+      "category": "lecture",
+      "title": "세상에서 가장 좋은 구글 안티그래비티 강의 (5단계 완전 정복)",
+      "titleEn": "The Best Google Antigravity Course In The World",
+      "descKo": "설정·모델·플러그인과 스킬 번들, /plan·/grill-me 앱 기획, 브라우저 QA, 적대적 /swarm 계획 리뷰와 파이썬 /run-workflow, 원격 에이전트까지 5단계로 따라 하는 안티그래비티 강의 (40분, 영어, 설명란·챕터 기준).",
+      "descEn": "A five-step Google Antigravity course: setup, models, plugins and a skill bundle, planning with /plan and /grill-me, browser QA, an adversarial /swarm plan review with a Python /run-workflow, and remote agents (40 minutes; summarized from the description and chapters).",
+      "channel": "Owain Lewis - 100x Engineering",
+      "publishedAt": "2026-12-11T15:33:16Z",
+      "addedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "vid-wtca-makerevan-ai-assistant-apps-ko",
+      "youtubeId": "wTcAVmrbQFg",
+      "category": "usecase",
+      "title": "AI 비서 앱 뭐 깔지 고민하신 분, 클로드 듀엣·메타 뮤즈·피클 최종 정리",
+      "titleEn": "Which AI Assistant App to Install? Claude Duet, Meta Muse and Pickle Compared",
+      "descKo": "이번 주 한국에 들어온 클로드 듀엣·메타 뮤즈와 피클을 구조·연결, 가격·사용량, 안전장치, 아직 위험한 부분으로 비교하고 사람별 추천까지 정리 (12분, 설명란·챕터 기준, 가격은 12월 11일 기준).",
+      "descEn": "Compares Claude Duet, Meta Muse and Pickle, which all reached Korea this week, on structure and connections, price and usage, safeguards and remaining risks, with a pick for each kind of user (12 minutes, Korean; summarized from the description and chapters; prices as of December 11).",
+      "channel": "메이커 에반 | Maker Evan",
+      "publishedAt": "2026-12-11T03:00:01Z",
+      "addedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "vid-qivl-aisaeopilji-fivetran-context-ko",
+      "youtubeId": "QIvLoo8ZeuE",
+      "category": "usecase",
+      "title": "AI 에이전트, 대시보드는 죽었다… 데이터 회사 CEO가 AI에게 쥐여 주라는 3가지",
+      "titleEn": "AI Agents: The Dashboard Is Dead... The 3 Things a Data-Company CEO Says to Hand Your AI",
+      "descKo": "Fivetran CEO 조지 프레이저의 AI Engineer 발표를 풀어, 정리된 데이터·앱마다 꽂지 않은 창고 한 곳·창고 안 설명서 한 장으로 사내 AI 분석가를 만드는 방법과 Ramp·DoorDash 사례 (12분, 설명란·챕터 기준, 발표자 자사 제품 소개 포함).",
+      "descEn": "Unpacks Fivetran CEO George Fraser's AI Engineer talk: build an in-house AI analyst from cleaned-up data, one warehouse instead of per-app connections and one explainer doc inside it, with Ramp and DoorDash examples (12 minutes, Korean; summarized from the description and chapters; the speaker's own product is featured).",
+      "channel": "AI 사업일지",
+      "publishedAt": "2026-12-10T01:30:18Z",
+      "addedAt": "2026-12-12T23:10:43Z"
+    },
+    {
+      "id": "vid-fimf-honjabs-claude-code-stop-doing-ko",
+      "youtubeId": "fImF-NlnGt4",
+      "category": "tip",
+      "title": "완전히 달라진 클로드 코드, 이제 이렇게 쓰지 마세요 (11월 공식문서와 직접 써본 최신 노하우)",
+      "titleEn": "Claude Code Has Changed Completely: Stop Using It Like This (November Official Docs and Hands-On Know-How)",
+      "descKo": "공식 문서의 '더 이상 하지 않아도 되는 것' 표를 동네 빵집 주문표로 36번 돌려 검증: IMPORTANT·대문자 강조, '끝까지 해' 재촉, think hard, 서브에이전트 강제를 버리고 /doctor prompt-audit로 점검 (9분, 설명란·챕터 기준, 무료 스킬 안내 포함).",
+      "descEn": "Tests the 'things you no longer need to do' table in Anthropic's docs on a bakery-order task over 36 runs: drop IMPORTANT and caps emphasis, 'keep going' nudges, think hard and forced subagents, then check with /doctor prompt-audit (9 minutes, Korean; summarized from the description and chapters; promotes a free skill).",
+      "channel": "혼잡스",
+      "publishedAt": "2026-12-09T10:45:34Z",
+      "addedAt": "2026-12-12T23:10:43Z"
+    },
     {
       "id": "vid-tnup-colemedin-second-brain",
       "youtubeId": "TNUPV_hMCo0",
@@ -74,42 +134,6 @@
       "addedAt": "2026-12-10T23:17:01Z"
     },
     {
-      "id": "vid-ivql-greenkokki-ai-drama-skill-ko",
-      "youtubeId": "iVqllSHuSog",
-      "category": "usecase",
-      "title": "작정하고 만든 AI 숏드라마 제작 클로드 스킬, 무료 배포합니다",
-      "titleEn": "A Claude Skill Built to Make AI Short Dramas, Released Free",
-      "descKo": "소재 발굴·스토리 기획·대본·캐릭터·영상 제작·모션그래픽을 하나의 클로드 스킬에 담아, 스킬 설치와 힉스필드 연동부터 이야기 후보 고르기, 캐릭터 시트, 장소·소품, 영상 만들기까지 따라 하기 (13분, 설명란·챕터 기준, 힉스필드 지원 영상).",
-      "descEn": "One Claude skill covering topic discovery, story planning, scripting, characters, video production and motion graphics, followed from installing the skill and linking Higgsfield through picking story candidates, character sheets, locations and props to the final video (13 minutes, Korean; summarized from the description and chapters; paid by Higgsfield).",
-      "channel": "Greenkokki AI",
-      "publishedAt": "2026-12-09T00:44:39Z",
-      "addedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "vid-0dgm-woowa-orchestration-langgraph-ko",
-      "youtubeId": "0dGMMowYbWc",
-      "category": "usecase",
-      "title": "[10분 테코톡] 동키의 세션이 바뀌어도 개발 작업을 이어가는 AI 오케스트레이션",
-      "titleEn": "[10-Minute TecoTalk] Donkey's AI Orchestration That Keeps Development Going When the Session Changes",
-      "descKo": "오케스트레이션을 작업 실행과 정보 흐름의 조율로 정의하고, AI가 AI를 조율하는 경우와 코드가 AI를 조율하는 경우를 비교하며, 상태 없는 PR 리뷰 봇의 재시도·사람 승인 문제를 LangGraph 노드·엣지·상태·체크포인트·인터럽트로 풀어 보는 설계 (8분, 자막 기준).",
-      "descEn": "Defines orchestration as coordinating execution and information flow, compares AI orchestrating AI with code orchestrating AI, and walks through a proposed LangGraph design (nodes, edges, state, checkpoints, interrupts) for a stateless PR-review bot's retry and human-approval problems (8 minutes, Korean; summarized from the video captions).",
-      "channel": "우아한테크",
-      "publishedAt": "2026-12-09T09:00:28Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "vid-wp5l-jungbubujang-antigravity-sheets-ko",
-      "youtubeId": "WP5l2V0ySUA",
-      "category": "usecase",
-      "title": "안티그래비티 X 구글 시트: 자료 취합부터 한글 파일 일괄 생성까지 한 번에 (실습파일 제공)",
-      "titleEn": "Antigravity x Google Sheets: From Collecting Data to Batch-Generating HWP (Hancom Hangul) Files (Practice File Included)",
-      "descKo": "안티그래비티에 구글 시트·구글 드라이브 플러그인을 설치해 자료를 취합하고 취합한 내용을 한글 파일로 만드는 방법을 폴더 ID·시트 ID 확인법과 실습 파일로 따라 하기 (15분, 설명란·챕터 기준).",
-      "descEn": "Install the Google Sheets and Drive plugins in Antigravity, collect data into a sheet and turn it into HWP (Hancom Hangul) files, with how to find folder and sheet IDs and a practice file (15 minutes, Korean; summarized from the description and chapters).",
-      "channel": "우리학교 정보부장",
-      "publishedAt": "2026-12-09T06:55:53Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
       "id": "vid-ozc-aicheatcode-cloudflare-deploy-ko",
       "youtubeId": "OZc_wR5QS30",
       "category": "tip",
@@ -143,30 +167,6 @@
       "descEn": "Five orchestration patterns in one T3 Code screen - a lead AI delegating builds to other models, meta-prompting handoffs, cross-review by a different model, parallel non-overlapping work and a skill for repeat delegation - plus the downsides (13 minutes, Korean; summarized from the description and chapters).",
       "channel": "허드 AI",
       "publishedAt": "2026-12-08T14:51:11Z",
-      "addedAt": "2026-12-08T23:15:05Z"
-    },
-    {
-      "id": "vid-psxn-mindung-neon-context-habits-ko",
-      "youtubeId": "PSxNk7_A1uk",
-      "category": "tip",
-      "title": "딥마인드 엔지니어가 제미나이 4 네온 쓰며 버린 습관 5가지 | 클로드코드·코덱스도 똑같습니다",
-      "titleEn": "Five Habits a DeepMind Engineer Dropped While Using Gemini 4 Neon - Same for Claude Code and Codex",
-      "descKo": "필립 슈미트가 정리한 다섯 가지 작업 방식: 금지 규칙 대신 상위 원칙, 도구 설명은 한 곳에만, 스킬은 필요한 순간에만, 말 대신 화면으로, 압축 대신 인수인계 (9분, 설명란·챕터 기준).",
-      "descEn": "Philipp Schmid's five changes in how he works: high-level principles instead of prohibition rules, tool descriptions in one place, skills only when needed, screens instead of words and handoff instead of compaction (9 minutes, Korean; summarized from the description and chapters).",
-      "channel": "AI학과 민둥이 | 요즘 AI 사용법",
-      "publishedAt": "2026-12-08T01:34:50Z",
-      "addedAt": "2026-12-08T23:15:05Z"
-    },
-    {
-      "id": "vid-ycrs-archigent-codex-chatgpt-guide-ko",
-      "youtubeId": "ycRS_2rTuHY",
-      "category": "lecture",
-      "title": "챗GPT 유료면 코덱스 꼭 켜세요, 내 컴퓨터에 일 맡기는 법 30분 총정리",
-      "titleEn": "If You Pay for ChatGPT, Turn On Codex: A 30-Minute Guide to Delegating Work on Your Own Computer",
-      "descKo": "코덱스 설치와 권한 설정부터 파일 정리, 지점 엑셀 통합과 웹 페이지화, 예약 실행, 회의록 스킬, 컴퓨터 사용 장부 입력까지 열 가지 실습을 연습 폴더로 따라 하기 (29분, 설명란·챕터 기준).",
-      "descEn": "Ten hands-on tasks with a practice folder, from installing Codex and setting permissions to sorting files, merging branch spreadsheets into a web page, scheduled runs, a meeting-minutes skill and computer-use ledger entry (29 minutes, Korean; summarized from the description and chapters).",
-      "channel": "아키젠트 Archigent",
-      "publishedAt": "2026-12-07T09:00:05Z",
       "addedAt": "2026-12-08T23:15:05Z"
     },
     {
