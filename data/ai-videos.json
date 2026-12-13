@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-12T23:10:43Z",
+  "generatedAt": "2026-12-13T23:14:03Z",
   "videos": [
+    {
+      "id": "vid-5r1u-aitamgu-codex-calculator-ko",
+      "youtubeId": "5R1UcnW1I_s",
+      "category": "usecase",
+      "title": "코덱스 사용법, 내 업무용 계산기를 만들고 1,000가지로 검산해 봤습니다",
+      "titleEn": "How to Use Codex: I Built a Work Calculator and Checked It with 1,000 Combinations",
+      "descKo": "코덱스에 견적을 매번 다시 묻는 대신 입력칸이 있는 계산기 파일을 만들게 하고, 배송비 입력칸 추가·빈칸과 0원 구분·1,000가지 조합 자동 검산·복사해 쓸 세 문장까지 (9분, 설명란·챕터 기준, 가상 사례).",
+      "descEn": "Instead of re-asking Codex for a quote each time, have it build a calculator file with input boxes, then add a shipping-fee box, tell an empty box from a typed 0, auto-check 1,000 combinations and copy three prompt sentences (9 minutes, Korean; summarized from the description and chapters; fictional case).",
+      "channel": "AI 탐구생활",
+      "publishedAt": "2026-12-13T15:05:33Z",
+      "addedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "vid-ryyw-mindung-orca-paseo-t3code-ko",
+      "youtubeId": "_RYYWmEcwUw",
+      "category": "tip",
+      "title": "클로드 코드·코덱스 여러 개, 한 화면에서 돌리는 앱 3개 완벽 비교",
+      "titleEn": "Running Several Claude Code and Codex Agents on One Screen: 3 Apps Compared",
+      "descKo": "터미널 창을 여러 개 띄워 클로드 코드·코덱스를 돌리는 대신 오르카·파세오·T3 Code 세 가지 무료 오픈소스 앱을 직접 써 보고 개발·원격 위임·채팅 화면 기준으로 나에게 맞는 도구 고르기 (8분, 설명란·챕터 기준).",
+      "descEn": "Instead of juggling terminal windows for Claude Code and Codex, tries the free open-source apps Orca, Paseo and T3 Code and picks one by use case: development and automation bots, remote delegation through a daemon, or a clean chat view (8 minutes, Korean; summarized from the description and chapters).",
+      "channel": "MINDUNG",
+      "publishedAt": "2026-12-13T03:04:48Z",
+      "addedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "vid-bx8q-baekdev-codex-vs-claude-code-ko",
+      "youtubeId": "BX8qy5Wi-zY",
+      "category": "tip",
+      "title": "코덱스 vs 클로드 코드, 뭘 써야 할까? 공개 실험 10개로 비교했습니다",
+      "titleEn": "Codex vs Claude Code: Which Should You Use? Compared Using 10 Public Experiments",
+      "descKo": "남들이 공개한 실험 10개(리더보드 2곳, 개발자 실험 8개)만 모아 큰 시험·버그 찾기·새로 만들기·비용·20달러 요금제 5라운드로 코덱스와 클로드 코드를 채점하고 가져갈 것 세 가지 (6분, 설명란·챕터 기준, 수치는 각 실험 공개자 기준).",
+      "descEn": "Scores Codex and Claude Code in five rounds - big test, bug finding, building new, cost and the $20 plan - using only numbers from 10 public experiments (2 leaderboards, 8 developer experiments), plus three takeaways (6 minutes, Korean; summarized from the description and chapters; all figures as measured by each experiment's publisher).",
+      "channel": "백개발의 AI 활용",
+      "publishedAt": "2026-12-12T12:00:04Z",
+      "addedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "vid-jwrt-naeilja-skills-top10-ko",
+      "youtubeId": "jWrt3ndN8zI",
+      "category": "tip",
+      "title": "클로드 코드 스킬 1위, 480만 번 깔린 이것 | AI 코딩 스킬 설치 TOP 10",
+      "titleEn": "The No. 1 Claude Code Skill, Installed 4.8 Million Times | Top 10 AI Coding Skills by Installs",
+      "descKo": "Vercel의 skills.sh 전체 설치 수(12월 12일 기준)로 뽑은 스킬 TOP 10(1위 find-skills, 2위 Agent Browser, 3위 HyperFrames, 4위 grill-me)과 별은 적은데 설치 수만 큰 스킬 분석, 스킬 고르는 법 (6분, 설명란·챕터 기준).",
+      "descEn": "A top 10 of the most-installed skills by skills.sh all-time installs as of December 12 (1 find-skills, 2 Agent Browser, 3 HyperFrames, 4 grill-me), an analysis of skills with few stars but huge install counts, and how to choose skills (6 minutes, Korean; summarized from the description and chapters).",
+      "channel": "내일자 AI",
+      "publishedAt": "2026-12-12T02:56:32Z",
+      "addedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "vid-vcro-kimjibaek-agent-skills-ko",
+      "youtubeId": "VCrOhlbkrBs",
+      "category": "lecture",
+      "title": "AI 에이전트의 핵심은 '스킬'입니다. 개념부터 만드는 방법까지",
+      "titleEn": "The Core of an AI Agent Is the Skill: From the Concept to Building One",
+      "descKo": "스킬은 매일 하는 일의 단축키라는 개념, 검토표부터 받고 만드는 순서, 스킬이 129개가 되면 생기는 일, 메모리는 수첩이고 스킬은 인수인계라는 구분을 직원 대상 AI 교육 실제 화면으로 (11분, 설명란·챕터 기준).",
+      "descEn": "From an in-house AI training session: a skill as a shortcut for work you do every day, building one by getting a review checklist first, what happens at 129 skills, and memory as a notebook versus skills as a handover (11 minutes, Korean; summarized from the description and chapters).",
+      "channel": "외부강사 김지백 (모두의 AI 교육)",
+      "publishedAt": "2026-12-11T11:29:05Z",
+      "addedAt": "2026-12-13T23:14:03Z"
+    },
     {
       "id": "vid-db2w-citizendev9c-claude-code-gemini-agy-ko",
       "youtubeId": "db2w_hnDKTo",
@@ -35,18 +95,6 @@
       "descEn": "Compares Claude Duet, Meta Muse and Pickle, which all reached Korea this week, on structure and connections, price and usage, safeguards and remaining risks, with a pick for each kind of user (12 minutes, Korean; summarized from the description and chapters; prices as of December 11).",
       "channel": "메이커 에반 | Maker Evan",
       "publishedAt": "2026-12-11T03:00:01Z",
-      "addedAt": "2026-12-12T23:10:43Z"
-    },
-    {
-      "id": "vid-qivl-aisaeopilji-fivetran-context-ko",
-      "youtubeId": "QIvLoo8ZeuE",
-      "category": "usecase",
-      "title": "AI 에이전트, 대시보드는 죽었다… 데이터 회사 CEO가 AI에게 쥐여 주라는 3가지",
-      "titleEn": "AI Agents: The Dashboard Is Dead... The 3 Things a Data-Company CEO Says to Hand Your AI",
-      "descKo": "Fivetran CEO 조지 프레이저의 AI Engineer 발표를 풀어, 정리된 데이터·앱마다 꽂지 않은 창고 한 곳·창고 안 설명서 한 장으로 사내 AI 분석가를 만드는 방법과 Ramp·DoorDash 사례 (12분, 설명란·챕터 기준, 발표자 자사 제품 소개 포함).",
-      "descEn": "Unpacks Fivetran CEO George Fraser's AI Engineer talk: build an in-house AI analyst from cleaned-up data, one warehouse instead of per-app connections and one explainer doc inside it, with Ramp and DoorDash examples (12 minutes, Korean; summarized from the description and chapters; the speaker's own product is featured).",
-      "channel": "AI 사업일지",
-      "publishedAt": "2026-12-10T01:30:18Z",
       "addedAt": "2026-12-12T23:10:43Z"
     },
     {
@@ -132,54 +180,6 @@
       "channel": "Luke Barousse",
       "publishedAt": "2026-12-09T13:00:08Z",
       "addedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "vid-ozc-aicheatcode-cloudflare-deploy-ko",
-      "youtubeId": "OZc_wR5QS30",
-      "category": "tip",
-      "title": "GPT·클로드 코드로 앱 만들고 어디에 배포하지? Cloudflare 올인원 완벽 비교 (+에러 방지 프롬프트)",
-      "titleEn": "You Built an App with GPT or Claude Code, Where to Deploy? A Full Cloudflare All-in-One Comparison (+ Error-Prevention Prompt)",
-      "descKo": "Vercel·Supabase·Netlify·Railway 무료 플랜의 제약과 Cloudflare Workers+D1+R2 구성을 비교하고, V8 Isolate 호환 같은 단점 4가지와 배포 에러를 줄이는 복붙용 첫 줄 프롬프트 (10분, 설명란·챕터 기준).",
-      "descEn": "Compares free-plan limits on Vercel, Supabase, Netlify and Railway with a Cloudflare Workers, D1 and R2 setup, then covers four downsides such as V8 Isolate compatibility and a copy-paste first-line prompt that reduces deploy errors (10 minutes, Korean; summarized from the description and chapters).",
-      "channel": "AI 치트코드 | AI Cheat Code",
-      "publishedAt": "2026-12-08T06:15:46Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "vid-yrtb-buzdugan-claude-code-debug-tricks",
-      "youtubeId": "yRTBtEt1ul0",
-      "category": "tip",
-      "title": "Claude Code를 오히려 망치는 인기 요령 4가지 (디버깅 요령 360번 채점)",
-      "titleEn": "4 Claude Code tricks that secretly make it worse",
-      "descKo": "Claude Code(Haiku 4.5)에 디버깅 요령 10가지를 각 18번씩 360번 채점: git bisect 16/18 대 5/18, 코드만 되돌리고 대화 유지 11/13 대 7/14, 버그부터 설명하기는 4/18 대 10/18로 악화 (9분, 영어, 설명란·챕터 기준, 후원 포함).",
-      "descEn": "Tests 10 debugging tricks on Claude Code with Haiku 4.5, 18 runs per side over 360 graded runs: git bisect 16 of 18 versus 5, keeping the chat after a code rewind 11 of 13 versus 7 of 14, and explaining the bug first worse at 4 of 18 versus 10 (9 minutes; summarized from the description and chapters; includes a sponsor spot).",
-      "channel": "Sebastian Buzdugan",
-      "publishedAt": "2026-12-08T18:10:20Z",
-      "addedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "vid-diow-hurd-multi-model-orchestration-ko",
-      "youtubeId": "DIOWx683NdU",
-      "category": "usecase",
-      "title": "클로드·코덱스·제미나이 한 팀으로 굴리는 법 — 실전 5가지 (프롬프트·스킬 공개)",
-      "titleEn": "Running Claude, Codex and Gemini as One Team: 5 Practical Orchestration Patterns (Prompts and Skill Included)",
-      "descKo": "T3 Code 한 화면에서 지휘 AI가 다른 모델에 구현 맡기기, 메타 프롬프팅 핸드오프, 만든 AI와 검수 AI 교차 리뷰, 겹치지 않는 작업 병렬 처리, 위임을 스킬로 자동화하는 5가지 방식과 단점 (13분, 설명란·챕터 기준).",
-      "descEn": "Five orchestration patterns in one T3 Code screen - a lead AI delegating builds to other models, meta-prompting handoffs, cross-review by a different model, parallel non-overlapping work and a skill for repeat delegation - plus the downsides (13 minutes, Korean; summarized from the description and chapters).",
-      "channel": "허드 AI",
-      "publishedAt": "2026-12-08T14:51:11Z",
-      "addedAt": "2026-12-08T23:15:05Z"
-    },
-    {
-      "id": "vid-ao9i-mildcode-agent-9-concepts-ko",
-      "youtubeId": "AO9IMY-7d5k",
-      "category": "lecture",
-      "title": "클로드 쓰는데 아직 AI 에이전트 제대로 모르신다면 — 에이전트 필수 개념 9가지 (2027년 최신판)",
-      "titleEn": "If You Use Claude but Still Don't Really Get AI Agents: 9 Essential Agent Concepts (2027 Edition)",
-      "descKo": "에이전트 루프·하네스, CLAUDE.md와 훅의 차이, 컨텍스트 엔지니어링, 플랜 모드, 신뢰성과 Stop 훅 검증, 힐 클라이밍, 휴먼 온 더 루프, 자동화 편향까지 에이전트 필수 개념 9가지 (13분, 설명란·챕터 기준).",
-      "descEn": "Nine essential agent concepts: the agent loop and harness, CLAUDE.md versus hooks, context engineering, plan mode, reliability and Stop-hook verification, hill climbing, human-on-the-loop and automation bias (13 minutes, Korean; summarized from the description and chapters).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-12-07T16:08:53Z",
-      "addedAt": "2026-12-07T23:13:00Z"
     }
   ]
 }

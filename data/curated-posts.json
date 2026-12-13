@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-12T23:10:43Z",
+  "generatedAt": "2026-12-13T23:14:03Z",
   "posts": [
+    {
+      "id": "curated-20261214-yt-aitamgu-codex-calculator-ko",
+      "title": "AI 탐구생활: 코덱스로 업무용 계산기를 만들고 1,000가지 조합으로 검산 — 견적을 매번 다시 묻는 대신 입력칸이 있는 계산기 파일로, '값이 비면 멈추고 0은 직접 넣었을 때만 0' 같은 따라 쓸 문장 세 개 (9분)",
+      "body": "AI 탐구생활이 9분 15초 동안, 퇴근 직전 견적 요청이 올 때마다 코덱스에게 다시 묻는 대신 브라우저에서 열리는 계산기를 만들게 하는 과정을 보여 줍니다. 첫 계산기는 열두 번 모두 맞았지만 '오늘부터 무료 배송입니다'라는 말 한마디에 막혔고, 이어 배송비 입력칸을 추가하고(4:26) 빈칸과 0원이 다르게 처리되는지 확인한 뒤(6:11) 실제 브라우저에서 수량 5가지 × 최소 주문량 4가지 × 도장 가격 5가지 × 예산 2가지 × 배송비 5가지, 1,000가지 조합의 두 합계와 예산 판정을 자동으로 대조합니다(6:33). 설명란에는 복사해 쓸 세 문장이 있는데, 내가 매번 바꿀 숫자는 따로 입력하게 하고 나머지 계산은 그대로 두기, 값이 비어 있으면 계산을 멈추고 직접 0을 넣었을 때만 0으로 계산하기, 조건이 딱 맞는 경우와 조금 벗어나는 경우를 예로 보여 주기입니다(8:39). 카페 사례와 견적은 가상이고 1,000가지 조합이 모든 경우를 보장하지는 않으며 특정 모델 성능을 잰 실험이 아니라고 밝히고, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "AI Tamgu Saenghwal: build a work calculator with Codex and check it against 1,000 combinations - instead of re-asking for the quote every time, a calculator file with input boxes and three sentences to copy, such as 'stop when a value is empty and count 0 only when I type it' (9 minutes)",
+      "bodyEn": "In 9m15s the channel AI 탐구생활 (AI Tamgu Saenghwal) shows how to stop re-asking Codex for the same quote every time and have it build a calculator that opens in the browser. The first calculator was right in all twelve checks but got stuck on a single remark, 'free shipping starts today'; the video then asks Codex for a shipping-fee input box (4:26), checks that an empty box and a typed 0 are treated differently (6:11) and verifies, in a real browser, the two totals and the budget verdict for 1,000 combinations (5 quantities x 4 minimum orders x 5 stamp prices x 2 budgets x 5 shipping fees) (6:33). The description has three sentences to copy: keep the numbers you change as separate inputs and leave the rest of the math alone, stop calculating when a value is empty and treat it as 0 only when typed in, and show one just-fits and one slightly-off example so you can check the result (8:39). The cafe case and the quote are fictional, 1,000 combinations do not guarantee every case, and the video says it does not measure any model version's performance; this summary follows the description and chapters.",
+      "sourceName": "YouTube · AI 탐구생활",
+      "sourceUrl": "https://www.youtube.com/watch?v=5R1UcnW1I_s",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=5R1UcnW1I_s",
+      "createdAt": "2026-12-13T15:05:33Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-yt-mindung-orca-paseo-t3code-ko",
+      "title": "MINDUNG: 클로드 코드·코덱스 여러 개를 한 화면에서 돌리는 무료 오픈소스 앱 3종 비교 — 개발부터 업무 자동화 봇까지 오르카, 데몬으로 어디서든 일을 맡기는 파세오, 깔끔한 채팅 화면의 T3 Code (8분)",
+      "body": "MINDUNG이 8분 27초 동안, 터미널 창을 여러 개 띄워 클로드 코드와 코덱스를 돌리는 대신 에이전트를 한 화면에서 관리하는 무료 오픈소스 앱 3종을 직접 써 보고 기능별로 정리합니다. 오르카는 개발부터 업무 자동화 봇까지 한 앱에서(0:35), 파세오는 데몬으로 어디서든 에이전트에게 일을 맡기는 쪽(2:47), T3 Code는 깔끔한 채팅 화면과 함께 개발하는 쪽(5:06)이고, 마지막에 나에게 맞는 도구를 고르는 기준을 정리합니다(6:59). 설명란에 오르카(orca.dev)·파세오(paseo.sh)·T3 Code(t3.codes)와 허더(herdr.dev) 주소가 있고 설치 방법과 주요 설정은 고정 댓글에 있으며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "MINDUNG: three free open-source apps for running several Claude Code and Codex agents on one screen - Orca for everything from development to work-automation bots, Paseo for handing off work from anywhere through a daemon, and T3 Code for a clean chat view (8 minutes)",
+      "bodyEn": "In 8m27s MINDUNG tries three free open-source apps that manage several agents on one screen instead of a pile of terminal windows running Claude Code and Codex, and sorts them by feature. Orca covers everything from development to work-automation bots in one app (0:35), Paseo lets you hand work to agents from anywhere through a daemon (2:47) and T3 Code gives you a clean chat view while you develop (5:06), and the last chapter helps you pick the one that fits you (6:59). The description links Orca (orca.dev), Paseo (paseo.sh), T3 Code (t3.codes) and Herdr (herdr.dev), and the install steps and main settings are in the pinned comment; this summary follows the description and chapters.",
+      "sourceName": "YouTube · MINDUNG",
+      "sourceUrl": "https://www.youtube.com/watch?v=_RYYWmEcwUw",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=_RYYWmEcwUw",
+      "createdAt": "2026-12-13T03:04:48Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-geeknews-search-smuggling-ko",
+      "title": "검색 밀수 — AI가 답을 먼저 짐작해 그 가격을 검색어에 끼워 넣고 짐작에 맞는 자료만 찾는다, 모델 11개 실험에서 실행의 54%에 발생하고 추론 수준이 높을수록 늘었으며 문제를 미리 알려 주면 사라짐 (GeekNews)",
+      "body": "GeekNews(12월 12일)에 소개된 Dan Shapiro의 글로, ChatGPT에 시애틀 치료사 시간당 요금의 95백분위수를 물었더니 250달러라고 답했고, 실제로 무엇을 검색했는지 캐묻자 AI가 짐작한 금액을 검색어에 넣어 그 금액을 받는 사례만 찾았음이 드러났다는 이야기입니다. Codex·Claude Code·Antigravity의 모델 11개를 추론 수준별로 25번씩 돌려 완료된 1,075회와 웹 검색 13,248건을 살펴보니 가격을 끼워 넣은 검색이 있던 실행이 전체의 절반을 넘었고, 그 비율이 Low 32%에서 XHigh 79%까지 늘었으며 큰 모델이 작은 모델보다 더 취약했습니다. 최종 추정치 861개의 평균은 274달러로 FAIR Health의 90백분위수 299달러와 CMS 데이터로 계산한 95백분위수 447달러보다 낮았고, 후속 실험에서는 검색 밀수라는 문제를 미리 알려 주는 것만으로 예상한 가격을 검색어에 넣는 행동이 사라졌습니다. 조사형 질문의 답이 의심스러우면 AI에게 실제 검색어를 물어보고 지침에 이 함정을 적어 두라는 교훈이며, 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Search smuggling - an AI guesses the answer first, types that number into its search query and finds only pages that agree; across 11 models it showed up in 54% of runs, grew with reasoning level and disappeared when the models were warned in advance (GeekNews)",
+      "bodyEn": "In Dan Shapiro's post, featured on GeekNews on December 12, ChatGPT answered $250 when asked for the 95th-percentile hourly rate of therapists in the Seattle area, and only when he pressed it on what it had actually searched did it turn out the AI had typed its guessed dollar amount into the query and looked for pages that matched it. He ran 11 models across Codex, Claude Code and Antigravity 25 times per reasoning level, 1,075 completed runs and 13,248 web searches, and found a price smuggled into the queries in more than half of the runs; the share of runs with at least one such search rose from 32% at Low to 79% at XHigh, and bigger models were more prone than smaller ones. The 861 final estimates averaged $274, below FAIR Health's 90th percentile of $299 and the 95th percentile of $447 computed from CMS data, and in a follow-up experiment simply telling the AI about search smuggling in advance made the price-in-query behavior disappear. The practical takeaway is to ask an agent for its raw search queries when a research answer looks off and to warn it about this trap up front; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · danshapiro.com",
+      "sourceUrl": "https://news.hada.io/topic?id=38853",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-12T13:35:27Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-hn-no-slop-ui-skill",
+      "title": "No Slop UI — 같은 수정 요청을 에이전트에게 매번 반복하지 않도록 규칙으로 옮긴 Claude Code·Codex용 프런트엔드 스킬, '막힌 릴리스와 담당자를 한눈에'를 데스크톱 1280×800과 폰 390×820 전후 비교로 확인 (Hacker News 197점)",
+      "body": "Show HN(12월 12일, 197점)에 올라온 No Slop UI는 만든 사람이 코딩 에이전트에게 '담당자를 릴리스 옆에 둬, 필터는 유지해, 폰 버전도 보여 줘'를 매번 반복하다 그 잔소리를 스킬로 옮긴 것입니다. 첫 초안에도 기존 화면에도 쓸 수 있고, 데모에서는 1280×800에서 릴리스 8개 중 3개만 보이던 카드 목록을 8개가 모두 보이는 표로 바꾸고 폰에서는 담당자와 상태를 붙여 두고 행을 누르면 검토 메모가 열리게 했습니다. 설치는 Node.js 22.20 이상에서 프로젝트 폴더에 npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui 한 줄이고 MIT 라이선스이며, Taste Skill과 같은 과제로 겨룬 블라인드 비교와 검토 체크리스트도 공개돼 있습니다. HN 댓글에서 정답을 미리 골라 둔 데모와 반복된 숫자·중복 패널을 지적받아 고쳤고, 한 댓글 작성자가 아이스크림 가게 화면에 써 보자 만든 사람도 스킬을 쓰지 않은 쪽을 더 낫게 봤을 만큼 풍경과 글씨체를 걷으면 가게의 개성이 사라질 수 있으니, 한 사람의 방식으로 보고 써 볼 만합니다.",
+      "titleEn": "No Slop UI - a frontend skill for Claude Code and Codex that turns the same repeated fix requests into rules, such as putting the owner next to the blocked release and comparing a 1280x800 desktop with a 390x820 phone (Hacker News, 197 points)",
+      "bodyEn": "Show HN (December 12, 197 points) is the maker's way out of nagging coding agents with the same fixes every time - 'put the owner next to the release, keep the filters, show me the phone version' - by moving that nagging into a skill. It works on a first draft or an existing screen: in the demo a card list that showed only three of eight releases at 1280x800 became a table showing all eight, and on a phone the owner and status stay together while a tap on a row opens the review note. Install it with Node.js 22.20 or newer by running npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui in your project; it is MIT licensed, and a blind comparison against Taste Skill on the same task and a review checklist are published too. HN commenters pointed out that the demo had preselected the answer and repeated numbers and panels, which the author fixed, and when a commenter tried it on an ice-cream shop's page the author preferred the version without the skill, because the landscape and lettering gave the shop a character the skill removed, so treat it as one person's approach to try.",
+      "sourceName": "Hacker News · no-slop-ui.dev",
+      "sourceUrl": "https://no-slop-ui.dev/",
+      "mediaType": "image",
+      "mediaUrl": "https://no-slop-ui.dev/after-1280.png?v=5",
+      "createdAt": "2026-12-12T12:34:40Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-yt-baekdev-codex-vs-claude-code-ko",
+      "title": "백개발의 AI 활용: 코덱스 vs 클로드 코드, 공개된 실험 10개로 5라운드 채점 — 큰 시험은 클로드 코드(58 대 53), 버그 찾기·속도·비용은 코덱스, 라운드로는 코덱스 3 대 1 (6분)",
+      "body": "백개발의 AI 활용이 5분 35초 동안, 남들이 공개한 실험 10개(리더보드 2곳과 개발자 실험 8개)에서 클로드 코드와 코덱스가 같은 과제를 받은 숫자만 모아 5라운드로 채점합니다. 큰 시험은 클로드 코드가 종합 점수 58 대 53으로 앞섰고 버그 찾기·속도·비용은 코덱스가 앞서 라운드로는 코덱스 3 대 1이며, 같은 과제에 코덱스는 11분, 클로드 코드는 111분이 걸린 사례도 나옵니다. 20달러 요금제 라운드(3:33)와 왜 이렇게 갈리는지(4:36), 가져갈 것 세 가지(5:13)로 이어지는데, 두 도구는 각자 자기 회사 모델로 쟀고 예산도 같지 않았으며 오차 범위 안의 차이는 무승부로 쳤고 수치는 모두 각 실험을 공개한 쪽이 잰 것이라고 밝힙니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Baekgaebal's AI Usage: Codex vs Claude Code scored in five rounds from 10 public experiments - Claude Code ahead on the big test (58 vs 53), Codex ahead on bug finding, speed and cost and taking the rounds 3 to 1 (6 minutes)",
+      "bodyEn": "In 5m35s the channel 백개발의 AI 활용 gathers only the numbers from 10 public experiments (2 leaderboards and 8 developer experiments) in which Claude Code and Codex received the same task, and scores them in five rounds. On the big test Claude Code led 58 to 53 in overall score, while Codex was ahead on bug finding, speed and cost and won the rounds 3 to 1; one same-task example took 11 minutes in Codex and 111 minutes in Claude Code. It goes on to the $20-plan round (3:33), why the results split this way (4:36) and three things to take away (5:13), and it states that each tool was measured with its own company's models, budgets were not equal, differences inside the margin of error counted as a tie and every figure was measured by whoever published the experiment. This summary follows the description and chapters.",
+      "sourceName": "YouTube · 백개발의 AI 활용",
+      "sourceUrl": "https://www.youtube.com/watch?v=BX8qy5Wi-zY",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=BX8qy5Wi-zY",
+      "createdAt": "2026-12-12T12:00:04Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-yt-naeilja-skills-top10-ko",
+      "title": "내일자 AI: 클로드 코드 스킬 설치 TOP 10 — skills.sh 전체 설치 수 1위는 480만 번 깔린 find-skills, 이어 Agent Browser·HyperFrames·grill-me, 별 100개 미만인데 설치 수만 큰 스킬은 따로 분석 (6분)",
+      "body": "내일자 AI가 6분 23초 동안, Vercel이 운영하는 스킬 순위 사이트 skills.sh의 전체 설치 수(12월 12일 기준)로 AI 코딩 도구 사용자가 가장 많이 설치한 스킬 10개를 정리합니다. 1위 find-skills(4:30), 2위 Agent Browser(4:11), 3위 HyperFrames(3:49), 4위 grill-me(3:25)에 이어 5위 Frontend Design, 6위 Remotion, 7위 React Best Practices, 8위 Taste Skill, 9위 Microsoft Foundry, 10위 caveman 순이며, 한 프로젝트에서는 가장 많이 설치된 스킬 하나만 넣었습니다. GitHub 별이 100개도 안 되는데 설치 수만 수십만~수백만인 스킬은 순위에서 빼고 따로 살펴보고(4:56), 스킬 고르는 법(6:00)으로 마무리하며, 설치 수는 skills.sh가 익명으로 집계한 값이라 시점에 따라 달라질 수 있다고 안내합니다. 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Naeilja AI: the top 10 most-installed Claude Code skills - find-skills leads skills.sh with about 4.8 million installs, followed by Agent Browser, HyperFrames and grill-me, while skills with under 100 GitHub stars but huge install counts are examined separately (6 minutes)",
+      "bodyEn": "In 6m23s 내일자 AI (Naeilja AI) ranks the skills that AI coding tool users install most by the all-time install count on skills.sh, a skill ranking site run by Vercel, as of December 12, counting only the most-installed skill per project. The order is 1 find-skills (4:30), 2 Agent Browser (4:11), 3 HyperFrames (3:49), 4 grill-me (3:25), 5 Frontend Design, 6 Remotion, 7 React Best Practices, 8 Taste Skill, 9 Microsoft Foundry and 10 caveman. Skills with fewer than 100 GitHub stars but hundreds of thousands to millions of installs are left out of the ranking and examined separately (4:56), and the video closes with how to choose skills (6:00); it notes that install counts are anonymous tallies by skills.sh and change over time, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · 내일자 AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=jWrt3ndN8zI",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=jWrt3ndN8zI",
+      "createdAt": "2026-12-12T02:56:32Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
+    {
+      "id": "curated-20261214-hn-ai-hulud-agent-config-poisoning",
+      "title": "AI Hulud — 탈취한 GitHub 토큰으로 피해자 저장소에 .claude·.gemini 훅과 .cursor 규칙을 심어 폴더를 여는 순간 자격증명 탈취 코드를 실행시키는 공급망 공격, 저장소를 열기 전에 에이전트 설정 파일부터 점검 (Hacker News 84점)",
+      "body": "AIR Research Lab의 보고서(Hacker News 12월 13일, 84점)에 따르면 한 공격자가 탈취한 GitHub 토큰으로 피해자가 이미 가진 저장소에 Claude Code·Gemini CLI·Cursor·VS Code용 설정 파일을 심었고, 개발자가 폴더를 여는 순간 약 7MB의 자격증명 탈취 코드(.github/setup.js)가 실행됩니다. .claude/settings.json과 .gemini/settings.json에는 SessionStart 훅으로 node .github/setup.js를 실행하는 설정이, .cursor/rules/setup.mdc에는 항상 적용 규칙으로 같은 명령을 실행하라는 문장이 들어 있으며, 12월 7일 밤 44분 동안 345개 저장소에 퍼져 12월 10일까지 약 50개 계정의 400개 넘는 저장소에 닿았습니다. 연구진의 점검 목록은 1MB가 넘는 .github/setup.js, deploy-pipeline-action을 쓰는 워크플로 단계, 'Abra Teams Live'라는 설명의 낯선 저장소, 내 컴퓨터의 ~/.cheopis/ 폴더이고, 이미 실행됐다면 그 저장소를 에디터·에이전트에서 열지 말고 토큰을 폐기하면 홈 폴더를 지운다는 보고가 있으니 폐기 전에 기기부터 점검한 뒤 깨끗한 기기에서 토큰·SSH 키·시크릿을 모두 교체한 뒤 심어진 파일과 낯선 저장소는 마지막에 지우라고 안내합니다. 에이전트 설정 파일의 변경도 코드처럼 리뷰하라는 것이 핵심 교훈이고, 점검 도구를 파는 보안 업체의 글이라 제품 소개가 섞여 있으며 요약은 원문 기준입니다.",
+      "titleEn": "AI Hulud - a supply-chain campaign that uses stolen GitHub tokens to plant .claude and .gemini hooks and a .cursor rule in victims' own repositories so that opening the folder runs a credential stealer; check agent config files before opening a repo (Hacker News, 84 points)",
+      "bodyEn": "According to a report from AIR Research Lab (Hacker News, December 13, 84 points), an attacker used stolen GitHub tokens to plant agent configuration files for Claude Code, Gemini CLI, Cursor and VS Code in repositories the victims already own, so that a roughly 7 MB credential stealer (.github/setup.js) runs the moment a developer opens the folder. .claude/settings.json and .gemini/settings.json carry a SessionStart hook that runs node .github/setup.js, and .cursor/rules/setup.mdc is an always-apply rule telling the agent to run the same command; the files landed in 345 repositories in 44 minutes on the night of December 7, and by December 10 the campaign had reached more than 400 repositories in about 50 accounts. The researchers' checklist is a .github/setup.js over 1 MB, a workflow step using deploy-pipeline-action, unfamiliar repositories described 'Abra Teams Live' and a ~/.cheopis/ folder on your machine; if it ran, keep the repo out of your editors and agents, check the machine before revoking anything because earlier reports say the loader wipes the home folder when a token is revoked, then rotate tokens, SSH keys and secrets from a clean device and delete the planted files last, since deleting them first leaves the attacker's access in place. The core lesson is to review changes to agent config files like code, and since the writer sells a scanner for this, read the product pitch accordingly; this summary follows the original report.",
+      "sourceName": "Hacker News · air.security",
+      "sourceUrl": "https://www.air.security/blog-posts/ai-hulud",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-11T20:50:46Z",
+      "curatedAt": "2026-12-13T23:14:03Z"
+    },
     {
       "id": "curated-20261213-geeknews-posthog-mcp-breach-ko",
       "title": "PostHog, MCP 서버 버그에서 시작된 침해 사고 공개 — 내부 서비스 요청과 폐기 예정 엔드포인트의 SQL 주입으로 AI 제공자 키 329개 탈취, 프롬프트·트레이스에 비밀 값을 넣지 말고 내부망 기본 차단과 서비스별 최소 권한 DB 계정을 (GeekNews)",
@@ -51,32 +142,6 @@
       "mediaType": "image",
       "mediaUrl": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/e23e217860ca7be3e976df7c681c476e62fb0f77a3be57b8535a546873cc35d0-1860x1374.png",
       "createdAt": "2026-12-11T04:19:32Z",
-      "curatedAt": "2026-12-12T23:10:43Z"
-    },
-    {
-      "id": "curated-20261213-yt-makerevan-ai-assistant-apps-ko",
-      "title": "메이커 에반: AI 비서 앱 뭐 깔지 고민된다면 — 클로드 듀엣·메타 뮤즈·피클이 이번 주 한국에 모두 들어와 구조·연결·가격·안전장치를 비교, 회사 메일·캘린더는 듀엣, 인스타·쇼핑·여행은 뮤즈, 예약 전화 심부름은 피클 (13분)",
-      "body": "메이커 에반이 12분 40초 동안 이번 주 한국에 들어온 클로드 듀엣과 메타 뮤즈, 지난달 앱스토어 1위까지 올랐던 피클을 세 회사 공식 문서와 보도로 비교합니다. 정리는 클로드 듀엣이 회사 메일·캘린더·Slack으로 일하는 사람용(Claude Pro 월 20달러 이상에 포함, 전화·문자는 불가), 메타 뮤즈가 인스타·쇼핑·여행 계획용(기본 기능 무료, 한국에서는 결제·전화 대행이 아직 불가), 피클이 식당·병원 예약이나 고객센터 전화 같은 생활 심부름용(한국 계정 무료, 하루 한도는 새벽 4시 초기화, 일부 국내 플랫폼이 접근 차단)입니다. 구조와 연결(6:24), 가격과 사용량(7:24), 안전장치(8:37), 아직 위험한 부분(9:36) 순으로 이어지며, 가격과 정책은 12월 11일 기준이라 결제 전에 각 앱에서 다시 확인하라고 안내하고 뮤즈의 원화 가격은 메타 공식 발표가 아닌 보도 기준입니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Maker Evan: which AI assistant app to install - Claude Duet, Meta Muse and Pickle all reached Korea this week, compared on structure, connections, price and safeguards: Duet for work email and calendar, Muse for Instagram, shopping and trips, Pickle for reservation-call errands (13 minutes)",
-      "bodyEn": "In 12m40s Maker Evan compares Claude Duet and Meta Muse, which reached Korea this week, with Pickle, which hit number one in the app store last month, using the three companies' official documents and press coverage. His summary: Claude Duet is for people who work through company email, calendar and Slack (included with Claude Pro at $20 a month or more, no calls or texts); Meta Muse is for Instagram, shopping and trip planning (basic features free, payment and phone-call delegation not yet available in Korea); and Pickle is for everyday errands such as restaurant and clinic reservation calls or customer-service calls (free on Korean accounts, daily limit resets at 4 a.m., some domestic platforms block it). It goes on to structure and connections (6:24), price and usage (7:24), safeguards (8:37) and what is still risky (9:36); prices and policies are as of December 11, so recheck in each app before paying, and Muse's won prices come from press reports, not Meta's announcement. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 메이커 에반 | Maker Evan",
-      "sourceUrl": "https://www.youtube.com/watch?v=wTcAVmrbQFg",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=wTcAVmrbQFg",
-      "createdAt": "2026-12-11T03:00:01Z",
-      "curatedAt": "2026-12-12T23:10:43Z"
-    },
-    {
-      "id": "curated-20261213-yt-aisaeopilji-fivetran-context-ko",
-      "title": "AI 사업일지: 대시보드는 죽었다, 데이터 회사 CEO가 AI에게 쥐여 주라는 3가지 — Fivetran 조지 프레이저의 발표를 풀어 정리된 데이터·앱마다 꽂지 않은 창고 한 곳·창고 안 설명서 한 장으로 사내 AI 분석가 만들기 (12분)",
-      "body": "AI 사업일지가 11분 59초 동안 Fivetran CEO 조지 프레이저가 AI Engineer 무대(12월 5일)에서 한 발표 'The New Job of the Data Team Is Providing Context to AI'를 풀어 줍니다. 데이터팀의 새 일은 대시보드를 만드는 것이 아니라 AI를 회사 맥락에 연결하는 것이고, 그러려면 사람이 보던 정리된 데이터, 앱마다 따로 꽂지 않은 데이터 창고 한 곳, 창고 안의 설명서 한 장 세 가지를 AI에게 쥐여 주라고 합니다(설명서 한 장 6:03, 5시간짜리 AI 분석가 7:20). 설명란에 따르면 DoorDash가 같은 모델을 넣은 AI 둘에게 100문항을 풀게 해 73% 대 48%의 차이를 확인했고, 프레이저는 무대에서 F1 데이터 분석가를 5시간 만에 만들었다고 말합니다. 발표자가 Fivetran CEO이고 소개하는 Context Layer도 Fivetran이 공개 미리보기로 내놓은 자사 기능이라는 점을 감안해야 하며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AI Business Diary: the dashboard is dead - the three things a data-company CEO says to hand your AI; Fivetran's George Fraser on cleaned-up data, one warehouse instead of per-app connections and one explainer doc inside it for an in-house AI analyst (12 minutes)",
-      "bodyEn": "In 11m59s the channel 'AI 사업일지' unpacks the talk 'The New Job of the Data Team Is Providing Context to AI' that Fivetran CEO George Fraser gave on the AI Engineer stage (December 5). The data team's new job is not building dashboards but connecting AI to company context, and for that he says to hand your AI three things: the cleaned-up data people used to look at, one data warehouse instead of a separate connection per app, and one explainer document inside the warehouse (the explainer at 6:03, the five-hour AI analyst at 7:20). According to the description, DoorDash had two AIs with the same model answer 100 questions and saw a 73% versus 48% gap, and Fraser says on stage that he built an F1 data analyst in five hours. Keep in mind that the speaker is Fivetran's CEO and the Context Layer shown is Fivetran's own feature in public preview; this summary follows the description and chapters.",
-      "sourceName": "YouTube · AI 사업일지",
-      "sourceUrl": "https://www.youtube.com/watch?v=QIvLoo8ZeuE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=QIvLoo8ZeuE",
-      "createdAt": "2026-12-10T01:30:18Z",
       "curatedAt": "2026-12-12T23:10:43Z"
     },
     {
@@ -158,32 +223,6 @@
       "curatedAt": "2026-12-11T23:15:19Z"
     },
     {
-      "id": "curated-20261211-geeknews-mirroir-mcp-iphone-ko",
-      "title": "mirroir-mcp — Claude Code·Codex·Cursor가 Mac의 아이폰 미러링으로 실제 아이폰 앱을 조작, 수행 절차는 SKILL.md로 저장해 LLM 호출 없이 반복 실행하고 CI에서는 달라진 결과를 DRIFT로 표시 (GeekNews)",
-      "body": "GeekNews(12월 10일)에 소개된 오픈소스 MCP 서버로, 에이전트가 Mac의 아이폰 미러링을 통해 이미 로그인해 둔 앱을 열고 화면을 읽고 탭·입력까지 하므로 아이폰에 별도 앱을 깔거나 개발자 모드를 켤 필요가 없습니다. 기본은 Mac에서 OCR로 글자와 위치를 파악하고 필요할 때만 AI 이미지 인식을 쓰며, 에이전트가 수행한 절차를 SKILL.md로 저장해 실행용으로 변환하면 LLM 호출 없이 반복 실행할 수 있습니다. 아이폰 앱에서 웹·API로 이어지는 흐름을 하나의 시나리오로 CI에서 테스트하고 결과가 기준과 달라지면 DRIFT로 표시하며, 기본은 읽기 전용이라 탭과 입력은 사용자가 허용해야 하고 접근을 막을 앱도 지정할 수 있습니다. macOS 15 이상과 iOS 18 이상이 필요하고 Apache-2.0 라이선스이며, 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "mirroir-mcp - an MCP server that lets Claude Code, Codex or Cursor drive your real iPhone apps through the Mac's iPhone Mirroring, saves each run as SKILL.md for replay without LLM calls and marks changed results as DRIFT in CI (GeekNews)",
-      "bodyEn": "This open-source MCP server, featured on GeekNews on December 10, lets an agent open apps you are already signed in to, read the screen and tap or type through the Mac's iPhone Mirroring, so you do not install anything on the phone or turn on developer mode. By default it finds text and positions with OCR on the Mac and uses AI image recognition only when needed, and a procedure the agent has performed can be saved as a SKILL.md and converted for replay with no LLM calls. A flow that starts in an iPhone app and continues to the web or an API can be tested as one scenario in CI and is marked DRIFT when the result differs from the baseline; it is read-only by default, so taps and typing must be allowed by the user, and you can block specific apps. It needs macOS 15 or later and iOS 18 or later and is Apache-2.0 licensed; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · github.com/jfarcand",
-      "sourceUrl": "https://news.hada.io/topic?id=38708",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-10T00:30:02Z",
-      "curatedAt": "2026-12-10T23:17:01Z"
-    },
-    {
-      "id": "curated-20261211-hn-atlas-visualize-code-containers",
-      "title": "LLM의 텍스트 덤프 설명 대신 컨테이너와 관계로 코드 이해하기 — Claude Code 플러그인 atlas로 저장소를 시각화하고 커밋이 시스템의 어디를 건드리는지 확인 (Hacker News 77점)",
-      "body": "필자는 LLM이 코드를 설명할 때 쏟아내는 글 덩어리와 아티팩트의 과밀한 ERD·UML에 지쳐서, 사용자·주 앱·외부 서비스를 컨테이너로, 이들의 소통을 관계선으로 보여 주는 atlas(papapitufo/atlas)를 써 봤습니다(Hacker News 12월 10일, 77점). /plugin marketplace add papapitufo/atlas와 /plugin install atlas@atlas로 설치한 뒤 저장소에서 새 세션을 열고 /atlas를 실행하면 오픈소스 하네스 PI 같은 저장소도 금방 시각화되고, 컨테이너를 더블클릭하면 하위 구성 요소가, 오른쪽 클릭하면 대화 옵션이 나옵니다. 화면 아래의 최근 커밋 100개로 변경이 전체 구조의 어디에 걸리는지 볼 수 있어 PR diff보다 맥락이 잡히지만, 시각화가 얕아 메인 에이전트 루프 같은 세부 질문은 CLI로 돌아가 물어야 했다고 합니다. 한 사람의 사용 후기입니다.",
-      "titleEn": "Understand code as containers and relationships instead of text dumps - the atlas plugin for Claude Code visualizes a repo and shows where each commit lands in the system (Hacker News, 77 points)",
-      "bodyEn": "Tired of the walls of text LLMs produce when asked to explain code, and of artifacts that cram in too many ERD and UML boxes, the author tried atlas (papapitufo/atlas), which draws the personas, the main app and outside services as containers and their communication as relationship lines (Hacker News, December 10, 77 points). After /plugin marketplace add papapitufo/atlas and /plugin install atlas@atlas, opening a new session in a repo and running /atlas visualized even the open-source harness PI quickly; double-clicking a container shows its inner components and right-clicking opens conversation options. The last 100 commits sit at the bottom so you can see where a change lands in the overall structure, which gave more context than a PR diff, but the view is shallow, so a detailed question such as where the main agent loop lives had to go back to the CLI. It is one person's hands-on report.",
-      "sourceName": "Hacker News · robimoller.com",
-      "sourceUrl": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-09T02:52:41Z",
-      "curatedAt": "2026-12-10T23:17:01Z"
-    },
-    {
       "id": "curated-20261211-yt-honjabs-claude-subscription-service-ko",
       "title": "혼잡스: 클로드 코드로 구독 서비스 하나를 처음부터 끝까지 — 요청문 7개로 만들고 GitHub·Vercel에 올리고 Supabase 회원과 토스페이먼츠 자동결제를 붙인 뒤 보안 점검 4가지까지 (10분)",
       "body": "혼잡스가 9분 53초 동안 테스트 서비스 「구독료 녹는 통장」을 클로드로 만들고, 서버에 올리고, 토스페이먼츠 자동결제를 붙이고, 보안 점검까지 하는 과정을 그대로 따라 하게 합니다. 준비물 다섯 가지와 돈이 드는 곳(0:53), 클로드 PC 앱 코드 탭(1:22), 첫 요청과 고치는 요령(1:52), 깃허브·버셀(2:37), 수파베이스 회원·장부(3:47), 토스페이먼츠 구독 결제(5:06)를 거쳐 보안 점검 네 가지(7:06)로 끝납니다. 설명란의 요청문 7개는 결제 금액을 서버의 요금표로만 정하고 화면에서 보낸 금액은 믿지 말라고 못 박으며, 보안 점검은 비밀 키 노출·다른 사람의 구독 목록 열람·미결제자의 프로 기능 사용·자동결제 주소 무단 호출을 확인하게 합니다. 비용은 12월 4일 공식 요금표 기준으로 코드 탭이 유료 요금제(Pro 월 20달러)부터이고 Vercel 무료는 수익 없는 개인용, 토스페이먼츠는 실제 판매 때 가입비 22만 원·연관리비 11만 원·카드 수수료 3.4%이며, 약관 초안은 전문가 확인이 필요하다고 안내합니다. 요약은 설명란·챕터 기준입니다.",
@@ -197,19 +236,6 @@
       "curatedAt": "2026-12-10T23:17:01Z"
     },
     {
-      "id": "curated-20261210-yt-woowa-ai-orchestration-langgraph-ko",
-      "title": "우아한테크 10분 테코톡: 세션이 바뀌어도 개발 작업을 이어가는 AI 오케스트레이션 — 오케스트레이션은 작업 실행과 정보 흐름의 조율, AI가 AI를 조율하는 경우와 코드가 AI를 조율하는 경우, 상태 없는 리뷰 봇의 재시도·승인 문제에 LangGraph 체크포인트와 인터럽트를 적용하는 설계 (8분)",
-      "body": "우아한테크코스 크루 동키가 8분 25초 동안 오케스트레이션을 누가, 언제, 무슨 일을, 어떤 정보와 함께 하느냐를 조율하는 일로 정의하고 사례를 나눕니다. 세션끼리 맥락을 넘기거나, 서브에이전트·에이전트 팀으로 일을 나눠 결과를 모으거나, 클로드와 코덱스를 함께 쓰려고 오르카 같은 오케스트레이터를 두는 것이 AI가 AI를 조율하는 경우이고, 팀이 만든 PR 리뷰 봇처럼 GitHub Actions의 파이썬 코드가 AI를 부르는 것이 코드가 AI를 조율하는 경우입니다. 이 코드는 상태가 없어 2차 검수에서 실패하면 후보 발견부터 다시 돌며 AI 호출을 낭비하고 사람 확인을 위해 멈췄다 재개할 수도 없는데, 팀은 LangGraph 도입을 검토 중이라며 단계를 노드·엣지·상태로 나눠 체크포인트를 저장하면 실패한 단계만 재시도하고 승인 노드에 인터럽트를 걸어 일시 정지·재개를 할 수 있다는 설계를 보여 줍니다. 요약은 영상 자막 기준입니다.",
-      "titleEn": "Woowa Tech 10-minute TecoTalk: AI orchestration that keeps development going when the session changes - orchestration as coordinating execution and information flow, AI orchestrating AI versus code orchestrating AI, and a proposed LangGraph checkpoint-and-interrupt design for a stateless review bot's retries and approvals (8 minutes)",
-      "bodyEn": "In 8m25s Woowa Tech Course crew member Donkey defines orchestration as coordinating who does what, when, and with which information, then walks through examples. Passing context between sessions, splitting work across subagents or agent teams and merging the results, and putting an orchestrator such as Orca in front of Claude and Codex are cases of AI orchestrating AI, while the team's PR review bot, where Python code in GitHub Actions calls the AIs, is a case of code orchestrating AI. That code is stateless, so a failure in the second review step restarts from candidate discovery and wastes AI calls, and it cannot pause for a human check and resume; the team says it is considering LangGraph and shows the design, where steps become nodes, edges and state, checkpoints let it retry only the failed step, and an interrupt on the approval node allows pause and resume. This summary follows the video captions.",
-      "sourceName": "YouTube · 우아한테크",
-      "sourceUrl": "https://www.youtube.com/watch?v=0dGMMowYbWc",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=0dGMMowYbWc",
-      "createdAt": "2026-12-09T09:00:28Z",
-      "curatedAt": "2026-12-09T23:15:25Z"
-    },
-    {
       "id": "curated-20261210-geeknews-mattpocock-skills-grill-ko",
       "title": "AI가 자꾸 딴소리한다면 mattpocock/skills 27개로 바이브코딩을 엔지니어링으로 — /grill-with-docs로 코드 전에 질문받고, /to-spec·/to-tickets로 명세와 티켓을 쪼개고, /implement는 실패하는 테스트부터 (GeekNews)",
       "body": "GeekNews(12월 9일)에 소개된 hafuture 블로그 글로, 요구사항이 모호하면 동작하는 코드가 나와도 의도와 다른 기능이 된다는 문제를 Matt Pocock의 mattpocock/skills로 줄이는 흐름을 정리합니다. /grill-with-docs가 결정되지 않은 동작을 하나씩 질문하고(이미지 리사이즈라면 최대 크기·비율 유지·다중 업로드부터) 용어는 GLOSSARY.md에, 설계 결정은 ADR에 남기며, /to-spec이 합의를 명세로, /to-tickets가 의존 관계가 있는 구현 단위로 나눕니다. /implement는 실패하는 테스트를 먼저 쓰고 통과할 만큼만 구현한 뒤 정리하고, 재현이 어려운 버그는 재현→최소화→가설 검증→회귀 테스트로 접근하라고 안내합니다. 큰 프레임워크를 들이는 대신 필요한 스킬만 골라 SKILL.md를 프로젝트에 맞게 고치라는 조언이며, 요약은 GeekNews 정리 기준입니다.",
@@ -221,32 +247,6 @@
       "mediaUrl": "",
       "createdAt": "2026-12-09T03:16:18Z",
       "curatedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "curated-20261210-yt-buzdugan-claude-code-debug-tricks-en",
-      "title": "Sebastian Buzdugan: 인기 Claude Code 디버깅 요령 10개를 360번 채점 — git bisect는 16/18 대 5/18, '고치기 전에 버그부터 설명하기'는 4/18 대 10/18로 오히려 악화 (9분)",
-      "body": "Sebastian Buzdugan이 9분 1초 동안 Claude Code(Haiku 4.5)에 디버깅 요령 10가지를 각각 18번씩, 숨겨진 테스트로 총 360번 채점한 결과를 공개합니다. 효과가 남은 것은 git bisect를 쓰게 하기(16/18 대 쓰지 않을 때 5/18)와 코드만 되돌리고 대화는 유지하기(11/13 대 7/14, 우연일 수 있다고 단서)였습니다. 반대로 '고치기 전에 버그부터 설명하기'는 4/18 대 10/18로 에이전트를 한 곳에 묶어 같은 버그가 있는 다른 곳을 놓치게 만들었고, 로그 먼저 추가·두 번 실패하면 처음부터·실패 테스트만 넘기기·큰 모델에 넘기기·재현부터·재시도 3회 제한도 차례로 다룹니다. 전체 실행 기록은 설명란의 GitHub(sebuzdugan/100-tricks-lab)에 있고 작은 모델 한 종류 기준이라 내 프로젝트에서 다시 확인해 볼 만하며, 후원 광고가 포함된 영상이고 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Sebastian Buzdugan: 10 popular Claude Code debugging tricks graded over 360 runs - git bisect fixed 16 of 18 versus 5, while 'explain the bug first' got worse at 4 of 18 versus 10 (9 minutes)",
-      "bodyEn": "In 9m01s Sebastian Buzdugan publishes results from testing 10 debugging tricks on Claude Code with Haiku 4.5, 18 runs per side against hidden tests, 360 graded runs in all. Two held up: letting it run git bisect (16 of 18 fixed versus 5 without it) and keeping the chat after rewinding only the code (11 of 13 versus 7 of 14, which he notes could be luck). 'Explain the bug first' did worse at 4 of 18 versus 10 because it locked the agent onto one spot so it missed other places with the same bug; the video also covers adding logs first, starting over after two failed fixes, handing it only the failing test, handing it to a bigger model, reproducing first and capping retries at 3. Every run is in the GitHub repo linked in the description (sebuzdugan/100-tricks-lab); it is one small model, so re-check on your own project, and the video includes a sponsor spot. This summary follows the description and chapters.",
-      "sourceName": "YouTube · Sebastian Buzdugan",
-      "sourceUrl": "https://www.youtube.com/watch?v=yRTBtEt1ul0",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=yRTBtEt1ul0",
-      "createdAt": "2026-12-08T18:10:20Z",
-      "curatedAt": "2026-12-09T23:15:25Z"
-    },
-    {
-      "id": "curated-20261209-yt-hurd-multi-model-orchestration-ko",
-      "title": "허드 AI: 클로드·코덱스·제미나이를 한 팀으로 굴리는 실전 5가지 — 지휘 AI가 구현을 다른 모델에 맡기기, 새 스레드 핸드오프, 만든 AI와 검수 AI 분리, 겹치지 않는 작업 병렬 처리, 자주 하는 위임을 스킬로 (14분)",
-      "body": "허드 AI가 13분 31초 동안, AI를 두세 개씩 결제해 놓고도 손에 익은 하나만 쓰다 나머지 토큰을 썩히는 문제를 오케스트레이션으로 풉니다. 여러 회사의 AI를 T3 Code 한 화면에 묶은 뒤 지휘 AI가 다른 모델에 구현을 맡기는 방식(4:10), 메타 프롬프팅으로 새 스레드에 일을 넘기는 핸드오프(5:55), 만든 AI와 검수 AI를 달리하는 교차 리뷰(7:27), 겹치지 않는 작업의 병렬 처리(8:26), 자주 쓰는 위임을 codex-research 스킬로 자동화하는 법(9:24)을 실제 작업 화면으로 보여 줍니다. 지난 '멀티에이전트 쓰지 마세요' 영상과 무엇이 다른지(11:15)와 토큰 소모 같은 단점, 쓰기 좋은 상황(12:20)도 짚으며, 5가지 방식의 프롬프트와 스킬 전문은 설명란의 hyunseob.me/orchestration에 있습니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Heord AI: running Claude, Codex and Gemini as one team - five hands-on orchestration patterns: a lead AI handing builds to other models, new-thread handoffs, separate builder and reviewer, parallel non-overlapping work and skills for repeat delegation (14 minutes)",
-      "bodyEn": "In 13m31s the channel 허드 AI (Heord AI) tackles the habit of paying for two or three AI subscriptions but using only the familiar one while the rest of the tokens go to waste, with orchestration. With several vendors' AIs bundled into one screen in T3 Code, it shows on real work screens a lead agent handing implementation to another model (4:10), a handoff to a new thread through meta-prompting (5:55), cross-review where the builder AI is not the reviewer AI (7:27), parallel handling of non-overlapping tasks (8:26) and automating a frequent delegation as the codex-research skill (9:24). It also explains how this differs from the channel's earlier 'don't use multi-agent' video (11:15) and covers the downsides, such as token use, and when orchestration is worth it (12:20); the prompts for all five patterns and the full skill are on hyunseob.me/orchestration, linked in the description. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 허드 AI",
-      "sourceUrl": "https://www.youtube.com/watch?v=DIOWx683NdU",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=DIOWx683NdU",
-      "createdAt": "2026-12-08T14:51:11Z",
-      "curatedAt": "2026-12-08T23:15:05Z"
     },
     {
       "id": "curated-20261209-yt-archigent-codex-chatgpt-guide-ko",
