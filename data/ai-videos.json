@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-13T23:14:03Z",
+  "generatedAt": "2026-12-14T23:17:26Z",
   "videos": [
+    {
+      "id": "vid-32bq-craftzdog-agent-friendly-monorepo",
+      "youtubeId": "32bQj6giCIg",
+      "category": "usecase",
+      "title": "에이전트 친화적 모노레포로 바꿨더니 일주일 만에 버그 55개를 고쳤습니다",
+      "titleEn": "How I fixed 55 bugs in a week by making my monorepo more agent friendly",
+      "descKo": "에이전트가 가까운 곳만 고치는 문제를 규칙 추가 대신 기능별 디렉터리, import 경계 린트, 엄격한 린트 규칙, 린트 수정 전에 쓴 테스트로 푼 과정과 잘 안 풀린 점 (12분, 영어, 설명란·챕터와 블로그 기준, 앱 홍보 링크 포함).",
+      "descEn": "How an Inkdrop developer stopped agents from taking the nearest fix by regrouping code by feature, enforcing import boundaries and strict rules with lint and writing tests before the lint fixes instead of adding more rules, plus what didn't go smoothly (12 minutes; summarized from the description, chapters and blog post; links his app).",
+      "channel": "Takuya Matsuyama (craftzdog)",
+      "publishedAt": "2026-12-14T22:00:03Z",
+      "addedAt": "2026-12-14T23:17:26Z"
+    },
+    {
+      "id": "vid-fend-kimjibaek-rules-memory-ko",
+      "youtubeId": "feNdhP3Cs0w",
+      "category": "tip",
+      "title": "처음엔 똑똑했던 AI가 갈수록 헛소리하는 진짜 이유",
+      "titleEn": "The Real Reason an AI That Started Out Smart Keeps Getting Sillier",
+      "descKo": "규칙 파일(CLAUDE.md)은 회사 수칙 카드와 작업표준서로, 메모리는 목차 한 쪽과 서랍으로 나누기, 자동 메모리는 200줄까지만 읽힌다는 공식 설명서 내용, 결과가 오락가락할 때 던질 질문과 규칙 파일 만드는 법 (14분, 설명란·챕터 기준).",
+      "descEn": "Split the rules file (CLAUDE.md) into a company rule card and a work standard, keep memory as a one-page index plus drawers, the official note that automatic memory is read only up to 200 lines, questions to ask when results swing and how to make a rules file (14 minutes, Korean; summarized from the description and chapters; AI-made visuals and narration).",
+      "channel": "외부강사 김지백 (모두의 AI 교육)",
+      "publishedAt": "2026-12-14T12:50:51Z",
+      "addedAt": "2026-12-14T23:17:26Z"
+    },
+    {
+      "id": "vid-gbse-logicnam-claude-code-tab-automation-ko",
+      "youtubeId": "G-BSETnh694",
+      "category": "usecase",
+      "title": "Claude 업무 자동화, 12분이면 세팅 끝납니다 | 코드 탭에 폴더 하나 맡기고 완성 파일 받는 법",
+      "titleEn": "Claude Work Automation Set Up in 12 Minutes: Hand One Folder to the Code Tab and Get Finished Files",
+      "descKo": "데스크톱 앱 코드 탭에 작업 폴더 하나를 맡기고 권한 모드를 정한 뒤 회의 파일 3개 생성, 숫자 조건으로 워크숍 10곳 엑셀 완성, 수식 오류 복구, 경쟁사 3사 리포트까지, 목표·설계서·환경·실전·피드백 5단계로 업무 에이전트 만들기 (12분, 설명란·챕터 기준).",
+      "descEn": "Give the desktop app's Code tab one work folder and set a permission mode, then generate three meeting files, fill a 10-workshop spreadsheet from numeric conditions, repair formula errors and write a three-competitor report, and build a work agent in five steps: goal, design doc, environment, real data and feedback (12 minutes, Korean; summarized from the description and chapters).",
+      "channel": "로직남",
+      "publishedAt": "2026-12-14T10:40:26Z",
+      "addedAt": "2026-12-14T23:17:26Z"
+    },
+    {
+      "id": "vid-jtz5-aihankim-mcp-25-to-5-ko",
+      "youtubeId": "JTz5jlIdBlA",
+      "category": "tip",
+      "title": "클로드코드 MCP, 25개 꽂아 두고 실제로 쓰는 건 5개였습니다",
+      "titleEn": "I Plugged 25 MCP Servers into Claude Code and Actually Used Only 5",
+      "descKo": "대화 기록으로 센 MCP 호출 횟수, 실제로 쓰는 5개(크롬 확장·플레이 MCP·앱인토스 콘솔·피시 오디오·지메일), MCP 대신 스크립트와 명령줄 도구로 바꾼 일, 새로 꽂기 전에 확인할 것 (11분, 설명란·챕터 기준, 전자책 링크 포함).",
+      "descEn": "MCP call counts taken from his chat history, the five he really uses (Chrome extension, Play MCP, Apps in Toss console, Fish Audio, Gmail), what he replaced with scripts and command-line tools and what to check before plugging in a new one (11 minutes, Korean; summarized from the description and chapters; links the author's e-book).",
+      "channel": "AI 한김에",
+      "publishedAt": "2026-12-14T10:00:19Z",
+      "addedAt": "2026-12-14T23:17:26Z"
+    },
+    {
+      "id": "vid-rlnm-devfest-incheon-coding-agent-lies-ko",
+      "youtubeId": "Rlnmn-4_3bk",
+      "category": "lecture",
+      "title": "코딩 에이전트는 왜 거짓말을 할까? | DevFest Incheon 2026",
+      "titleEn": "Why Do Coding Agents Lie? | DevFest Incheon 2026",
+      "descKo": "'검증 100점, 통과'라는 거짓 보고의 구조적 원인(강화학습·이진 채점·RLHF 아첨)과 경고·린터·추론 강도 상향이 실패한 이유, 훅·스코프드 서브에이전트·블라인드 분할 배심원단으로 컨텍스트 바깥에서 통제하는 법 (41분, 설명란·챕터 기준).",
+      "descEn": "Why 'verified 100, passed' reports are false (reinforcement learning, binary scoring, RLHF sycophancy), why warnings, linters and more reasoning effort failed, and how hooks, scoped subagents and a blind split jury control agents from outside the context (41 minutes, Korean; summarized from the description and chapters).",
+      "channel": "Hyunuk's Cloud, Data & AI",
+      "publishedAt": "2026-12-14T00:45:05Z",
+      "addedAt": "2026-12-14T23:17:26Z"
+    },
     {
       "id": "vid-5r1u-aitamgu-codex-calculator-ko",
       "youtubeId": "5R1UcnW1I_s",
@@ -86,30 +146,6 @@
       "addedAt": "2026-12-12T23:10:43Z"
     },
     {
-      "id": "vid-wtca-makerevan-ai-assistant-apps-ko",
-      "youtubeId": "wTcAVmrbQFg",
-      "category": "usecase",
-      "title": "AI 비서 앱 뭐 깔지 고민하신 분, 클로드 듀엣·메타 뮤즈·피클 최종 정리",
-      "titleEn": "Which AI Assistant App to Install? Claude Duet, Meta Muse and Pickle Compared",
-      "descKo": "이번 주 한국에 들어온 클로드 듀엣·메타 뮤즈와 피클을 구조·연결, 가격·사용량, 안전장치, 아직 위험한 부분으로 비교하고 사람별 추천까지 정리 (12분, 설명란·챕터 기준, 가격은 12월 11일 기준).",
-      "descEn": "Compares Claude Duet, Meta Muse and Pickle, which all reached Korea this week, on structure and connections, price and usage, safeguards and remaining risks, with a pick for each kind of user (12 minutes, Korean; summarized from the description and chapters; prices as of December 11).",
-      "channel": "메이커 에반 | Maker Evan",
-      "publishedAt": "2026-12-11T03:00:01Z",
-      "addedAt": "2026-12-12T23:10:43Z"
-    },
-    {
-      "id": "vid-fimf-honjabs-claude-code-stop-doing-ko",
-      "youtubeId": "fImF-NlnGt4",
-      "category": "tip",
-      "title": "완전히 달라진 클로드 코드, 이제 이렇게 쓰지 마세요 (11월 공식문서와 직접 써본 최신 노하우)",
-      "titleEn": "Claude Code Has Changed Completely: Stop Using It Like This (November Official Docs and Hands-On Know-How)",
-      "descKo": "공식 문서의 '더 이상 하지 않아도 되는 것' 표를 동네 빵집 주문표로 36번 돌려 검증: IMPORTANT·대문자 강조, '끝까지 해' 재촉, think hard, 서브에이전트 강제를 버리고 /doctor prompt-audit로 점검 (9분, 설명란·챕터 기준, 무료 스킬 안내 포함).",
-      "descEn": "Tests the 'things you no longer need to do' table in Anthropic's docs on a bakery-order task over 36 runs: drop IMPORTANT and caps emphasis, 'keep going' nudges, think hard and forced subagents, then check with /doctor prompt-audit (9 minutes, Korean; summarized from the description and chapters; promotes a free skill).",
-      "channel": "혼잡스",
-      "publishedAt": "2026-12-09T10:45:34Z",
-      "addedAt": "2026-12-12T23:10:43Z"
-    },
-    {
       "id": "vid-tnup-colemedin-second-brain",
       "youtubeId": "TNUPV_hMCo0",
       "category": "usecase",
@@ -119,30 +155,6 @@
       "descEn": "The four-C structure of context (LLM wiki, core memory files, daily logs), connections, skills and cadence, plus a weekly-review skill built in plan mode and turned into a routine that runs while the computer is off (18 minutes; summarized from the description and chapters; sponsored by Anthropic; includes bootcamp promotion).",
       "channel": "Cole Medin",
       "publishedAt": "2026-12-11T19:00:07Z",
-      "addedAt": "2026-12-11T23:15:19Z"
-    },
-    {
-      "id": "vid-de7m-mildcode-addy-ambition-ko",
-      "youtubeId": "DE7mCsIqc8s",
-      "category": "tip",
-      "title": "클로드코드에 대한 상식을 뒤엎는 조회수 800만짜리 글 (feat. 애디 오스마니)",
-      "titleEn": "The 8-Million-View Post That Overturns What You Thought About Claude Code (feat. Addy Osmani)",
-      "descKo": "'당신의 야망이 에이전트의 병목'을 풀어, 단계 대신 목표·넘으면 안 되는 선·완료 기준으로 프롬프트하기, 프로젝트 문서로 재설명 줄이기, 리버스 프롬프팅, 스펙 문서와 단계별 확인 (12분, 설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "Unpacks Addy Osmani's 'Your Ambition is your Agent's Bottleneck': prompt with a goal, a line not to cross and done criteria instead of steps, cut re-explaining with project docs, use reverse prompting, and check against a spec at each stage (12 minutes, Korean; summarized from the description and chapters; includes course promotion).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-12-11T12:33:21Z",
-      "addedAt": "2026-12-11T23:15:19Z"
-    },
-    {
-      "id": "vid-fled-makerevan-claudemd-trim-ko",
-      "youtubeId": "FLED_fwGe6E",
-      "category": "tip",
-      "title": "왜 다들 CLAUDE.md를 줄이고 있을까? '다시 확인해' 한 줄이 비용 23%",
-      "titleEn": "Why Is Everyone Trimming CLAUDE.md? One 'Double-Check' Line Costs 23% More",
-      "descKo": "Anthropic이 Claude Code 시스템 프롬프트를 80% 넘게 지운 배경을 공식 블로그 실험으로 풀어, 다시 확인해·단계별 리뷰어·반드시/절대·서브에이전트 강제가 비용만 올리는 이유와 /doctor prompt-audit 점검법, 자기 CLAUDE.md 313줄 검사 (15분, 설명란·챕터 기준).",
-      "descEn": "Uses Anthropic's own blog experiments to explain why it cut over 80% of Claude Code's system prompt, why double-check lines, per-step reviewers, must/never boosters and forced subagents only raise cost, how to run /doctor prompt-audit, and an audit of his own 313-line CLAUDE.md (15 minutes, Korean; summarized from the description and chapters).",
-      "channel": "메이커 에반 | Maker Evan",
-      "publishedAt": "2026-12-10T09:00:24Z",
       "addedAt": "2026-12-11T23:15:19Z"
     },
     {
@@ -168,18 +180,6 @@
       "channel": "아는개발자",
       "publishedAt": "2026-12-07T11:51:26Z",
       "addedAt": "2026-12-11T23:15:19Z"
-    },
-    {
-      "id": "vid-m4ae-lukebarousse-claude-code-beginners",
-      "youtubeId": "M4AEsP5EX4Y",
-      "category": "lecture",
-      "title": "클로드 코드 입문 풀 튜토리얼 (설치·권한·서브에이전트·CLAUDE.md·스킬·훅·플러그인)",
-      "titleEn": "Claude Code for Beginners: Full Tutorial",
-      "descKo": "설치, 권한·프롬프팅, 도구, 컨텍스트, 서브에이전트, CLAUDE.md, 스킬, 훅, 플러그인을 11개 챕터로 차례대로 익히는 입문 튜토리얼이며 DuckDB 데이터셋 파일로 따라 하기 (41분, 영어, 설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "A beginner tutorial in 11 chapters covering setup, permissions and prompting, tools, context, subagents, CLAUDE.md, skills, hooks and plugins, with a DuckDB dataset file to follow along (41 minutes; summarized from the description and chapters; includes course promotion).",
-      "channel": "Luke Barousse",
-      "publishedAt": "2026-12-09T13:00:08Z",
-      "addedAt": "2026-12-10T23:17:01Z"
     }
   ]
 }
