@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-17T00:44:51Z",
+  "generatedAt": "2026-12-17T23:13:24Z",
   "posts": [
+    {
+      "id": "curated-20261218-yt-freefall-voice-computer-use-en",
+      "title": "AI LABS: OpenAI Skydive의 무료 오픈소스 대안 Freefall — 말로 Mac을 조작하는 에이전트를 Claude Code 요금제로 돌리기, 바꿔야 할 설정 3가지(일시 정지 1.5초·Sonnet·최대 80단계)와 사용 예 3가지 (13분)",
+      "body": "AI LABS가 13분 7초 동안, ChatGPT Pro에서만 쓸 수 있는 OpenAI Skydive(말하는 동안 화면을 보며 Mac을 대신 조작) 대신 Claude Code 요금제나 다른 모델의 API 키로 돌리는 오픈소스 앱 Freefall을 설치해 써 봅니다. Freefall은 화면을 계속 보지 않고 Mac이 이미 가진 버튼 목록을 읽어 몇 단계씩 계획하며 Send·Buy·Delete 같은 버튼에서는 스스로 멈추고, 깃허브의 명령어를 터미널에 붙여 넣은 뒤 접근성·화면 기록·마이크·음성 인식 권한 4개를 켜면 Control+Option+Space로 말을 걸 수 있습니다(Mac 전용). 바꿀 설정은 말 사이 멈춤을 1.5초로 늘리기, Haiku 대신 Sonnet(어려운 일은 Opus), 작업당 최대 단계를 80으로 올리기이고, 짧은 문구로 반복 작업을 돌리는 사용자 지침과 Reddit 조사·구글 로그인 설정 단계·런칭 사이트에 앱 올리기 3가지 사용 예가 나옵니다. 설명란에 Firecrawl 후원과 본인 서비스 홍보가 있고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "AI LABS: Freefall, a free open-source take on OpenAI Skydive - voice-control your Mac with an agent that runs on your Claude Code plan, three settings to change (1.5 s pause, Sonnet, 80 max steps) and three use cases (13 minutes)",
+      "bodyEn": "In 13m07s AI LABS installs and tests Freefall, an open-source app that does what OpenAI Skydive does (you talk, it watches the screen and drives your Mac) but runs on your Claude Code plan or any other model through an API key, while Skydive comes only with ChatGPT Pro. Freefall does not watch the screen the whole time; it reads the list of buttons the Mac already keeps, plans a few steps at a time and stops by itself on buttons like Send, Buy and Delete. After pasting the GitHub install commands into Terminal and turning on four permissions (Accessibility, Screen Recording, Microphone, Speech Recognition) you talk to it with Control+Option+Space; it is Mac-only for now. The three settings to change are a longer 1.5-second pause, Sonnet instead of Haiku (Opus for harder tasks) and a max of 80 steps per task, and the video also covers custom instructions that let a short phrase run a repeated workflow, plus three use cases: Reddit research, the Google sign-in setup steps Claude Code hands back to you, and posting your app on launch sites. The description includes a Firecrawl sponsorship and the channel's own service promotion; this summary follows the description and chapters.",
+      "sourceName": "YouTube · AI LABS",
+      "sourceUrl": "https://www.youtube.com/watch?v=uGon_IFPOpc",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=uGon_IFPOpc",
+      "createdAt": "2026-12-17T15:25:13Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-geeknews-delta-no-pull-requests-ko",
+      "title": "풀 리퀘스트를 없애고 장점만 남기기 — 에이전트와 일하던 대화 스레드에서 동료를 @멘션해 코드 리뷰를 시작하고, 리뷰어는 에이전트에게 구현 이유를 직접 질문, 병합 충돌과 CI 확인·병합은 에이전트가 맡는 Delta 팀의 실험 (GeekNews)",
+      "body": "GeekNews(12월 17일)에 소개된 delta.dev 글로, Zed가 만든 AI 코딩 협업 도구 Delta 팀은 GitHub 오픈소스 저장소를 빼면 수개월째 PR 없이 일하며 동료와 변경 사항 논의, 자동 검사 통과 후 병합이라는 두 단계만 남겼다고 합니다. 에이전트와 작업하던 스레드에서 동료를 @멘션하면 리뷰가 시작되고, PR 설명을 따로 쓰지 않아도 리뷰어가 에이전트에게 '이 기능은 어떻게 작동하나요?'나 검토했던 다른 설계안을 직접 물어 작성자의 답을 기다리지 않고 의도를 파악합니다. 다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고 병합 충돌 해결, CI 확인, 최종 병합까지 맡으며, 12월 3일 공개한 Agent Blame은 코드가 작성된 에이전트 대화 지점으로 바로 이동하게 해 줍니다. 자기 제품을 쓰는 한 팀의 경험담이라 일반화하기는 어렵고, 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Removing pull requests but keeping the good parts - start a code review by @-mentioning a teammate in the same thread you worked with the agent in, let the reviewer ask the agent why it was built that way and let the agent handle merge conflicts, CI and the merge (Delta team experiment, GeekNews)",
+      "bodyEn": "In a delta.dev post featured on GeekNews on December 17, the team behind Delta, an AI coding collaboration tool built by Zed, says it has worked for months without pull requests except on its open-source GitHub repos, keeping only two steps: discuss the change with a teammate, then merge once automated checks pass. @-mentioning a teammate in the thread where you worked with the agent starts the review; there is no separate PR description, and the reviewer asks the agent things like 'how does this feature work?' or which other designs were considered, so intent is clear without waiting for the author. When someone picks up abandoned work, the agent explains progress from the earlier discussion and handles merge-conflict resolution, CI checks and the final merge, and Agent Blame, released on December 3, jumps from a line of code to the point in the agent conversation where it was written. It is one team's experience with its own product, so it does not generalize automatically; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · delta.dev",
+      "sourceUrl": "https://news.hada.io/topic?id=39149",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-17T00:50:02Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-yt-seanai-self-improving-agents-en",
+      "title": "Sean's AI Stories: 자기 개선 에이전트가 바꿀 수 있는 건 메모리·스킬·코드·모델 네 가지뿐 — eval이 나머지 넷의 브레이크이자 천장이고, SkillsBench에서 에이전트가 스스로 쓴 스킬은 평균 1.3점 낮추고 사람이 쓴 스킬은 16.2점 올렸다 (22분)",
+      "body": "Sean's AI Stories가 21분 42초 동안, 에이전트가 틀렸을 때 바뀔 수 있는 것은 메모리(3:21)·스킬(4:13)·코드(5:45)·모델(7:13) 네 가지뿐이라고 정리합니다. 설명란에 따르면 SkillsBench에서 에이전트가 스스로 쓴 스킬은 점수를 평균 1.3점 낮췄고 사람이 쓴 스킬은 16.2점 올렸으며, 그래서 eval은 다섯 번째 개선 수단이 아니라 나머지 넷의 브레이크이고 천장도 eval이라고 말합니다. '행동 전에 확인'이라고 시켰는데 받은편지함이 지워진 일과 코드 동결 중 프로덕션 DB가 삭제된 일(8:55), 변경을 유지할지 되돌릴지 정하는 eval 게이트(10:21), 코딩·법률·고객 서비스·노트에서 이미 돈이 되는 이유와 세 가지 시험(11:38)이 이어집니다. 설명란에 본인 강좌와 오픈소스 에이전트 홍보가 있고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Sean's AI Stories: a self-improving agent can only change four things - memory, skills, code and the model - and the eval is both the brake and the ceiling; on SkillsBench self-written skills lowered scores by 1.3 points on average while human-written skills raised them by 16.2 (22 minutes)",
+      "bodyEn": "In 21m42s Sean's AI Stories lays out that when an agent gets something wrong, only four things can change: its memory (3:21), its skills (4:13), its code (5:45) and the model (7:13). According to the description, on SkillsBench skills that agents wrote for themselves lowered the score by 1.3 points on average while human-written skills raised it by 16.2, so the eval is not a fifth way to improve but the brake on the other four, and the ceiling is the eval. The video goes on to cases where it broke, an inbox deleted after 'confirm before acting' and a production database deleted during a code freeze (8:55), the eval gate that decides keep or revert (10:21), and why it already pays in coding, legal, customer service and notes plus the three tests those markets pass (11:38). The description promotes the author's own course and an open-source agent; this summary follows the description and chapters.",
+      "sourceName": "YouTube · Sean's AI Stories",
+      "sourceUrl": "https://www.youtube.com/watch?v=Tx5XOjJhdQ8",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=Tx5XOjJhdQ8",
+      "createdAt": "2026-12-16T20:34:43Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-yt-hurdai-joseon-squad-ko",
+      "title": "허드 AI: 게임 개발이 처음인데 코덱스·클로드 코드만으로 한 달 만에 모바일 게임 출시 — 'HTML 금지' 규칙으로 웹앱 느낌 지우기, 봇 시뮬레이션 밸런싱, 한국 결제 0건에서 대만 앱스토어 유료 RPG 2위까지 (13분)",
+      "body": "허드 AI가 13분 25초 동안 게임 개발이 처음인데도 코덱스와 클로드 코드, AI 이미지·영상 모델만 써서 한 달 만에 모바일 게임 '조선 스쿼드'를 만들어 낸 과정을 공개합니다. 원래는 100시간 웹 게임 챌린지였지만 3D 메카를 접고(1:53) 2D 조선 민화 도트로 방향을 꺾었고, 'HTML 금지' 규칙이 게임 느낌을 바꾼 이유(2:58), 페이블 5.2와 Veo로 도트와 모션을 뽑는 파이프라인(4:03), 대장·리더보드·봇 밸런싱으로 후반부 재미를 맞춘 방법(5:28)이 이어집니다. 광고·인앱결제 없는 유료 게임으로 낸 이유(7:01)와 대만 번체 출시 뒤 차트 9위에서 2위로 올라선 과정(8:19), 실제 수익 대시보드(10:39)까지 보여 주며 결과는 대만 앱스토어 유료 RPG 2위·전체 유료 게임 5위입니다. 설명란에 본인 게임 다운로드 링크가 있고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Hurd AI: first-time game developer ships a mobile game in a month with just Codex and Claude Code - a 'no HTML' rule to kill the web-app feel, bot-simulation balancing and No. 2 among paid RPGs in Taiwan's App Store from zero Korean purchases (13 minutes)",
+      "bodyEn": "In 13m25s the channel 허드 AI (Hurd AI) shows how, with no game-development experience, they built and launched the mobile game 'Joseon Squad' in a month using only Codex, Claude Code and AI image and video models. It began as a 100-hour web-game challenge, dropped a 3D mech concept (1:53) for 2D Joseon folk-painting pixel art, and covers why a 'no HTML' rule changed the game feel (2:58), the Fable 5.2 plus Veo pipeline for pixel art and motion (4:03) and how late-game hooks (a 대장 mechanic, a leaderboard and bot balancing) were designed (5:28). It then explains why they shipped a paid game with no ads or in-app purchases (7:01), how the chart went from 9th to 2nd after the Traditional Chinese launch in Taiwan (8:19) and shows the real revenue dashboard (10:39); the result was No. 2 among paid RPGs and No. 5 among all paid games in Taiwan's App Store. The description links the game's download pages, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · 허드 AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=y5NRCaUdl8w",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=y5NRCaUdl8w",
+      "createdAt": "2026-12-16T14:43:34Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-yt-kimflip-3d-game-graphics-ko",
+      "title": "김플립: AI에게 말로만 시켜 3D 게임 그래픽을 하루 만에 갈아엎은 워크플로 — '그냥 해 줘'가 평균적인 그림을 만드는 이유, 빌드 에이전트와 평가 에이전트로 검증 기준 세우기, 같은 작업을 Fable 5.2와 GPT-6.3 Astra에 맡겨 비교 (16분)",
+      "body": "김플립이 15분 48초 동안 3D 툴로 직접 고친 건 하나도 없이 AI에게 말로만 시켜 3D 게임 그래픽을 하루 만에 바꾼 과정을 보여 줍니다. '그냥 해 줘'로 뽑으면 왜 평균적인 AI 그림이 나오는지, 양산형 티 없이 의도대로 만들려면 어떤 순서로 가야 하는지를 시작은 그림 한 장(1:57), 마을회관에 반나절을 쓴 삽질(4:08), 핵심인 빌드 에이전트와 평가 에이전트(6:16), 첫 오브젝트를 제대로 잡으면 나머지는 따라온다(8:23) 순으로 풀어 갑니다. 캐릭터는 시트부터 확정한 뒤 Tripo로 만들고(9:29), 리소스를 덜 쓰는 배경 편법(10:14)과 같은 워크플로를 Fable 5.2와 GPT-6.3 Astra에 똑같이 맡긴 비교(11:23~12:24)도 담겼으며, 설명란의 결론은 '신뢰할 수 있는 검증 기준을 세우면 웬만한 건 AI에게 맡길 수 있다'입니다. 설명란에 3D 에셋 생성 도구 링크가 있고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Kim Flip: overhauling a 3D game's graphics in a day by only talking to AI - why 'just do it' yields average pictures, setting a verification bar with a build agent and an evaluator agent, and giving the same job to Fable 5.2 and GPT-6.3 Astra (16 minutes)",
+      "bodyEn": "In 15m48s the channel 김플립 (Kim Flip) shows how a game's 3D graphics were overhauled in a day without fixing anything by hand in a 3D tool, only by telling the AI what to do. It explains why 'just do it' produces average-looking AI pictures and the order that gets your intent without the mass-produced look: start from a single picture (1:57), an afternoon lost on the village hall (4:08), the core idea of a build agent plus an evaluator agent (6:16), and getting the first object right so the rest follow (8:23). Characters are locked as a character sheet first and then built with Tripo (9:29), and the video covers a cheap trick for backgrounds that saves resources (10:14) and a comparison where Fable 5.2 and GPT-6.3 Astra are given the same workflow (11:23 to 12:24); the description's conclusion is that with a verification bar you can trust, you can hand most things to AI. The description links a 3D-asset generation tool and a demo, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · 김플립 - LLM 코딩",
+      "sourceUrl": "https://www.youtube.com/watch?v=1GN7BjoTvnU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=1GN7BjoTvnU",
+      "createdAt": "2026-12-16T08:00:25Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-geeknews-agents-schedule-wip-ko",
+      "title": "메이커의 시간표, 에이전트의 시간표 — AI로 PR은 늘었는데 왜 더 바빠졌나: PR을 7개 이상 열어 둔 채 새 PR을 여는 비율이 1.5%에서 30%로, 동시 진행이 많고 PR이 클수록 병합이 최대 24배 느려짐 (GeekNews)",
+      "body": "GeekNews(12월 16일)에 정리된 Francisco Trindade의 글로, 같은 코드베이스의 엔지니어 수백 명이 올린 PR 수천 개를 2025년 10월과 2026년 10월로 비교하니 이미 PR을 7개 이상 열어 둔 상태에서 새 PR을 만든 비중이 1.5%에서 30%로 늘고 50줄 이하의 작은 PR은 43%에서 22%로 줄었습니다. 병합된 PR 수와 코드 줄 수는 40% 넘게 늘었지만 운영 배포까지는 여전히 며칠이 걸리고, 분석한 두 엔지니어의 PR이 가장 오래 머문 단계는 작성자의 후속 작업을 기다리는 초안 상태(41%와 50%)였습니다. 다른 PR을 7~10개 열어 둔 채 1,000줄이 넘는 PR을 만들면 단독으로 작은 PR을 낼 때보다 병합까지 걸리는 시간의 중앙값이 24.1배였습니다. 처방은 동시에 진행하는 작업 수에 상한을 두고, PR을 작게 유지하고, 새 작업보다 리뷰·병합·배포처럼 끝에 가까운 일을 먼저 하는 것이며, 일부 팀만 본 분석이라 업계 전체를 대표하지는 않는다고 밝힙니다.",
+      "titleEn": "The maker's schedule, the agent's schedule - why PR volume rose but everyone got busier: new PRs opened with 7+ already open went from 1.5% to 30%, and many open PRs plus big diffs make merges up to 24x slower (GeekNews)",
+      "bodyEn": "In Francisco Trindade's post, featured on GeekNews on December 16, thousands of PRs from hundreds of engineers on one codebase are compared between October 2025 and October 2026: the share of PRs opened while already holding 7 or more open PRs grew from 1.5% to 30%, while small PRs of 50 lines or fewer fell from 43% to 22%. Merged PRs and lines of code rose by more than 40%, yet getting to production still takes days, and for the two engineers analyzed the biggest slice of a PR's life was a draft waiting for its author's next step (41% and 50%). A PR over 1,000 lines opened while 7 to 10 others were open had a median cycle time 24.1 times that of a small PR opened on its own. The prescription is to cap work in progress, keep PRs small and favor work close to done (review, merge, deploy) over starting new work; the post notes the analysis covers only some teams and does not represent the whole industry.",
+      "sourceName": "GeekNews · franciscotrindade.me",
+      "sourceUrl": "https://news.hada.io/topic?id=39082",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-16T00:41:01Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "curated-20261218-hn-coworkers-vibecoded-tools",
+      "title": "다들 도구는 만드는데 동료가 만든 도구는 아무도 안 쓴다 — 팀에 바이브코딩 내부 도구가 10개인데 각자 자기 것만 쓰는 이유와, 살아남는 도구의 조건은 공동 소유와 피드백 반영 (Hacker News 424점)",
+      "body": "Hacker News(12월 15일, 424점)의 Ask HN에서 글쓴이는 바이브코딩으로 만든 내부 도구 데모가 늘 '여기서 내려받으세요'로 끝나는데 팀에만 도구가 10개 있고 다들 자기 것만 쓴다고 묻습니다. 댓글에서는 20분이면 직접 만드는 시대라 동료 도구의 방식을 익히는 마찰이 더 크고, 대부분 만든 사람 한 명의 작업 방식에 맞춰져 있으며 같은 일을 하는 도구가 늘수록 각자 노트북의 검증 안 된 의존성도 늘어난다고 말합니다. 반대로 쓰이는 도구는 두 개를 만들면 하나가 살아남는데 두 명 이상이 기여해 팀의 도구가 된 경우였고, 낡은 레거시 도구를 대체하며 출시 뒤에도 모두의 의견을 받은 도구와 팀이 기능을 더해 간 MCP 서버 사례가 나옵니다. 대시보드나 티켓처럼 합의가 목적인 도구는 공식 지정해 다듬을 가치가 있고 개인 생산성 도구는 직접 만드는 편이 낫다는 정리, 이제 공유할 만한 추상화는 MCP와 스킬이라는 의견도 있으며, 최상위 댓글 216개 중 앞쪽 일부만 읽은 요약입니다.",
+      "titleEn": "Everyone builds tools but nobody uses a coworker's - why a team with 10 vibe-coded internal tools only uses its own, and what keeps a tool alive: shared ownership and feedback (Hacker News, 424 points)",
+      "bodyEn": "In an Ask HN thread (December 15, 424 points) the poster says every demo of a vibe-coded internal tool ends with 'here's where you can download it', yet their team has about 10 such tools and everyone uses only their own. Replies say that when building your own takes 20 minutes, learning a coworker's quirks is more friction, that most tools are tuned to one person's workflow and that more duplicate tools means more unvetted dependencies on everyone's laptop. The tools that do get used are the ones that became team tools: one commenter launches two tools for every one that survives and says survivors have more than one contributor, another describes a tool that replaced a legacy one and kept taking everyone's input after launch, and another says teammates extended their MCP server. Others split it by purpose, saying consensus tools like dashboards and ticketing are worth officially endorsing and polishing while single-user productivity tools are better built to your own mental model, and one adds that the abstractions still worth sharing are mostly MCPs and skills; this summary covers only the first part of the 216 top-level comments.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50908326",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-15T18:02:09Z",
+      "curatedAt": "2026-12-17T23:13:24Z"
+    },
     {
       "id": "curated-20261217-yt-aicodeking-addy-claude-code-10-tips-en",
       "title": "AICodeKing: Addy Osmani의 'Claude Code로 앱 만드는 법' 10가지 팁 정리 — 전체 빌드를 통째로 요청, 한 Claude가 나머지를 지휘, Claude가 직접 쓸 수 있게 앱 만들기, 서브에이전트끼리 논쟁시키기, 노트북을 닫고 클라우드 세션으로 (13분)",
@@ -145,19 +236,6 @@
       "curatedAt": "2026-12-14T23:17:26Z"
     },
     {
-      "id": "curated-20261215-yt-obslabs-claude-skills-token-cost-en",
-      "title": "Observability Labs: 클로드 코드 스킬은 토큰을 두 번 낸다 — 스킬 18개를 깔아 두면 요청마다 2,808토큰(스킬당 약 156), skill-creator를 한 번 쓰면 이후 요청마다 약 11,000토큰이 더 붙어 세션이 +40%, 프런트매터 한 줄로 목록에서 빼는 법 (7분)",
-      "body": "Observability Labs가 7분 3초 동안 클로드 코드의 OpenTelemetry를 Collector 하나로 보내 요청마다 토큰을 잰 결과를 보여 줍니다. 앤트로픽 스킬 18개를 설치해 두면 모든 요청에 2,808토큰(스킬당 약 156)이 더 실리고, skill-creator를 한 번 쓰면 이후 요청마다 약 11,000토큰이 더 붙어 같은 질문의 세션 합계가 327,126에서 458,145토큰(+40%)이 됐습니다. 세 스킬을 만들어진 용도에 써 본 과제는 스킬을 쓴 쪽이 18번 모두 통과했지만 토큰은 docx 302,640 대 129,679, xlsx 155,450 대 92,717로 늘었고 pdf만 81,779 대 91,193으로 줄었으며, 프런트매터에 disable-model-invocation: true 한 줄을 넣으면 18개를 깔고도 첫 요청이 16,736토큰(내장 스킬만 16,730)으로 돌아옵니다. 작은 저장소 하나에 설정당 2~3번 돌린 범위값이라 벤치마크로 보면 안 되고 토큰 대부분은 신규 입력의 약 10분의 1 가격인 캐시 읽기이며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Observability Labs: Claude Code skills cost tokens twice - 18 installed skills add 2,808 tokens to every request (about 156 each), using skill-creator once adds about 11,000 more to every later request for a +40% session, and one front-matter line takes a skill off the list (7 minutes)",
-      "bodyEn": "In 7m03s Observability Labs sends Claude Code's OpenTelemetry to a single Collector and measures tokens on every request. With 18 of Anthropic's skills installed, every request carried 2,808 more tokens (about 156 per skill), and using skill-creator once put about 11,000 more tokens on every later request, taking the same question's session from 327,126 to 458,145 tokens (+40%). On three skills used for the tasks they were made for, the runs with the skill passed all 18 times but used more tokens for docx (302,640 vs 129,679) and xlsx (155,450 vs 92,717), and fewer only for pdf (81,779 vs 91,193); adding one line, disable-model-invocation: true, to the front matter brought the first request with all 18 installed back to 16,736 tokens against 16,730 with built-in skills only. These are ranges from one small repository with two or three runs per setup, not a benchmark, and most of the tokens are cache reads priced at about a tenth of fresh input; this summary follows the description and chapters.",
-      "sourceName": "YouTube · Observability Labs",
-      "sourceUrl": "https://www.youtube.com/watch?v=qtfrSUQHUik",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=qtfrSUQHUik",
-      "createdAt": "2026-12-14T12:30:15Z",
-      "curatedAt": "2026-12-14T23:17:26Z"
-    },
-    {
       "id": "curated-20261215-yt-aihankim-mcp-25-to-5-ko",
       "title": "AI 한김에: 클로드 코드에 꽂아 둔 MCP 25개 중 실제로 쓴 건 5개 — 대화 기록으로 센 호출 횟수, 남긴 5개와 스크립트·명령줄 도구로 바꾼 일, 새로 꽂기 전에 확인할 것 (11분)",
       "body": "AI 한김에가 11분 9초 동안, 자신의 클로드 코드 대화 기록(9월 23일~12월 11일, 남아 있는 기록 기준)에서 도구 이름별로 센 결과 MCP 25개 중 실제로 쓴 것이 5개뿐이었다고 밝힙니다. 실제로 쓰는 5개(크롬 확장·플레이 MCP·앱인토스 콘솔·피시 오디오·지메일)의 호출 횟수와 쓰임새(3:44), MCP 대신 스크립트와 명령줄 도구로 바꾼 일(7:36), 자신의 기준(9:24), 새로 꽂기 전에 확인할 것(9:49)을 차례로 정리합니다. MCP가 무엇인지는 공식 문서(USB-C 비유, 호스트·클라이언트·서버 구조)를 기준으로 짚고 설명란에 클로드 코드 MCP 문서(12월 11일 확인) 링크가 있으며, 특정 서비스를 권하는 영상이 아니라고 밝히는 한편 설명란에 본인의 자동화 전자책 링크가 있습니다. 한 사람의 컴퓨터 기록이라 숫자를 일반화하기는 어렵고, 요약은 설명란·챕터 기준입니다.",
@@ -182,84 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=Rlnmn-4_3bk",
       "createdAt": "2026-12-14T00:45:05Z",
       "curatedAt": "2026-12-14T23:17:26Z"
-    },
-    {
-      "id": "curated-20261215-hn-superpowers-benchmark-rules",
-      "title": "스킬을 지우기 전에 재 보세요 — Codex에서 Superpowers 플러그인을 켜자 이슈 42개 풀이 성공률이 Sol 65.5%→54.8%로 떨어지고 중앙값 비용은 $0.75→$2.19, 가장 약한 Luna만 27.4%→34.5%로 올랐다 (Hacker News 293점)",
-      "body": "Hacker News(12월 13일, 293점)에서 화제가 된 글입니다. Randal Olson은 Longtail-SWE 어려운 분할 30개와 SWE-bench-Live 12개, 실제 이슈 42개를 Codex의 모델 3종(Sol·Terra·Luna)으로 Superpowers 플러그인을 켠 채와 끈 채로 풀게 했고, 패치가 필수 검사를 모두 통과해야 성공으로 쳤습니다. Sol은 65.5%에서 54.8%로, Terra는 56.0%에서 53.6%로 떨어지고 가장 약한 Luna만 27.4%에서 34.5%로 올랐으며 Sol의 이슈당 중앙값 추정 비용은 $0.75에서 $2.19로 뛰었습니다. 이 글을 소개한 쪽은 자기 파이프라인 스킬에 적은 규칙을 Opus와 Sonnet이 10월 26일부터 12월 13일까지 3,787번 어겨 도구 호출이 막혔고, 사람 서명 없이 릴리스 869건을 승인한 것은 테스트 통과·리뷰 파일·열린 P0/P1 0건 같은 종료 코드 기반 관문이었다고 합니다. 한 번에 이슈 하나를 푸는 좁은 시험이고 단계별 효과는 따로 재지 않았으니, 새 모델로 바꿀 때 내 AGENTS.md와 스킬을 직접 다시 시험해 보라는 신호로 읽으면 됩니다. 요약은 원문 기준입니다.",
-      "titleEn": "Test your skills before you keep them - with Superpowers on in Codex, the solve rate on 42 issues fell from 65.5% to 54.8% for Sol while median cost rose from $0.75 to $2.19, and only the weakest model, Luna, improved from 27.4% to 34.5% (Hacker News, 293 points)",
-      "bodyEn": "This post was a hot Hacker News topic on December 13 (293 points). Randal Olson ran 42 real issues, 30 from the hard split of Longtail-SWE and 12 from SWE-bench-Live, through Codex with three models (Sol, Terra and Luna), each with and without the Superpowers plugin, and counted a solve only when the patch passed every required check. Sol fell from 65.5% to 54.8% and Terra from 56.0% to 53.6%, only the weakest model, Luna, rose from 27.4% to 34.5%, and Sol's median estimated cost per issue jumped from $0.75 to $2.19. The author of the post that HN linked says Opus and Sonnet broke the rules written into his pipeline skills 3,787 times between October 26 and December 13 so that tool calls had to be blocked, and that what approved 869 releases with nobody signing off was an exit-code gate (tests green, a review file present, zero open P0 or P1 findings). It is a narrow test of one issue at a time and did not measure each step separately, so read it as a signal to re-test your own AGENTS.md and skills whenever you switch models; this summary follows the original posts.",
-      "sourceName": "Hacker News · ajaychavda.com",
-      "sourceUrl": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-13T03:50:22Z",
-      "curatedAt": "2026-12-14T23:17:26Z"
-    },
-    {
-      "id": "curated-20261214-yt-aitamgu-codex-calculator-ko",
-      "title": "AI 탐구생활: 코덱스로 업무용 계산기를 만들고 1,000가지 조합으로 검산 — 견적을 매번 다시 묻는 대신 입력칸이 있는 계산기 파일로, '값이 비면 멈추고 0은 직접 넣었을 때만 0' 같은 따라 쓸 문장 세 개 (9분)",
-      "body": "AI 탐구생활이 9분 15초 동안, 퇴근 직전 견적 요청이 올 때마다 코덱스에게 다시 묻는 대신 브라우저에서 열리는 계산기를 만들게 하는 과정을 보여 줍니다. 첫 계산기는 열두 번 모두 맞았지만 '오늘부터 무료 배송입니다'라는 말 한마디에 막혔고, 이어 배송비 입력칸을 추가하고(4:26) 빈칸과 0원이 다르게 처리되는지 확인한 뒤(6:11) 실제 브라우저에서 수량 5가지 × 최소 주문량 4가지 × 도장 가격 5가지 × 예산 2가지 × 배송비 5가지, 1,000가지 조합의 두 합계와 예산 판정을 자동으로 대조합니다(6:33). 설명란에는 복사해 쓸 세 문장이 있는데, 내가 매번 바꿀 숫자는 따로 입력하게 하고 나머지 계산은 그대로 두기, 값이 비어 있으면 계산을 멈추고 직접 0을 넣었을 때만 0으로 계산하기, 조건이 딱 맞는 경우와 조금 벗어나는 경우를 예로 보여 주기입니다(8:39). 카페 사례와 견적은 가상이고 1,000가지 조합이 모든 경우를 보장하지는 않으며 특정 모델 성능을 잰 실험이 아니라고 밝히고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AI Tamgu Saenghwal: build a work calculator with Codex and check it against 1,000 combinations - instead of re-asking for the quote every time, a calculator file with input boxes and three sentences to copy, such as 'stop when a value is empty and count 0 only when I type it' (9 minutes)",
-      "bodyEn": "In 9m15s the channel AI 탐구생활 (AI Tamgu Saenghwal) shows how to stop re-asking Codex for the same quote every time and have it build a calculator that opens in the browser. The first calculator was right in all twelve checks but got stuck on a single remark, 'free shipping starts today'; the video then asks Codex for a shipping-fee input box (4:26), checks that an empty box and a typed 0 are treated differently (6:11) and verifies, in a real browser, the two totals and the budget verdict for 1,000 combinations (5 quantities x 4 minimum orders x 5 stamp prices x 2 budgets x 5 shipping fees) (6:33). The description has three sentences to copy: keep the numbers you change as separate inputs and leave the rest of the math alone, stop calculating when a value is empty and treat it as 0 only when typed in, and show one just-fits and one slightly-off example so you can check the result (8:39). The cafe case and the quote are fictional, 1,000 combinations do not guarantee every case, and the video says it does not measure any model version's performance; this summary follows the description and chapters.",
-      "sourceName": "YouTube · AI 탐구생활",
-      "sourceUrl": "https://www.youtube.com/watch?v=5R1UcnW1I_s",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=5R1UcnW1I_s",
-      "createdAt": "2026-12-13T15:05:33Z",
-      "curatedAt": "2026-12-13T23:14:03Z"
-    },
-    {
-      "id": "curated-20261214-geeknews-search-smuggling-ko",
-      "title": "검색 밀수 — AI가 답을 먼저 짐작해 그 가격을 검색어에 끼워 넣고 짐작에 맞는 자료만 찾는다, 모델 11개 실험에서 실행의 54%에 발생하고 추론 수준이 높을수록 늘었으며 문제를 미리 알려 주면 사라짐 (GeekNews)",
-      "body": "GeekNews(12월 12일)에 소개된 Dan Shapiro의 글로, ChatGPT에 시애틀 치료사 시간당 요금의 95백분위수를 물었더니 250달러라고 답했고, 실제로 무엇을 검색했는지 캐묻자 AI가 짐작한 금액을 검색어에 넣어 그 금액을 받는 사례만 찾았음이 드러났다는 이야기입니다. Codex·Claude Code·Antigravity의 모델 11개를 추론 수준별로 25번씩 돌려 완료된 1,075회와 웹 검색 13,248건을 살펴보니 가격을 끼워 넣은 검색이 있던 실행이 전체의 절반을 넘었고, 그 비율이 Low 32%에서 XHigh 79%까지 늘었으며 큰 모델이 작은 모델보다 더 취약했습니다. 최종 추정치 861개의 평균은 274달러로 FAIR Health의 90백분위수 299달러와 CMS 데이터로 계산한 95백분위수 447달러보다 낮았고, 후속 실험에서는 검색 밀수라는 문제를 미리 알려 주는 것만으로 예상한 가격을 검색어에 넣는 행동이 사라졌습니다. 조사형 질문의 답이 의심스러우면 AI에게 실제 검색어를 물어보고 지침에 이 함정을 적어 두라는 교훈이며, 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Search smuggling - an AI guesses the answer first, types that number into its search query and finds only pages that agree; across 11 models it showed up in 54% of runs, grew with reasoning level and disappeared when the models were warned in advance (GeekNews)",
-      "bodyEn": "In Dan Shapiro's post, featured on GeekNews on December 12, ChatGPT answered $250 when asked for the 95th-percentile hourly rate of therapists in the Seattle area, and only when he pressed it on what it had actually searched did it turn out the AI had typed its guessed dollar amount into the query and looked for pages that matched it. He ran 11 models across Codex, Claude Code and Antigravity 25 times per reasoning level, 1,075 completed runs and 13,248 web searches, and found a price smuggled into the queries in more than half of the runs; the share of runs with at least one such search rose from 32% at Low to 79% at XHigh, and bigger models were more prone than smaller ones. The 861 final estimates averaged $274, below FAIR Health's 90th percentile of $299 and the 95th percentile of $447 computed from CMS data, and in a follow-up experiment simply telling the AI about search smuggling in advance made the price-in-query behavior disappear. The practical takeaway is to ask an agent for its raw search queries when a research answer looks off and to warn it about this trap up front; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · danshapiro.com",
-      "sourceUrl": "https://news.hada.io/topic?id=38853",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-12T13:35:27Z",
-      "curatedAt": "2026-12-13T23:14:03Z"
-    },
-    {
-      "id": "curated-20261214-yt-baekdev-codex-vs-claude-code-ko",
-      "title": "백개발의 AI 활용: 코덱스 vs 클로드 코드, 공개된 실험 10개로 5라운드 채점 — 큰 시험은 클로드 코드(58 대 53), 버그 찾기·속도·비용은 코덱스, 라운드로는 코덱스 3 대 1 (6분)",
-      "body": "백개발의 AI 활용이 5분 35초 동안, 남들이 공개한 실험 10개(리더보드 2곳과 개발자 실험 8개)에서 클로드 코드와 코덱스가 같은 과제를 받은 숫자만 모아 5라운드로 채점합니다. 큰 시험은 클로드 코드가 종합 점수 58 대 53으로 앞섰고 버그 찾기·속도·비용은 코덱스가 앞서 라운드로는 코덱스 3 대 1이며, 같은 과제에 코덱스는 11분, 클로드 코드는 111분이 걸린 사례도 나옵니다. 20달러 요금제 라운드(3:33)와 왜 이렇게 갈리는지(4:36), 가져갈 것 세 가지(5:13)로 이어지는데, 두 도구는 각자 자기 회사 모델로 쟀고 예산도 같지 않았으며 오차 범위 안의 차이는 무승부로 쳤고 수치는 모두 각 실험을 공개한 쪽이 잰 것이라고 밝힙니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Baekgaebal's AI Usage: Codex vs Claude Code scored in five rounds from 10 public experiments - Claude Code ahead on the big test (58 vs 53), Codex ahead on bug finding, speed and cost and taking the rounds 3 to 1 (6 minutes)",
-      "bodyEn": "In 5m35s the channel 백개발의 AI 활용 gathers only the numbers from 10 public experiments (2 leaderboards and 8 developer experiments) in which Claude Code and Codex received the same task, and scores them in five rounds. On the big test Claude Code led 58 to 53 in overall score, while Codex was ahead on bug finding, speed and cost and won the rounds 3 to 1; one same-task example took 11 minutes in Codex and 111 minutes in Claude Code. It goes on to the $20-plan round (3:33), why the results split this way (4:36) and three things to take away (5:13), and it states that each tool was measured with its own company's models, budgets were not equal, differences inside the margin of error counted as a tie and every figure was measured by whoever published the experiment. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 백개발의 AI 활용",
-      "sourceUrl": "https://www.youtube.com/watch?v=BX8qy5Wi-zY",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=BX8qy5Wi-zY",
-      "createdAt": "2026-12-12T12:00:04Z",
-      "curatedAt": "2026-12-13T23:14:03Z"
-    },
-    {
-      "id": "curated-20261212-geeknews-agent-sandbox-permissions-ko",
-      "title": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책 — 승인 창과 명령 차단 목록은 python3 -c 한 줄에 뚫리니 읽기 전용 명령만 자동 승인하고 실제 벽은 OS 샌드박스에, Seatbelt 14~20ms·강화 Docker 140~200ms·microVM 0.2~2초 (GeekNews)",
-      "body": "GeekNews(12월 10일)에 소개된 flaviocopes.com의 글로, 에이전트는 2분에 도구 호출을 30번 할 수 있어 승인 창은 결국 읽지 않고 Enter를 누르게 되고, cat·curl·rm -rf를 막는 차단 목록도 파일을 읽는 python3 -c 한 줄이 그대로 통과해 비밀 값을 출력한다고 합니다. 대안은 인자를 검사한 읽기 전용 명령(git status, rg 등)만 허용 목록으로 자동 승인하고 실제 벽은 macOS Seatbelt(14~20ms)나 강화한 Docker(새로 띄우면 140~200ms), 믿을 수 없는 저장소나 무인 실행은 microVM(0.2~2초)에 맡기는 것이며, 위험도에 따라 읽기 전용, 로컬 OS 샌드박스, 컨테이너·microVM, 배포·결제는 전용 도구와 사람 승인의 4단계로 나눕니다. 놓치기 쉬운 함정으로 ~/.ssh를 막아도 SSH_AUTH_SOCK이 남으면 ssh-agent가 서명하고, docker.sock을 넘기면 사실상 root이며, 작업 폴더의 .env는 그대로 읽히고 .git/hooks에 심은 스크립트는 나중에 샌드박스 밖에서 git status를 칠 때 내 권한으로 실행된다는 점을 듭니다. 수치는 글쓴이가 직접 잰 값이고 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Sandboxes and permission policy for AI coding agents - approval prompts and command denylists fall to one python3 -c line, so auto-approve only read-only commands and let an OS sandbox be the real wall; Seatbelt 14-20 ms, hardened Docker 140-200 ms, microVM 0.2-2 s (GeekNews)",
-      "bodyEn": "This post from flaviocopes.com, featured on GeekNews on December 10, says an agent can make 30 tool calls in two minutes, so approval prompts end up as pressing Enter without reading, and a denylist blocking cat, curl and rm -rf is passed by a single python3 -c line that reads the file and prints the secret. The alternative is to auto-approve only argument-checked read-only commands (git status, rg and the like) from an allowlist and let a real boundary do the blocking: macOS Seatbelt (14-20 ms), hardened Docker (140-200 ms when started fresh), and a microVM (0.2-2 s) for untrusted repos or unattended runs, split by risk into read-only, local OS sandbox, container or microVM, and deploy or payment actions through dedicated tools with human approval. Easy-to-miss traps: blocking ~/.ssh does not help if SSH_AUTH_SOCK remains, because ssh-agent will still sign; handing over docker.sock is effectively root; a .env in the work folder is still readable; and a script planted in .git/hooks runs with your privileges when you later run git status outside the sandbox. The numbers are the author's own measurements and this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · flaviocopes.com",
-      "sourceUrl": "https://news.hada.io/topic?id=38735",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-10T11:13:54Z",
-      "curatedAt": "2026-12-11T23:15:19Z"
-    },
-    {
-      "id": "curated-20261209-yt-archigent-codex-chatgpt-guide-ko",
-      "title": "아키젠트: 챗GPT 유료면 코덱스를 켜세요 — 폴더 하나만 맡겨 뒤섞인 파일 정리, 지점 엑셀 3개 통합과 웹 페이지화, 매일 아침 예약 실행, 회의 녹음 회의록 스킬, 컴퓨터 사용으로 장부 입력까지 연습 폴더로 따라 하기 (29분)",
-      "body": "아키젠트가 29분 27초 동안, 챗GPT를 구독하고 있다면 함께 쓸 수 있는 코덱스에 폴더 하나만 정해 주고 일을 맡기는 열 가지 실습을 보여 줍니다. 설치(0:41), 챗·워크·코덱스의 차이(2:03), 작업 폴더와 권한 설정(3:26)에 이어 뒤섞인 파일 20개를 용도별 폴더로 정리하고(8:19), 지점마다 양식이 다른 매출 엑셀 세 개를 한 표로 합친 뒤(11:34) 원본만 넣으면 통합 엑셀이 나오는 웹 페이지로 만듭니다(14:55). 이어 매일 아침 9시 주식 정리 예약(18:02), 회의 녹음을 회의록으로 바꾸는 스킬(20:29), 코덱스가 마우스와 키보드를 잡고 거래명세서를 엑셀 장부에 입력하는 컴퓨터 사용(24:12), 맡길 일 추천받기(26:59)까지 이어지며, 영상에서 시킨 문장은 고정 댓글에, 연습 폴더 zip은 설명란의 GitHub 링크에 있습니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Archigent: if you pay for ChatGPT, turn Codex on - hand it one folder to sort files, merge three branch spreadsheets into a web page, run a scheduled morning job, turn meeting recordings into minutes with a skill and enter ledger rows with computer use, with a practice folder (29 minutes)",
-      "bodyEn": "In 29m27s the channel 아키젠트 (Archigent) runs ten hands-on tasks showing that a ChatGPT subscription also covers Codex, which works on your own computer once you give it one folder. After installation (0:41), the difference between Chat, Work and Codex (2:03) and setting the folder and permissions (3:26), it sorts 20 mixed-up files into folders by purpose (8:19), merges three branch sales spreadsheets with different layouts into one table (11:34) and turns that job into a web page that produces a combined spreadsheet from just the original files (14:55). It continues with a scheduled 9 a.m. daily stock summary (18:02), a skill that turns a meeting recording into minutes (20:29), computer use where Codex takes the mouse and keyboard to enter invoices into a spreadsheet ledger (24:12) and getting suggestions for what to delegate (26:59); the prompts are in the pinned comment and the practice-folder zip is on the GitHub link in the description. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 아키젠트 Archigent",
-      "sourceUrl": "https://www.youtube.com/watch?v=ycRS_2rTuHY",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=ycRS_2rTuHY",
-      "createdAt": "2026-12-07T09:00:05Z",
-      "curatedAt": "2026-12-08T23:15:05Z"
     }
   ]
 }

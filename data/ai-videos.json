@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-17T00:44:51Z",
+  "generatedAt": "2026-12-17T23:13:24Z",
   "videos": [
+    {
+      "id": "vid-ugon-ailabs-freefall-voice-computer-use",
+      "youtubeId": "uGon_IFPOpc",
+      "category": "usecase",
+      "title": "OpenAI Skydive의 무료 오픈소스 대안 Freefall — Claude Code 요금제로 말로 Mac 조작하기",
+      "titleEn": "This New Release Just Gave Claude Code Its Own Skydive",
+      "descKo": "Freefall 설치와 권한 4개, 바꿀 설정 3가지(일시 정지 1.5초·Sonnet·최대 80단계), 사용자 지침, Reddit 조사·구글 로그인 설정·런칭 사이트 게시 사용 예 (13분, 영어, 설명란·챕터 기준, 후원·홍보 포함).",
+      "descEn": "Installing Freefall and turning on four permissions, three settings to change (1.5 s pause, Sonnet, 80 max steps), custom instructions and use cases such as Reddit research, Google sign-in setup and posting on launch sites (13 minutes; summarized from the description and chapters; includes sponsorship and promotion).",
+      "channel": "AI LABS",
+      "publishedAt": "2026-12-17T15:25:13Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "vid-tx5x-seanai-self-improving-agents",
+      "youtubeId": "Tx5XOjJhdQ8",
+      "category": "lecture",
+      "title": "자기 개선 AI 에이전트 21분 정리 — 메모리·스킬·코드·모델, 그리고 eval이라는 브레이크",
+      "titleEn": "You Can Learn Self-Improving AI Agents In 21 Min | Memory, Skills, Code, Model, Eval",
+      "descKo": "에이전트가 바꿀 수 있는 네 가지(메모리·스킬·코드·모델), 스스로 쓴 스킬이 SkillsBench에서 점수를 낮춘 이유, 일이 틀어진 사례, keep-or-revert eval 게이트, 코딩·법률·고객 서비스·노트에서 돈이 되는 세 가지 시험 (22분, 영어, 설명란·챕터 기준, 강좌 홍보 포함).",
+      "descEn": "The four things an agent can change (memory, skills, code, model), why self-written skills lowered SkillsBench scores, cases where it broke, the keep-or-revert eval gate and the three tests where it pays in coding, legal, customer service and notes (22 minutes; summarized from the description and chapters; promotes the author's course).",
+      "channel": "Sean's AI Stories",
+      "publishedAt": "2026-12-16T20:34:43Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "vid-op0p-openchamber-run-agents-at-once",
+      "youtubeId": "OP0p6JtioDg",
+      "category": "tip",
+      "title": "코딩 에이전트 여러 개를 동시에 돌리는 세 가지 방법 — 서브에이전트·git 워크트리·클라우드 에이전트",
+      "titleEn": "Run Multiple AI Coding Agents at Once: Subagents, Git Worktrees, Cloud Agents",
+      "descKo": "읽기는 서브에이전트, 구현은 워크트리별 세션, 테스트는 클라우드 에이전트에 맡기는 CSV 내보내기 예제로 시작 전에 정할 것, 워크트리가 공유하는 것, diff 세 개 리뷰와 하나씩 병합, 비용을 짚습니다 (11분, 영어, 설명란·챕터 기준, 자사 도구 홍보 포함).",
+      "descEn": "A CSV-export example with subagents doing the reading, worktree sessions building and a cloud agent writing tests, covering what to settle first, what worktrees share, reviewing three diffs and merging one at a time, and cost (11 minutes; summarized from the description and chapters; promotes the channel's own tool).",
+      "channel": "OpenChamber",
+      "publishedAt": "2026-12-16T15:36:36Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "vid-y5nr-hurdai-joseon-squad-ko",
+      "youtubeId": "y5NRCaUdl8w",
+      "category": "usecase",
+      "title": "게임 개발이 처음인데 코덱스·클로드 코드로 1달 만에 대만 앱스토어 유료 RPG 2위 게임을 만든 과정",
+      "titleEn": "How I Built a Game That Hit No. 2 Paid RPG in Taiwan's App Store in One Month (Revenue Disclosed)",
+      "descKo": "100시간 웹 게임 챌린지에서 2D 조선 민화 도트로 방향을 꺾은 과정, 'HTML 금지' 규칙, 페이블 5.2·Veo 도트·모션 파이프라인, 봇 시뮬레이션 밸런싱, 광고·인앱결제 없는 유료 출시와 수익 대시보드 (13분, 설명란·챕터 기준, 본인 게임 링크 포함).",
+      "descEn": "From a 100-hour web-game challenge to 2D Joseon folk-painting pixel art: the 'no HTML' rule, a Fable 5.2 and Veo pipeline for pixel art and motion, bot-simulation balancing, a paid launch with no ads or in-app purchases and the revenue dashboard (13 minutes, Korean; summarized from the description and chapters; links their own game).",
+      "channel": "허드 AI",
+      "publishedAt": "2026-12-16T14:43:34Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
+    {
+      "id": "vid-1gn7-kimflip-3d-game-graphics-ko",
+      "youtubeId": "1GN7BjoTvnU",
+      "category": "usecase",
+      "title": "AI로 3D 게임 그래픽 하루 만에 갈아엎는 워크플로 — 빌드 에이전트와 평가 에이전트",
+      "titleEn": "Overhauling 3D Game Graphics with AI in One Day: The Workflow (Fable 5.2 vs GPT-6.3 Astra with Tripo)",
+      "descKo": "3D 툴 없이 말로만 시켜 그림 한 장에서 시작해 빌드 에이전트와 평가 에이전트로 검증하고, 캐릭터 시트와 Tripo, 배경 편법, Fable 5.2와 GPT-6.3 Astra 비교까지 (16분, 설명란·챕터 기준, 제휴 링크 포함).",
+      "descEn": "Starting from one picture and working only by talking, with a build agent and an evaluator agent as the check, then character sheets with Tripo, a background shortcut and a Fable 5.2 vs GPT-6.3 Astra comparison (16 minutes, Korean; summarized from the description and chapters; includes an affiliate link).",
+      "channel": "김플립 - LLM 코딩",
+      "publishedAt": "2026-12-16T08:00:25Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
     {
       "id": "vid-zipt-aicodeking-addy-claude-code-10-tips",
       "youtubeId": "ZI-ptTg3tDE",
@@ -86,30 +146,6 @@
       "addedAt": "2026-12-17T00:44:51Z"
     },
     {
-      "id": "vid-mipt-ibm-bmad-vs-gsd",
-      "youtubeId": "-Mip_TAht3M",
-      "category": "lecture",
-      "title": "BMAD vs GSD, 에이전트 코딩에는 무엇이 더 나을까",
-      "titleEn": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
-      "descKo": "큰 코딩 작업이 에이전트에서 무너지는 이유를 짚고 BMAD와 GSD를 계획·명세·서브에이전트·컨텍스트 엔지니어링 기준으로 나란히 비교해 BMAD·GSD·둘 다 아님 중 고르는 기준까지 (9분, 영어, 설명란·챕터 기준).",
-      "descEn": "Why big coding tasks overwhelm agents, then BMAD and GSD compared side by side on planning, specs, subagents and context engineering, with a way to choose BMAD, GSD or neither (9 minutes; summarized from the description and chapters).",
-      "channel": "IBM Technology",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-32bq-craftzdog-agent-friendly-monorepo",
-      "youtubeId": "32bQj6giCIg",
-      "category": "usecase",
-      "title": "에이전트 친화적 모노레포로 바꿨더니 일주일 만에 버그 55개를 고쳤습니다",
-      "titleEn": "How I fixed 55 bugs in a week by making my monorepo more agent friendly",
-      "descKo": "에이전트가 가까운 곳만 고치는 문제를 규칙 추가 대신 기능별 디렉터리, import 경계 린트, 엄격한 린트 규칙, 린트 수정 전에 쓴 테스트로 푼 과정과 잘 안 풀린 점 (12분, 영어, 설명란·챕터와 블로그 기준, 앱 홍보 링크 포함).",
-      "descEn": "How an Inkdrop developer stopped agents from taking the nearest fix by regrouping code by feature, enforcing import boundaries and strict rules with lint and writing tests before the lint fixes instead of adding more rules, plus what didn't go smoothly (12 minutes; summarized from the description, chapters and blog post; links his app).",
-      "channel": "Takuya Matsuyama (craftzdog)",
-      "publishedAt": "2026-12-14T22:00:03Z",
-      "addedAt": "2026-12-14T23:17:26Z"
-    },
-    {
       "id": "vid-fend-kimjibaek-rules-memory-ko",
       "youtubeId": "feNdhP3Cs0w",
       "category": "tip",
@@ -134,18 +170,6 @@
       "addedAt": "2026-12-14T23:17:26Z"
     },
     {
-      "id": "vid-jtz5-aihankim-mcp-25-to-5-ko",
-      "youtubeId": "JTz5jlIdBlA",
-      "category": "tip",
-      "title": "클로드코드 MCP, 25개 꽂아 두고 실제로 쓰는 건 5개였습니다",
-      "titleEn": "I Plugged 25 MCP Servers into Claude Code and Actually Used Only 5",
-      "descKo": "대화 기록으로 센 MCP 호출 횟수, 실제로 쓰는 5개(크롬 확장·플레이 MCP·앱인토스 콘솔·피시 오디오·지메일), MCP 대신 스크립트와 명령줄 도구로 바꾼 일, 새로 꽂기 전에 확인할 것 (11분, 설명란·챕터 기준, 전자책 링크 포함).",
-      "descEn": "MCP call counts taken from his chat history, the five he really uses (Chrome extension, Play MCP, Apps in Toss console, Fish Audio, Gmail), what he replaced with scripts and command-line tools and what to check before plugging in a new one (11 minutes, Korean; summarized from the description and chapters; links the author's e-book).",
-      "channel": "AI 한김에",
-      "publishedAt": "2026-12-14T10:00:19Z",
-      "addedAt": "2026-12-14T23:17:26Z"
-    },
-    {
       "id": "vid-rlnm-devfest-incheon-coding-agent-lies-ko",
       "youtubeId": "Rlnmn-4_3bk",
       "category": "lecture",
@@ -156,30 +180,6 @@
       "channel": "Hyunuk's Cloud, Data & AI",
       "publishedAt": "2026-12-14T00:45:05Z",
       "addedAt": "2026-12-14T23:17:26Z"
-    },
-    {
-      "id": "vid-5r1u-aitamgu-codex-calculator-ko",
-      "youtubeId": "5R1UcnW1I_s",
-      "category": "usecase",
-      "title": "코덱스 사용법, 내 업무용 계산기를 만들고 1,000가지로 검산해 봤습니다",
-      "titleEn": "How to Use Codex: I Built a Work Calculator and Checked It with 1,000 Combinations",
-      "descKo": "코덱스에 견적을 매번 다시 묻는 대신 입력칸이 있는 계산기 파일을 만들게 하고, 배송비 입력칸 추가·빈칸과 0원 구분·1,000가지 조합 자동 검산·복사해 쓸 세 문장까지 (9분, 설명란·챕터 기준, 가상 사례).",
-      "descEn": "Instead of re-asking Codex for a quote each time, have it build a calculator file with input boxes, then add a shipping-fee box, tell an empty box from a typed 0, auto-check 1,000 combinations and copy three prompt sentences (9 minutes, Korean; summarized from the description and chapters; fictional case).",
-      "channel": "AI 탐구생활",
-      "publishedAt": "2026-12-13T15:05:33Z",
-      "addedAt": "2026-12-13T23:14:03Z"
-    },
-    {
-      "id": "vid-g0c1-aneundev-vibe-masterclass-ko",
-      "youtubeId": "g0c1YEPpTmM",
-      "category": "lecture",
-      "title": "[5시간반] 바이브코딩 기본기 마스터클래스 2027 ver | 바이브코딩PT 과정 전부 무료 공개",
-      "titleEn": "[5.5 Hours] Vibe Coding Fundamentals Masterclass (2027 Ver.): The Whole Vibe Coding PT Course, Free",
-      "descKo": "프론트엔드·백엔드·데이터베이스·배포(DNS, CDN)·모바일 앱·보안부터 클로드 코드 입문, 필수 스킬 6개, 토큰 절약 팁 52가지, 하네스 엔지니어링까지 14개 파트 (5시간 20분, 설명란·챕터 기준, 멤버십 PDF 안내 포함).",
-      "descEn": "Fourteen parts from frontend, backend, databases, deployment (DNS, CDN), mobile apps and security through a Claude Code intro, six must-have skills, 52 token-saving tips and harness engineering (5 hours 20 minutes, Korean; summarized from the description and chapters; includes a membership PDF offer).",
-      "channel": "아는개발자",
-      "publishedAt": "2026-12-07T11:51:26Z",
-      "addedAt": "2026-12-11T23:15:19Z"
     }
   ]
 }
