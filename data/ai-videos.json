@@ -1,6 +1,90 @@
 {
-  "generatedAt": "2026-12-17T23:13:24Z",
+  "generatedAt": "2026-12-18T23:15:17Z",
   "videos": [
+    {
+      "id": "vid-o4ic-blipblip-slotbound-vibe-experiment-ko",
+      "youtubeId": "o4icFPycd3w",
+      "category": "usecase",
+      "title": "첫 주 18억 '슬롯바운드' 같은 장르, AI한테 16분 맡겼더니 — 바이브코딩 실험",
+      "titleEn": "I Gave AI 16 Minutes to Make a Game Like 'Slotbound', Which Made About $1.33M in Its First Week (Vibe Coding Experiment)",
+      "descKo": "기획서만 준 1차 8분과 화면 구조·나노바나나 그림 1장을 준 2차의 차이, AI 작업 16분·추가 결제 0원·사람이 쓴 코드 0줄, 자동 플레이 봇 테스트 기록, AI가 못 한 것과 팁 3가지 (4분, 설명란·챕터 기준).",
+      "descEn": "The gap between a first 8-minute try from a design doc alone and a second try with a screen layout and one Nano Banana picture, 16 minutes of AI work, no extra spend, zero lines of human code, the bot-test log, what the AI could not do and three tips (4 minutes, Korean; summarized from the description and chapters).",
+      "channel": "블립블립",
+      "publishedAt": "2026-12-18T09:00:15Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-gikg-natee-agent-terms-15-ko",
+      "youtubeId": "GikgGBkEszE",
+      "category": "lecture",
+      "title": "상위 1%만 아는 Claude Code·Codex 작동 원리 — AI 에이전트 핵심 용어 15가지 총정리",
+      "titleEn": "How Claude Code and Codex Really Work: 15 Core AI Agent Terms in One Video",
+      "descKo": "에이전트·작업·도구·권한·세션·압축·서브 에이전트·멀티 에이전트·작업 공간·메모리·지침·룰·훅·스킬·하네스 15개 용어를 채팅만 써 온 사람도 일을 제대로 맡길 수 있게 한 번에 정리 (27분, 설명란·챕터 기준).",
+      "descEn": "Fifteen terms in one pass - agent, task, tool, permission, session, compaction, subagent, multi-agent, workspace, memory, instructions, rules, hooks, skills and harness - so that people who have only chatted with AI can delegate work properly (27 minutes, Korean; summarized from the description and chapters).",
+      "channel": "네이티",
+      "publishedAt": "2026-12-18T08:00:20Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-dkah-silvalley-chief-of-staff-ko",
+      "youtubeId": "dKahIpCWuhg",
+      "category": "usecase",
+      "title": "내가 병목인 이유 — 실리콘밸리 엔지니어가 에이전트 수십 개를 비서실장 세션 하나로 관리하는 법 (Chief of Staff 스킬)",
+      "titleEn": "Why I Am the Bottleneck: How a Silicon Valley Engineer Manages Dozens of Agents Through One Chief of Staff Session",
+      "descKo": "비서 → 리드 → 워커 3층 구조, hook으로 비서의 write 권한 막기, Artifact 보고서와 Agent Inbox 대시보드, 로컬 DB·GitHub 이슈 트래킹, 모델 라우팅과 Claude·Codex 사용량 분산, 리뷰 모델 규칙까지 (28분, 설명란·챕터 기준, 강의·경품 홍보 포함).",
+      "descEn": "A three-layer chief of staff, lead and worker design, blocking the chief's write access with a hook, Artifact reports and an Agent Inbox dashboard, issue tracking with a local DB and GitHub Issues, model routing with Claude and Codex usage balancing and a rule on which models may review (28 minutes, Korean; summarized from the description and chapters; promotes a course and a giveaway).",
+      "channel": "실밸개발자",
+      "publishedAt": "2026-12-18T07:53:03Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-bv1f-simonscrapes-7-levels-claude",
+      "youtubeId": "Bv1fmIknjTU",
+      "category": "lecture",
+      "title": "Claude로 일하는 7단계 — 터미널에서 알아서 도는 뉴스레터까지, 단계마다 올라가는 습관",
+      "titleEn": "The 7 Levels of Building With Claude (and how to level up)",
+      "descKo": "영상을 주간 뉴스레터로 바꾸는 한 가지 일을 터미널, 프로젝트, 컨텍스트 작성, 규칙 작성, 자체 점검 체크리스트, 스킬 테스트, 예약 실행의 7단계로 돌려 보고 단계마다 올라가는 습관을 짚습니다 (17분, 영어, 설명란·챕터 기준, 커뮤니티 홍보 포함).",
+      "descEn": "Runs one job, turning a YouTube video into a weekly newsletter, seven ways - terminal, Projects, writing context, writing rules, a self-check checklist, testing skills and a schedule - with the one habit that moves you up at each level (17 minutes; summarized from the description and chapters; promotes the channel's community).",
+      "channel": "Simon Scrapes",
+      "publishedAt": "2026-12-17T16:30:36Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-ij3y-kantan-12-laws-ai-coding",
+      "youtubeId": "ij3yt5rBbyM",
+      "category": "tip",
+      "title": "시니어 엔지니어의 AI 코딩 12법칙 — 리뷰 병목 없이 AI 코드를 내보내는 법",
+      "titleEn": "The Senior Engineer's 12 Laws of AI Coding",
+      "descKo": "도구 권한 최소화, 임베딩 중복 탐지, 깨끗한 작업 트리, 깊은 인터페이스, 퍼징·뮤테이션 테스트, 긴 규칙 파일 금지, 보안 검사를 넣은 피드백 루프, 무한 재시도 금지까지 12가지 (23분, 영어, 설명란·챕터 기준).",
+      "descEn": "Twelve laws including least-privilege tool access, embedding-based duplicate detection, a clean working tree, deep interfaces, fuzzing and mutation testing, no long rules files, a feedback loop with security checks and no infinite retries (23 minutes; summarized from the description and chapters).",
+      "channel": "Kantan Coding",
+      "publishedAt": "2026-12-17T16:12:59Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-1ptk-firstcode-paseo-multi-ai-team-ko",
+      "youtubeId": "1pTkZzhuF1g",
+      "category": "tip",
+      "title": "클로드·코덱스·안티그래비티 따로 켜지 마세요 — 무료 앱 하나로 한 팀 묶는 법 (Paseo)",
+      "titleEn": "Stop Opening Claude, Codex and Antigravity Separately: Combine Them into One Team with a Free App (Paseo)",
+      "descKo": "구독 한도가 새는 이유, Orca·Herdr·T3 Code와 Paseo 비교, 주특기 분업·빈 코덱스 창 교차 검수·AGENTS.md 한도 바통 터치 3가지 패턴, 복사해 쓸 AGENTS.md 뼈대와 계정 정지 주의점 (9분, 설명란·챕터 기준).",
+      "descEn": "Why subscription limits leak, Paseo compared with Orca, Herdr and T3 Code, three patterns (specialty division of labor, cross-checking in a blank Codex window, handing over at a usage limit through AGENTS.md), a copy-ready AGENTS.md skeleton and account-suspension cautions (9 minutes, Korean; summarized from the description and chapters).",
+      "channel": "첫코드 | AI 바이브코딩",
+      "publishedAt": "2026-12-16T12:59:28Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
+    {
+      "id": "vid-t7wt-minjeong-ai-employee-claude-ko",
+      "youtubeId": "t7WtjilCPzA",
+      "category": "usecase",
+      "title": "AI 업무 자동화 20분이면 충분합니다 — AI 직원 채용부터 AI 사무실까지 (1인 사업가의 AI 에이전트)",
+      "titleEn": "[Claude Skills Shared] AI Work Automation in 20 Minutes: From Hiring an AI Employee to an AI Office",
+      "descKo": "직원 0명 1인 사업가가 Claude와 한 350건의 일을 채용·첫 출근·수습·정직원·인수인계·팀장 승진 6단계로 풀고, 일 하나에 스킬 하나·예약 작업·노션 기록·무료 AI 사무실 스킬까지 (22분, 설명란·챕터 기준, 노션 템플릿 홍보 포함).",
+      "descEn": "A one-person business with no staff walks through 350+ jobs done with Claude in six stages - hiring, first day, probation, full-time, handover and promotion - with one skill per task, scheduled tasks, Notion logging and a free AI office skill (22 minutes, Korean; summarized from the description and chapters; promotes Notion templates).",
+      "channel": "시간기획자 최민정",
+      "publishedAt": "2026-12-16T11:28:21Z",
+      "addedAt": "2026-12-18T23:15:17Z"
+    },
     {
       "id": "vid-ugon-ailabs-freefall-voice-computer-use",
       "youtubeId": "uGon_IFPOpc",
@@ -96,90 +180,6 @@
       "channel": "레인 | AI 바이브코딩",
       "publishedAt": "2026-12-16T08:00:21Z",
       "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-q0y7-zazencodes-ship-with-claude-code",
-      "youtubeId": "_q0y7oxFuxY",
-      "category": "usecase",
-      "title": "Claude Code로 소프트웨어를 출시하는 법 — 명세 주도 개발부터 /code-review·/security-review까지",
-      "titleEn": "How I Ship Software with Claude Code",
-      "descKo": "기능 명세 계획, 구현, /code-review, /security-review, 로컬 테스트, Claude Ship으로 출시, 머지·배포까지 한 흐름으로 보여 주는 명세 주도 개발 워크플로 (16분, 영어, 설명란·챕터 기준, Anthropic 후원·강의 홍보 포함).",
-      "descEn": "A spec-driven workflow from planning the feature spec and building to /code-review, /security-review, local testing, shipping with Claude Ship and merge-and-deploy (16 minutes; summarized from the description and chapters; sponsored by Anthropic; promotes his course).",
-      "channel": "ZazenCodes",
-      "publishedAt": "2026-12-16T17:00:08Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-xfba-owainlewis-deleted-all-claude-code-skills",
-      "youtubeId": "xFBAekrNIPs",
-      "category": "tip",
-      "title": "클로드 코드 스킬을 전부 지웠습니다 — 스킬 0개에서 시작하는 3단계 단순화",
-      "titleEn": "I Deleted ALL My Claude Code Skills",
-      "descKo": "코딩 스킬이 많을수록 최신 모델이 나빠진다는 근거(SWE-Skills-Bench 98개 중 92개 효과 없음)와 스킬 0개 시작, WORKFLOW.md 한 파일, 결정적 검사 스크립트로 옮기는 3단계, Uber식 ablation으로 리뷰 스킬 72줄을 54줄로 줄이기 (23분, 영어, 설명란·챕터 기준, 강의 홍보 포함).",
-      "descEn": "Why piling up coding skills can make frontier models worse (92 of 98 skills had no effect in SWE-Skills-Bench), then three levels - zero skills, one WORKFLOW.md file and a deterministic check script - plus trimming a review skill from 72 to 54 lines with Uber-style ablation (23 minutes; summarized from the description and chapters; promotes his course).",
-      "channel": "Owain Lewis - 100x Engineering",
-      "publishedAt": "2026-12-15T15:15:31Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-gmqi-ojs-homeserver-ai-workspace-ko",
-      "youtubeId": "gMQiTOmrUPc",
-      "category": "usecase",
-      "title": "노트북 하나로 집 서버 2대 굴리는 1인 개발자의 AI 작업환경 풀공개",
-      "titleEn": "A Solo Developer's AI Workspace: Running Two Home Servers from One Laptop",
-      "descKo": "노트북은 컨트롤 타워로만 쓰고 무거운 AI 코딩과 자동화는 M4 맥미니·N100 홈서버로 넘기는 Remote-First 환경: Tailscale CLI 무로그인 SSH, ssh -J 점프 호스트 백도어, OpenSpec·Codex·herdr, n8n·Notion, 아이폰 단축어 (8분, 설명란·챕터 기준).",
-      "descEn": "A Remote-First setup where the laptop is only a control tower and heavy AI coding and automation run on an M4 Mac mini and an N100 home server: Tailscale CLI login-free SSH, an ssh -J jump-host back door, OpenSpec, Codex and herdr, n8n and Notion, and iPhone Shortcuts (8 minutes, Korean; summarized from the description and chapters).",
-      "channel": "오준석의 생존코딩",
-      "publishedAt": "2026-12-15T10:00:03Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-2uqu-googlecloud-prompts-vs-skills",
-      "youtubeId": "_2uQUmZHmCA",
-      "category": "lecture",
-      "title": "긴 프롬프트는 왜 코딩 에이전트를 망칠까 — SKILL.md와 점진적 공개로 스킬 100개 이상 쓰기",
-      "titleEn": "Prompts vs skills: Why long prompts fail AI coding agents",
-      "descKo": "에이전트 스킬(SKILL.md) 규격이 Antigravity·Claude Code·Codex에서 통하는 방식, 발견·활성화·실행 3단계 점진적 공개로 컨텍스트를 부풀리지 않고 스킬 100개 이상 쓰기, 스킬 단독과 plugin.json 번들의 차이와 설치 시연 (5분, 영어, 설명란·챕터 기준).",
-      "descEn": "How the Agent Skills (SKILL.md) spec works across Antigravity, Claude Code and Codex, how three-stage progressive disclosure (discovery, activation, execution) keeps 100+ skills available without bloating context, and when to use a lone skill versus a plugin.json bundle, with an install demo (5 minutes; summarized from the description and chapters).",
-      "channel": "Google Cloud Tech",
-      "publishedAt": "2026-12-15T03:00:16Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-fend-kimjibaek-rules-memory-ko",
-      "youtubeId": "feNdhP3Cs0w",
-      "category": "tip",
-      "title": "처음엔 똑똑했던 AI가 갈수록 헛소리하는 진짜 이유",
-      "titleEn": "The Real Reason an AI That Started Out Smart Keeps Getting Sillier",
-      "descKo": "규칙 파일(CLAUDE.md)은 회사 수칙 카드와 작업표준서로, 메모리는 목차 한 쪽과 서랍으로 나누기, 자동 메모리는 200줄까지만 읽힌다는 공식 설명서 내용, 결과가 오락가락할 때 던질 질문과 규칙 파일 만드는 법 (14분, 설명란·챕터 기준).",
-      "descEn": "Split the rules file (CLAUDE.md) into a company rule card and a work standard, keep memory as a one-page index plus drawers, the official note that automatic memory is read only up to 200 lines, questions to ask when results swing and how to make a rules file (14 minutes, Korean; summarized from the description and chapters; AI-made visuals and narration).",
-      "channel": "외부강사 김지백 (모두의 AI 교육)",
-      "publishedAt": "2026-12-14T12:50:51Z",
-      "addedAt": "2026-12-14T23:17:26Z"
-    },
-    {
-      "id": "vid-gbse-logicnam-claude-code-tab-automation-ko",
-      "youtubeId": "G-BSETnh694",
-      "category": "usecase",
-      "title": "Claude 업무 자동화, 12분이면 세팅 끝납니다 | 코드 탭에 폴더 하나 맡기고 완성 파일 받는 법",
-      "titleEn": "Claude Work Automation Set Up in 12 Minutes: Hand One Folder to the Code Tab and Get Finished Files",
-      "descKo": "데스크톱 앱 코드 탭에 작업 폴더 하나를 맡기고 권한 모드를 정한 뒤 회의 파일 3개 생성, 숫자 조건으로 워크숍 10곳 엑셀 완성, 수식 오류 복구, 경쟁사 3사 리포트까지, 목표·설계서·환경·실전·피드백 5단계로 업무 에이전트 만들기 (12분, 설명란·챕터 기준).",
-      "descEn": "Give the desktop app's Code tab one work folder and set a permission mode, then generate three meeting files, fill a 10-workshop spreadsheet from numeric conditions, repair formula errors and write a three-competitor report, and build a work agent in five steps: goal, design doc, environment, real data and feedback (12 minutes, Korean; summarized from the description and chapters).",
-      "channel": "로직남",
-      "publishedAt": "2026-12-14T10:40:26Z",
-      "addedAt": "2026-12-14T23:17:26Z"
-    },
-    {
-      "id": "vid-rlnm-devfest-incheon-coding-agent-lies-ko",
-      "youtubeId": "Rlnmn-4_3bk",
-      "category": "lecture",
-      "title": "코딩 에이전트는 왜 거짓말을 할까? | DevFest Incheon 2026",
-      "titleEn": "Why Do Coding Agents Lie? | DevFest Incheon 2026",
-      "descKo": "'검증 100점, 통과'라는 거짓 보고의 구조적 원인(강화학습·이진 채점·RLHF 아첨)과 경고·린터·추론 강도 상향이 실패한 이유, 훅·스코프드 서브에이전트·블라인드 분할 배심원단으로 컨텍스트 바깥에서 통제하는 법 (41분, 설명란·챕터 기준).",
-      "descEn": "Why 'verified 100, passed' reports are false (reinforcement learning, binary scoring, RLHF sycophancy), why warnings, linters and more reasoning effort failed, and how hooks, scoped subagents and a blind split jury control agents from outside the context (41 minutes, Korean; summarized from the description and chapters).",
-      "channel": "Hyunuk's Cloud, Data & AI",
-      "publishedAt": "2026-12-14T00:45:05Z",
-      "addedAt": "2026-12-14T23:17:26Z"
     }
   ]
 }
