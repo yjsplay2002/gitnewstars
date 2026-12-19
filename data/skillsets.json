@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T23:14:56Z",
+  "generatedAt": "2026-12-19T23:14:19Z",
   "skillsets": [
     {
       "id": "addy-osmani-frontend",
@@ -167,6 +167,58 @@
       ],
       "sourceName": "Claude Code blog · How the Claude Code team thinks about verification",
       "sourceUrl": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+    },
+    {
+      "id": "claude-code-team-long-running-sessions",
+      "roleKo": "장시간 세션 · 안전",
+      "roleEn": "Long-running sessions · Safety",
+      "personaKo": "Claude Code 팀",
+      "personaEn": "The Claude Code team",
+      "summaryKo": "모범 사례가 프롬프트에서 세팅으로 옮겨 갔다는 관점으로, 여러 세션을 동시에 돌리고 클라우드에서 몇 시간씩 자율 실행하게 하면서도 사고가 나지 않게 하는 구성. auto mode를 기본으로 쓰되 되돌릴 수 없는 일은 deny 규칙과 샌드박스로 막고, 테스트를 먼저 쓰고, Stop 훅이 검사 실패 시 최대 세 번 되돌려 보냅니다.",
+      "summaryEn": "A setup built on the view that best practice has moved from the prompt to the setup: run many sessions at once and let cloud sessions work autonomously for hours without accidents. Use auto mode by default, block what cannot be undone with deny rules and a sandbox, write the tests first, and let a Stop hook send the agent back up to three times when checks fail.",
+      "stackKo": [
+        "CLAUDE.md에는 코드로 알 수 없는 것과 테스트 명령만, 대문자 강조 금지 · 지킬 규칙은 deny 규칙·훅·CI 검사로",
+        "auto mode 기본 + 신뢰할 저장소·호스트를 autoMode.environment에 명시, 오래된 allow 규칙 정리",
+        "되돌릴 수 없는 일(삭제·병합·배포·비밀 읽기)에 deny 규칙 + sandbox 설정",
+        "클라우드 환경: 제한된 네트워크, 5분 이내 설정 스크립트, 실제 키는 네트워크 시크릿으로",
+        "인수 테스트 먼저 · verify 스킬 · scripts/check.sh를 Stop 훅과 CI에서 같이 실행, CODEOWNERS로 검사 파일 보호",
+        "REVIEW.md로 리뷰어에게 중요한 것을 알리고 사소한 지적은 5개까지만"
+      ],
+      "stackEn": [
+        "CLAUDE.md holds only what the code cannot show plus the test command, no ALL-CAPS; rules that must hold become deny rules, hooks or CI checks",
+        "Auto mode by default, with trusted repos and hosts listed in autoMode.environment and old allow rules cleaned out",
+        "Deny rules for what cannot be undone (deleting, merging, deploying, reading secrets) plus sandbox settings",
+        "Cloud environment: limited network, a setup script under five minutes, real keys only as network secrets",
+        "Acceptance tests first, a verify skill and one scripts/check.sh run by both the Stop hook and CI, with CODEOWNERS guarding the check files",
+        "A REVIEW.md that tells the reviewer what matters and caps nits at five"
+      ],
+      "sourceName": "Claude Code blog · Rethinking Claude Code best practices",
+      "sourceUrl": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+    },
+    {
+      "id": "mitchell-hashimoto-oss-systems",
+      "roleKo": "시스템 · 오픈소스 유지보수",
+      "roleEn": "Systems · Open-source maintenance",
+      "personaKo": "Mitchell Hashimoto (HashiCorp 공동 창업자, Ghostty 개발자)",
+      "personaEn": "Mitchell Hashimoto (HashiCorp co-founder, Ghostty developer)",
+      "summaryKo": "어떤 코드를 읽을지는 요구사항의 명확함과 독립적 검증 수단에 따라 정하는 위임 방식. 참조 구현과 대조할 수 있는 코드는 거의 안 읽고 핵심 라이브러리는 전부 검토하며, 큰 일은 100개 넘는 작은 작업으로 쪼개 워크트리마다 에이전트를 돌리고 2차 리뷰 에이전트로 거릅니다. (GeekNews가 정리한 The Peterman Pod 인터뷰 기준)",
+      "summaryEn": "A delegation style where what to read depends on how clear the requirements are and whether results can be verified independently: barely read code that can be checked against a reference implementation, review every change to the core library, split big work into 100+ small tasks run by agents in separate worktrees and filter them through a second reviewer agent. (Based on the The Peterman Pod interview as summarized by GeekNews.)",
+      "stackKo": [
+        "Claude가 T1부터 번호를 붙인 작업 문서를 쓰는 조율 에이전트",
+        "커밋 하나씩 검토할 수 있는 크기로 쪼갠 100개 넘는 작업",
+        "작업마다 별도 git 워크트리, macOS·Windows·Linux·FreeBSD 머신에 분산",
+        "다른 에이전트가 허점을 찾는 2차 리뷰를 통과해야 브랜치 생성",
+        "버그 신고는 결론을 믿지 않고 처음부터 재현하게 시키는 프롬프트(Apple 메모에 보관)"
+      ],
+      "stackEn": [
+        "A coordinating Claude that writes numbered task documents starting at T1",
+        "100+ tasks split so each commit can be reviewed on its own",
+        "A separate git worktree per task, spread over macOS, Windows, Linux and FreeBSD machines",
+        "A second reviewer agent hunts for holes before a branch is created",
+        "A prompt that reproduces bug reports from scratch instead of trusting their conclusions (kept in Apple Notes)"
+      ],
+      "sourceName": "GeekNews · The Peterman Pod interview summary",
+      "sourceUrl": "https://news.hada.io/topic?id=39274"
     }
   ]
 }

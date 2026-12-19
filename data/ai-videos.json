@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-18T23:15:17Z",
+  "generatedAt": "2026-12-19T23:14:19Z",
   "videos": [
+    {
+      "id": "vid-a7dc-ailabs-anthropic-claude-code-playbook",
+      "youtubeId": "A7DCx2ZTEWg",
+      "category": "tip",
+      "title": "Anthropic이 새로 낸 Claude Code 사용 가이드 풀이 — 프롬프트보다 세팅, 테스트 먼저·Stop 훅·deny 규칙",
+      "titleEn": "Anthropic Just Released A New Playbook For Using Claude Code",
+      "descKo": "테스트를 먼저 쓰고 git으로 잠그기, Stop 훅으로 검증 실패 시 되돌려 보내기, 되돌릴 수 없는 일에 deny 규칙, auto mode 신뢰 목록, 대문자 규칙을 걷어낸 CLAUDE.md, 현재 세팅을 점검하는 한 방 프롬프트 (15분, 영어, 설명란·챕터 기준, 후원·홍보 포함).",
+      "descEn": "Writing tests first and locking them with git, a Stop hook that sends the agent back when checks fail, deny rules for what cannot be undone, auto mode trust lists, a CLAUDE.md without ALL-CAPS rules and one prompt that audits your current setup (15 minutes; summarized from the description and chapters; includes sponsorship and promotion).",
+      "channel": "AI LABS",
+      "publishedAt": "2026-12-19T15:52:50Z",
+      "addedAt": "2026-12-19T23:14:19Z"
+    },
+    {
+      "id": "vid-hdbm-mildcode-github-claude-skills-test-ko",
+      "youtubeId": "HdbMhpPkucY",
+      "category": "tip",
+      "title": "깃허브 최고 인기 클로드 스킬 12개 직접 실험해 비교 — 기획·디자인·구현·검증, 지금 설치할 스킬 티어표",
+      "titleEn": "I Tested the Most Popular GitHub Claude Skills Myself and Compared the Differences",
+      "descKo": "스킬 12개를 기획·디자인·구현·검증으로 나눠 스킬 없는 클로드 코드와 세 번씩 비교한 실험, 디자인 스킬 블라인드 테스트, Mealie 실제 버그 수정·리뷰 실험, 스킬 티어표와 스킬이 필요 없어진 이유 (17분, 설명란·챕터 기준).",
+      "descEn": "Twelve skills grouped into planning, design, implementation and review and compared three runs each against plain Claude Code, a blind test of design skills, a real Mealie bug fix and review experiment, a tier list and why skills that teach the model how to work are no longer needed (17 minutes, Korean; summarized from the description and chapters).",
+      "channel": "마일드코드",
+      "publishedAt": "2026-12-19T00:06:07Z",
+      "addedAt": "2026-12-19T23:14:19Z"
+    },
+    {
+      "id": "vid-zcgv-aifoundations-claude-code-beginner-guide",
+      "youtubeId": "zCGvb5j_M1c",
+      "category": "lecture",
+      "title": "Claude Code 입문 완벽 가이드 — 비개발자도 따라 하는 5단계: 컨텍스트·스킬·예약 작업·앱 만들기",
+      "titleEn": "The Ultimate Beginner's Guide to Claude Code",
+      "descKo": "환경 만들기, CLAUDE.md·메모리 등 컨텍스트, 반복 작업을 스킬로, 예약 작업, 설명만으로 데스크톱 앱 만들기까지 5단계 (31분, 영어, 설명란·챕터 기준, Anthropic 후원 광고 포함).",
+      "descEn": "Five levels for non-technical users: setting up the environment, context with CLAUDE.md and memory, turning a repeated job into a skill, scheduled tasks and building a desktop app just by describing it (31 minutes; summarized from the description and chapters; sponsored by Anthropic).",
+      "channel": "AI Foundations",
+      "publishedAt": "2026-12-18T18:46:59Z",
+      "addedAt": "2026-12-19T23:14:19Z"
+    },
     {
       "id": "vid-o4ic-blipblip-slotbound-vibe-experiment-ko",
       "youtubeId": "o4icFPycd3w",
@@ -62,6 +98,30 @@
       "addedAt": "2026-12-18T23:15:17Z"
     },
     {
+      "id": "vid-sdix-dante-freehand-light-harness-ko",
+      "youtubeId": "-SDIX5Ybbls",
+      "category": "tip",
+      "title": "가벼운 하네스가 더 좋다? 마이크로소프트 FreeHand 논문 10분 정리 — 내 Claude Code에 옮겨 직접 재 봤습니다",
+      "titleEn": "Is a Lighter Harness Better? Microsoft's FreeHand Paper in 10 Minutes, Tested on My Own Claude Code",
+      "descKo": "FreeHand 논문의 세 가지 주장(덜 정할수록 강한 모델은 더 잘한다·더 싸다·약한 모델에선 거꾸로), 배울 점 다섯 가지, 설치와 내 Claude Code에 옮겨 세 번씩 비교한 결과 (10분, 설명란·챕터 기준, 프리프린트 수치).",
+      "descEn": "The three claims of the FreeHand paper (less specification helps strong models, it is cheaper, and the reverse holds for weak models), five takeaways, installing it and moving the idea into his own Claude Code with three runs each (10 minutes, Korean; summarized from the description and chapters; preprint figures).",
+      "channel": "단테",
+      "publishedAt": "2026-12-17T09:00:37Z",
+      "addedAt": "2026-12-19T23:14:19Z"
+    },
+    {
+      "id": "vid-y5nr-hurdai-joseon-squad-ko",
+      "youtubeId": "y5NRCaUdl8w",
+      "category": "usecase",
+      "title": "게임 개발이 처음인데 코덱스·클로드 코드로 1달 만에 대만 앱스토어 유료 RPG 2위 게임을 만든 과정",
+      "titleEn": "How I Built a Game That Hit No. 2 Paid RPG in Taiwan's App Store in One Month (Revenue Disclosed)",
+      "descKo": "100시간 웹 게임 챌린지에서 2D 조선 민화 도트로 방향을 꺾은 과정, 'HTML 금지' 규칙, 페이블 5.2·Veo 도트·모션 파이프라인, 봇 시뮬레이션 밸런싱, 광고·인앱결제 없는 유료 출시와 수익 대시보드 (13분, 설명란·챕터 기준, 본인 게임 링크 포함).",
+      "descEn": "From a 100-hour web-game challenge to 2D Joseon folk-painting pixel art: the 'no HTML' rule, a Fable 5.2 and Veo pipeline for pixel art and motion, bot-simulation balancing, a paid launch with no ads or in-app purchases and the revenue dashboard (13 minutes, Korean; summarized from the description and chapters; links their own game).",
+      "channel": "허드 AI",
+      "publishedAt": "2026-12-16T14:43:34Z",
+      "addedAt": "2026-12-17T23:13:24Z"
+    },
+    {
       "id": "vid-1ptk-firstcode-paseo-multi-ai-team-ko",
       "youtubeId": "1pTkZzhuF1g",
       "category": "tip",
@@ -86,75 +146,15 @@
       "addedAt": "2026-12-18T23:15:17Z"
     },
     {
-      "id": "vid-ugon-ailabs-freefall-voice-computer-use",
-      "youtubeId": "uGon_IFPOpc",
-      "category": "usecase",
-      "title": "OpenAI Skydive의 무료 오픈소스 대안 Freefall — Claude Code 요금제로 말로 Mac 조작하기",
-      "titleEn": "This New Release Just Gave Claude Code Its Own Skydive",
-      "descKo": "Freefall 설치와 권한 4개, 바꿀 설정 3가지(일시 정지 1.5초·Sonnet·최대 80단계), 사용자 지침, Reddit 조사·구글 로그인 설정·런칭 사이트 게시 사용 예 (13분, 영어, 설명란·챕터 기준, 후원·홍보 포함).",
-      "descEn": "Installing Freefall and turning on four permissions, three settings to change (1.5 s pause, Sonnet, 80 max steps), custom instructions and use cases such as Reddit research, Google sign-in setup and posting on launch sites (13 minutes; summarized from the description and chapters; includes sponsorship and promotion).",
-      "channel": "AI LABS",
-      "publishedAt": "2026-12-17T15:25:13Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-tx5x-seanai-self-improving-agents",
-      "youtubeId": "Tx5XOjJhdQ8",
-      "category": "lecture",
-      "title": "자기 개선 AI 에이전트 21분 정리 — 메모리·스킬·코드·모델, 그리고 eval이라는 브레이크",
-      "titleEn": "You Can Learn Self-Improving AI Agents In 21 Min | Memory, Skills, Code, Model, Eval",
-      "descKo": "에이전트가 바꿀 수 있는 네 가지(메모리·스킬·코드·모델), 스스로 쓴 스킬이 SkillsBench에서 점수를 낮춘 이유, 일이 틀어진 사례, keep-or-revert eval 게이트, 코딩·법률·고객 서비스·노트에서 돈이 되는 세 가지 시험 (22분, 영어, 설명란·챕터 기준, 강좌 홍보 포함).",
-      "descEn": "The four things an agent can change (memory, skills, code, model), why self-written skills lowered SkillsBench scores, cases where it broke, the keep-or-revert eval gate and the three tests where it pays in coding, legal, customer service and notes (22 minutes; summarized from the description and chapters; promotes the author's course).",
-      "channel": "Sean's AI Stories",
-      "publishedAt": "2026-12-16T20:34:43Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-op0p-openchamber-run-agents-at-once",
-      "youtubeId": "OP0p6JtioDg",
+      "id": "vid-jh0c-rain-claude-md-guide-ko",
+      "youtubeId": "jh0CVIgtlQ0",
       "category": "tip",
-      "title": "코딩 에이전트 여러 개를 동시에 돌리는 세 가지 방법 — 서브에이전트·git 워크트리·클라우드 에이전트",
-      "titleEn": "Run Multiple AI Coding Agents at Once: Subagents, Git Worktrees, Cloud Agents",
-      "descKo": "읽기는 서브에이전트, 구현은 워크트리별 세션, 테스트는 클라우드 에이전트에 맡기는 CSV 내보내기 예제로 시작 전에 정할 것, 워크트리가 공유하는 것, diff 세 개 리뷰와 하나씩 병합, 비용을 짚습니다 (11분, 영어, 설명란·챕터 기준, 자사 도구 홍보 포함).",
-      "descEn": "A CSV-export example with subagents doing the reading, worktree sessions building and a cloud agent writing tests, covering what to settle first, what worktrees share, reviewing three diffs and merging one at a time, and cost (11 minutes; summarized from the description and chapters; promotes the channel's own tool).",
-      "channel": "OpenChamber",
-      "publishedAt": "2026-12-16T15:36:36Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-y5nr-hurdai-joseon-squad-ko",
-      "youtubeId": "y5NRCaUdl8w",
-      "category": "usecase",
-      "title": "게임 개발이 처음인데 코덱스·클로드 코드로 1달 만에 대만 앱스토어 유료 RPG 2위 게임을 만든 과정",
-      "titleEn": "How I Built a Game That Hit No. 2 Paid RPG in Taiwan's App Store in One Month (Revenue Disclosed)",
-      "descKo": "100시간 웹 게임 챌린지에서 2D 조선 민화 도트로 방향을 꺾은 과정, 'HTML 금지' 규칙, 페이블 5.2·Veo 도트·모션 파이프라인, 봇 시뮬레이션 밸런싱, 광고·인앱결제 없는 유료 출시와 수익 대시보드 (13분, 설명란·챕터 기준, 본인 게임 링크 포함).",
-      "descEn": "From a 100-hour web-game challenge to 2D Joseon folk-painting pixel art: the 'no HTML' rule, a Fable 5.2 and Veo pipeline for pixel art and motion, bot-simulation balancing, a paid launch with no ads or in-app purchases and the revenue dashboard (13 minutes, Korean; summarized from the description and chapters; links their own game).",
-      "channel": "허드 AI",
-      "publishedAt": "2026-12-16T14:43:34Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-1gn7-kimflip-3d-game-graphics-ko",
-      "youtubeId": "1GN7BjoTvnU",
-      "category": "usecase",
-      "title": "AI로 3D 게임 그래픽 하루 만에 갈아엎는 워크플로 — 빌드 에이전트와 평가 에이전트",
-      "titleEn": "Overhauling 3D Game Graphics with AI in One Day: The Workflow (Fable 5.2 vs GPT-6.3 Astra with Tripo)",
-      "descKo": "3D 툴 없이 말로만 시켜 그림 한 장에서 시작해 빌드 에이전트와 평가 에이전트로 검증하고, 캐릭터 시트와 Tripo, 배경 편법, Fable 5.2와 GPT-6.3 Astra 비교까지 (16분, 설명란·챕터 기준, 제휴 링크 포함).",
-      "descEn": "Starting from one picture and working only by talking, with a build agent and an evaluator agent as the check, then character sheets with Tripo, a background shortcut and a Fable 5.2 vs GPT-6.3 Astra comparison (16 minutes, Korean; summarized from the description and chapters; includes an affiliate link).",
-      "channel": "김플립 - LLM 코딩",
-      "publishedAt": "2026-12-16T08:00:25Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-zipt-aicodeking-addy-claude-code-10-tips",
-      "youtubeId": "ZI-ptTg3tDE",
-      "category": "tip",
-      "title": "Addy Osmani의 'Claude Code로 앱 만드는 법' 10가지 팁 풀이 — 스노보드 게임 제작 사례",
-      "titleEn": "Claude Code's Product Lead just open-sourced his Factory setup!",
-      "descKo": "Addy Osmani의 X 글 'How I use Claude Code to build apps'를 게임 제작 사례로 풀어 전체 빌드 요청·한 Claude가 나머지 지휘·검증 스킬·서브에이전트 논쟁·TLA+·클라우드 세션 등 10가지 팁과 토큰 사용량 주의점까지 (13분, 영어, 설명란·챕터 기준).",
-      "descEn": "Walks through the 10 tips in Addy Osmani's X article 'How I use Claude Code to build apps' using a snowboarding game: ask for the whole build, one Claude running the others, a verify skill, arguing subagents, TLA+ and cloud sessions, plus caveats on token usage (13 minutes; summarized from the description and chapters).",
-      "channel": "AICodeKing",
-      "publishedAt": "2026-12-16T10:49:43Z",
+      "title": "CLAUDE.md 모르면 클로드 코드 50%만 쓰는 겁니다 | 작성법·폴더 구조 13분 총정리",
+      "titleEn": "If You Don't Know CLAUDE.md You're Using Only 50% of Claude Code: Writing It and Folder Structure in 13 Minutes",
+      "descKo": "CLAUDE.md가 하는 일, 파일 하나 200줄 미만이라는 Anthropic 권장, 공식 권장 폴더 구조와 나쁜 구조 비교, AGENTS.md와의 관계, 카파시 4원칙, 세션을 비울 때 handoff.md로 맥락 넘기기 (14분, 설명란·챕터 기준).",
+      "descEn": "What CLAUDE.md does, Anthropic's under-200-lines-per-file recommendation, the official folder layout versus a bad one, how it relates to AGENTS.md, the four Karpathy principles and passing context on with handoff.md when you reset a session (14 minutes, Korean; summarized from the description and chapters).",
+      "channel": "레인 | AI 바이브코딩",
+      "publishedAt": "2026-12-16T08:00:21Z",
       "addedAt": "2026-12-17T00:44:51Z"
     },
     {
@@ -170,16 +170,16 @@
       "addedAt": "2026-12-17T00:44:51Z"
     },
     {
-      "id": "vid-jh0c-rain-claude-md-guide-ko",
-      "youtubeId": "jh0CVIgtlQ0",
-      "category": "tip",
-      "title": "CLAUDE.md 모르면 클로드 코드 50%만 쓰는 겁니다 | 작성법·폴더 구조 13분 총정리",
-      "titleEn": "If You Don't Know CLAUDE.md You're Using Only 50% of Claude Code: Writing It and Folder Structure in 13 Minutes",
-      "descKo": "CLAUDE.md가 하는 일, 파일 하나 200줄 미만이라는 Anthropic 권장, 공식 권장 폴더 구조와 나쁜 구조 비교, AGENTS.md와의 관계, 카파시 4원칙, 세션을 비울 때 handoff.md로 맥락 넘기기 (14분, 설명란·챕터 기준).",
-      "descEn": "What CLAUDE.md does, Anthropic's under-200-lines-per-file recommendation, the official folder layout versus a bad one, how it relates to AGENTS.md, the four Karpathy principles and passing context on with handoff.md when you reset a session (14 minutes, Korean; summarized from the description and chapters).",
-      "channel": "레인 | AI 바이브코딩",
-      "publishedAt": "2026-12-16T08:00:21Z",
-      "addedAt": "2026-12-17T00:44:51Z"
+      "id": "vid-seci-axfieldnote-zoominfo-15-agents-ko",
+      "youtubeId": "sEcIV5Lgqyk",
+      "category": "usecase",
+      "title": "6개월 걸릴 프레임워크 전환을 1명이 AI 에이전트 팀으로 1주 만에 끝내다 (줌인포 사례)",
+      "titleEn": "One Person Finished a 6-Month Framework Migration in One Week with an AI Agent Team (ZoomInfo Case)",
+      "descKo": "앵귤러→리액트 전환을 오퍼스 리드 1·소네트 작업자 15로 진행한 방식: 공유 상태 파일, claude.md 라우터, 감사 에이전트, E2E 테스트 에이전트, migration_plan.md를 고쳐 쓰는 사람 1명의 일 (23분, 설명란·챕터 기준).",
+      "descEn": "How an Angular-to-React migration ran with one Opus lead and 15 Sonnet workers: a shared state file, a claude.md router, an audit agent, an E2E test agent and the one human's job of rewriting migration_plan.md (23 minutes, Korean; summarized from the description and chapters).",
+      "channel": "AX 필드노트",
+      "publishedAt": "2026-12-15T23:00:12Z",
+      "addedAt": "2026-12-19T23:14:19Z"
     }
   ]
 }
