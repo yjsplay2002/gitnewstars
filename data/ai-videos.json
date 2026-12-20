@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-19T23:14:19Z",
+  "generatedAt": "2026-12-20T23:11:09Z",
   "videos": [
+    {
+      "id": "vid-phbn-offworkdev-usage-limit-context-ko",
+      "youtubeId": "pHBnji_Srus",
+      "category": "tip",
+      "title": "AI 코딩 한도가 하루 반 만에 73% 닳은 이유 — Claude Code·Codex 문맥 관리와 부작용",
+      "titleEn": "Why My AI Coding Limit Burned 73% in a Day and a Half | Claude Code and Codex Context Management and Its Side Effects",
+      "descKo": "로컬 로그로 본 토큰의 97% 캐시 읽기, /compact 요약의 부작용, /clear·/new와 자동 요약 설정, 기본 모델 덮어쓰기 함정과 싼 모델의 역설, 상황별 선택 기준 3줄 (6분, 설명란·챕터 기준).",
+      "descEn": "97% of tokens being cache reads in local logs, the side effects of a /compact summary, /clear and /new with an automatic summary, the default-model override trap and the cheap-model paradox, and a three-line guide to choosing (6 minutes, Korean; summarized from the description and chapters).",
+      "channel": "퇴근 후 개발자",
+      "publishedAt": "2026-12-20T05:32:24Z",
+      "addedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "vid-z2g0-webdevcody-ai-coding-workflows-changed",
+      "youtubeId": "Z2G0aEpTXsQ",
+      "category": "tip",
+      "title": "지난 1년간 내 AI 코딩 워크플로가 바뀐 방식 — 목표 중심 프롬프트, 적은 셋업, PR 전에 끝내는 리뷰 스킬",
+      "titleEn": "How My AI Coding Workflows Changed Over the Last Year",
+      "descKo": "에이전트가 오래 혼자 달리기, 셋업·규칙 줄이기, AI가 직접 컨텍스트 찾기, 짧은 목표형 프롬프트, 야심 찬 목표, 한 프롬프트로 기능 하나, 여전히 중요한 테스트·위험 영역 검토까지 일곱 가지 전환 (20분, 영어, 챕터·자막 기준, 강좌 홍보 포함).",
+      "descEn": "Seven shifts: agents that run longer on their own, less setup and fewer rules, the AI finding its own context, short goal-style prompts, ambitious goals, one prompt per feature, and what still matters in tests and risky-area review (20 minutes; summarized from the chapters and captions; promotes his course).",
+      "channel": "Web Dev Cody",
+      "publishedAt": "2026-12-19T20:47:46Z",
+      "addedAt": "2026-12-20T23:11:09Z"
+    },
     {
       "id": "vid-a7dc-ailabs-anthropic-claude-code-playbook",
       "youtubeId": "A7DCx2ZTEWg",
@@ -12,6 +36,30 @@
       "channel": "AI LABS",
       "publishedAt": "2026-12-19T15:52:50Z",
       "addedAt": "2026-12-19T23:14:19Z"
+    },
+    {
+      "id": "vid-9njb-creed-ai-group-chat-ko",
+      "youtubeId": "9NJbK-jS_dg",
+      "category": "usecase",
+      "title": "AI 세 개를 단톡방에 모았더니 복붙이 사라졌습니다 — 뮤즈·클로드 코드·코덱스 @all 한 줄 세팅",
+      "titleEn": "I Put Three AIs in One Group Chat and the Copy-Pasting Disappeared: Muse, Claude Code and Codex with a One-Line @all Setup",
+      "descKo": "뮤즈(허브·실행)·클로드 코드(구현)·코덱스(검수) 역할 분담, @all 데모, 파일까지 고치는 단톡방, 역할 프롬프트, 따로 쓸 때와 단톡방 비교, 솔직한 한계 (7분, 설명란·챕터 기준, 프롬프트 전문은 댓글 안내, 채널 홍보 포함).",
+      "descEn": "Roles split between Muse (hub and execution), Claude Code (implementation) and Codex (review), an @all demo, a group chat that also edits files, the role prompt, separate windows versus the group chat and honest limits (7 minutes, Korean; summarized from the description and chapters; the full prompt is offered via comments; promotes the channel).",
+      "channel": "Creed AI Studio",
+      "publishedAt": "2026-12-19T15:04:53Z",
+      "addedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "vid-eyor-slotheroes-ai-code-trust-tests-ko",
+      "youtubeId": "EYOrpMZMro4",
+      "category": "usecase",
+      "title": "바이브 코딩의 한계? AI가 짠 게임 코드 6만 줄, 버그 잡는 법 (개발일지)",
+      "titleEn": "The Limits of Vibe Coding? How to Catch Bugs in 60,000 Lines of AI-Written Game Code (Devlog)",
+      "descKo": "고치기 전에 먼저 재현하는 테스트, 시드를 고정한 자동 플레이, 작은 화면과 내보낸 앱 시험, 안드로이드 문제와 서버 이상 응답까지 일곱 사례와 다섯 가지 습관 (5분, 설명란·챕터 기준, AI 내레이션).",
+      "descEn": "Seven cases and five habits: tests that reproduce a bug before fixing it, seeded auto-play, small-screen and exported-app checks, an Android problem and odd server responses (5 minutes, Korean; summarized from the description and chapters; AI narration).",
+      "channel": "Slot Heroes",
+      "publishedAt": "2026-12-19T09:00:05Z",
+      "addedAt": "2026-12-20T23:11:09Z"
     },
     {
       "id": "vid-hdbm-mildcode-github-claude-skills-test-ko",
@@ -132,54 +180,6 @@
       "channel": "첫코드 | AI 바이브코딩",
       "publishedAt": "2026-12-16T12:59:28Z",
       "addedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "vid-t7wt-minjeong-ai-employee-claude-ko",
-      "youtubeId": "t7WtjilCPzA",
-      "category": "usecase",
-      "title": "AI 업무 자동화 20분이면 충분합니다 — AI 직원 채용부터 AI 사무실까지 (1인 사업가의 AI 에이전트)",
-      "titleEn": "[Claude Skills Shared] AI Work Automation in 20 Minutes: From Hiring an AI Employee to an AI Office",
-      "descKo": "직원 0명 1인 사업가가 Claude와 한 350건의 일을 채용·첫 출근·수습·정직원·인수인계·팀장 승진 6단계로 풀고, 일 하나에 스킬 하나·예약 작업·노션 기록·무료 AI 사무실 스킬까지 (22분, 설명란·챕터 기준, 노션 템플릿 홍보 포함).",
-      "descEn": "A one-person business with no staff walks through 350+ jobs done with Claude in six stages - hiring, first day, probation, full-time, handover and promotion - with one skill per task, scheduled tasks, Notion logging and a free AI office skill (22 minutes, Korean; summarized from the description and chapters; promotes Notion templates).",
-      "channel": "시간기획자 최민정",
-      "publishedAt": "2026-12-16T11:28:21Z",
-      "addedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "vid-jh0c-rain-claude-md-guide-ko",
-      "youtubeId": "jh0CVIgtlQ0",
-      "category": "tip",
-      "title": "CLAUDE.md 모르면 클로드 코드 50%만 쓰는 겁니다 | 작성법·폴더 구조 13분 총정리",
-      "titleEn": "If You Don't Know CLAUDE.md You're Using Only 50% of Claude Code: Writing It and Folder Structure in 13 Minutes",
-      "descKo": "CLAUDE.md가 하는 일, 파일 하나 200줄 미만이라는 Anthropic 권장, 공식 권장 폴더 구조와 나쁜 구조 비교, AGENTS.md와의 관계, 카파시 4원칙, 세션을 비울 때 handoff.md로 맥락 넘기기 (14분, 설명란·챕터 기준).",
-      "descEn": "What CLAUDE.md does, Anthropic's under-200-lines-per-file recommendation, the official folder layout versus a bad one, how it relates to AGENTS.md, the four Karpathy principles and passing context on with handoff.md when you reset a session (14 minutes, Korean; summarized from the description and chapters).",
-      "channel": "레인 | AI 바이브코딩",
-      "publishedAt": "2026-12-16T08:00:21Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-eut5-vibemafia-code-slop-live",
-      "youtubeId": "EUT5dZkFqu0",
-      "category": "lecture",
-      "title": "개발자처럼 바이브코딩하는 방법 #2 - 코드 슬롭 방지하기",
-      "titleEn": "How to Vibe Code Like a Developer #2 - Preventing Code Slop",
-      "descKo": "Rust 워크스페이스 실제 레포로 AGENTS.md 걷어내기, 지침 대신 훅·린트로 기계적 강제, 구현이 끝나면 새 컨텍스트로 검증, 느린 게이트 최적화까지 한 흐름으로 따라가는 라이브 (1시간 50분, 설명란·챕터 기준).",
-      "descEn": "A live session on a real Rust workspace that goes from trimming AGENTS.md to enforcing rules with hooks and lint instead of instructions, verifying in a fresh context and optimizing slow gates (1 hour 50 minutes, Korean; summarized from the description and chapters).",
-      "channel": "바이브마피아",
-      "publishedAt": "2026-12-16T01:02:31Z",
-      "addedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "vid-seci-axfieldnote-zoominfo-15-agents-ko",
-      "youtubeId": "sEcIV5Lgqyk",
-      "category": "usecase",
-      "title": "6개월 걸릴 프레임워크 전환을 1명이 AI 에이전트 팀으로 1주 만에 끝내다 (줌인포 사례)",
-      "titleEn": "One Person Finished a 6-Month Framework Migration in One Week with an AI Agent Team (ZoomInfo Case)",
-      "descKo": "앵귤러→리액트 전환을 오퍼스 리드 1·소네트 작업자 15로 진행한 방식: 공유 상태 파일, claude.md 라우터, 감사 에이전트, E2E 테스트 에이전트, migration_plan.md를 고쳐 쓰는 사람 1명의 일 (23분, 설명란·챕터 기준).",
-      "descEn": "How an Angular-to-React migration ran with one Opus lead and 15 Sonnet workers: a shared state file, a claude.md router, an audit agent, an E2E test agent and the one human's job of rewriting migration_plan.md (23 minutes, Korean; summarized from the description and chapters).",
-      "channel": "AX 필드노트",
-      "publishedAt": "2026-12-15T23:00:12Z",
-      "addedAt": "2026-12-19T23:14:19Z"
     }
   ]
 }

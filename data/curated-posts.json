@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-19T23:14:19Z",
+  "generatedAt": "2026-12-20T23:11:09Z",
   "posts": [
+    {
+      "id": "curated-20261221-geeknews-duom-mcp-skill-audit-ko",
+      "title": "DuoM — MCP 서버·스킬·규칙을 설치하기 전에 위험 신호로 검사하는 무료 카탈로그, 레지스트리 활성 항목 28,891개 중 19.0%가 최신 릴리스보다 뒤처져 있었다 (GeekNews Show GN)",
+      "body": "GeekNews Show GN(12월 20일)에 올라온 DuoM(duom.cloud)은 코딩 에이전트용 MCP 서버·스킬·규칙을 모아 두고 설치 전에 위험 신호를 보여 주는 무료 카탈로그로, 가입 없이 검색하거나 터미널에서 npx @duom/cli@1.4.1 audit을 실행하면 내 컴퓨터의 Claude 등 지원 도구 설정을 모두 찾아 검사하며 아무것도 바꾸지 않습니다. 레지스트리 항목이 패키지 게시와 따로 갱신돼 오래된 버전을 가리키는 경우가 많아 npm·PyPI에 실제 게시된 최신 버전과 비교하고 서버 코드와 직접 의존성을 내려받아 읽는 검사를 붙였으며, 활성 항목 28,891개 중 5,503개(19.0%)가 최신 릴리스보다 뒤처져 있었다고 합니다. 목록 순서는 위험 신호와 무관하고 신호는 판정이 아니라 확인할 단서이며, 서버 코드를 실행하지 않고 읽기만 하고 원격 서버와 Docker 이미지는 아직 검사하지 않습니다. 개인이 혼자 만든 프로젝트이고 신호가 없다고 안전한 것은 아니므로 설치 전 확인용 보조 도구로 보는 편이 맞고, 요약은 작성자 글 기준입니다.",
+      "titleEn": "DuoM - a free catalog that checks MCP servers, skills and rules for risk signals before you install them; 19.0% of 28,891 active registry entries lagged behind the latest release (GeekNews Show GN)",
+      "bodyEn": "DuoM (duom.cloud), posted to GeekNews Show GN on December 20, is a free catalog of MCP servers, skills and rules for coding agents that shows risk signals before you install; you can search it without signing up, or run npx @duom/cli@1.4.1 audit in a terminal to find and check the settings of every supported tool on your machine, such as Claude, without changing anything. Because registry entries are updated separately from package publishing and often point at old versions, it compares them with what is actually published on npm and PyPI and adds a check that downloads and reads the server code and its direct dependencies; of 28,891 active entries, 5,503 (19.0%) trailed the latest release. List order is unrelated to risk signals, a signal is a lead to check rather than a verdict, it reads server code without running it, and remote servers and Docker images are not yet checked. It is a solo project and no signal does not mean safe, so treat it as a pre-install aid; this summary follows the author's post.",
+      "sourceName": "GeekNews · duom.cloud",
+      "sourceUrl": "https://news.hada.io/topic?id=39347",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-20T09:48:35Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "curated-20261221-yt-offworkdev-usage-limit-context-ko",
+      "title": "퇴근 후 개발자: AI 코딩 한도가 하루 반 만에 73% 닳은 이유 — 로컬 로그를 열어 보니 토큰의 97%가 캐시 읽기, /compact·/clear·/new와 기본 모델 덮어쓰기를 잘못 쓰면 오히려 손해 (6분)",
+      "body": "퇴근 후 개발자가 5분 36초 동안, 하루 반 만에 Codex 주간 한도가 73%까지 찬 뒤 7일 동안 PC에 남은 Claude Code·Codex 로컬 로그를 직접 열어 본 결과를 공개합니다. 질문이 한 줄이어도 대화가 길어질수록 매번 입력이 커지는 이유(0:23)와 토큰 개수 기준 97%가 '캐시 읽기'였다는 점(0:49)을 보여 주고, 줄이는 방법으로 /compact 요약과 그 부작용(1:21), /clear·/new로 새 대화를 열고 자동 요약을 설정하는 법(2:18), 기본 모델을 덮어쓸 때의 함정과 '싼 모델의 역설'(4:11)을 하나씩 짚습니다. 문맥을 비운 뒤 비슷한 일을 다시 시키면 벌어지는 일(2:56)과 상황별 선택 기준 3줄 정리(5:06)가 이어지며, 한 사람의 7일 로그 기준이라 수치가 내 환경과 같지는 않고 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Off-Work Developer: why an AI coding limit burned 73% in a day and a half - local logs show 97% of tokens were cache reads, and misusing /compact, /clear, /new or a default-model override can cost you more (6 minutes)",
+      "bodyEn": "In 5m36s the channel 퇴근 후 개발자 (Off-Work Developer) opens seven days of Claude Code and Codex logs left on the PC after a Codex weekly limit hit 73% in a day and a half. It shows why input grows on every turn even when the question is one line (0:23) and that 97% of tokens by count were cache reads (0:49), then goes through the ways to cut it: the /compact summary and its side effects (1:21), opening a fresh conversation with /clear or /new and setting up an automatic summary (2:18), and the trap of overriding the default model plus the 'cheap model paradox' (4:11). It also covers what happens when you clear the context and then ask for similar work again (2:56) and ends with a three-line guide to choosing by situation (5:06); the numbers come from one person's seven days of logs, so yours will differ, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · 퇴근 후 개발자",
+      "sourceUrl": "https://www.youtube.com/watch?v=pHBnji_Srus",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=pHBnji_Srus",
+      "createdAt": "2026-12-20T05:32:24Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "curated-20261221-yt-webdevcody-seven-shifts-en",
+      "title": "Web Dev Cody: 1년 전 AI 코딩 조언은 대부분 틀려졌다 — 에이전트가 더 오래 혼자 달리고, 규칙·셋업은 줄이고, 컨텍스트는 AI가 찾고, 프롬프트는 짧은 목표로, 리뷰는 PR 전에 스킬로 끝내는 일곱 가지 전환 (20분)",
+      "body": "Web Dev Cody가 20분 18초 동안 지난 한 해 자기 AI 코딩 워크플로가 어떻게 바뀌었는지 일곱 가지 전환으로 정리합니다. 자동완성 대신 에이전트에게 긴 목표를 주고 클라우드에서 2~3시간 돌리게 하며, 큰 규칙 파일과 남이 파는 스킬 대신 내 팀에 맞는 스킬만 직접 만들고, 컨텍스트는 에이전트가 찾게 두고, 프롬프트는 평균 24단어쯤의 높은 수준 목표로 쓰면서 '100배 빠르게' 같은 야심 찬 목표도 시도해 보라고 권합니다. 코드 리뷰는 성능·보안·사용성 관점의 리뷰어를 담은 스킬을 프롬프트 체인에 넣어 PR이 만들어지기 전에 끝내고, 여전히 중요한 것으로 시간이 갈수록 쌓이는 테스트(명세를 마크다운 대신 테스트로), 결제·인증·데이터 같은 위험 영역의 사람 검토, 언제 개입할지 아는 일을 꼽습니다. 한 개발자의 의견이고 설명란에 자체 강좌 홍보가 있으며, 모델·도구 이름은 자동 자막이라 부정확할 수 있어 요약은 챕터와 자막 기준입니다.",
+      "titleEn": "Web Dev Cody: most AI coding advice from a year ago is now wrong - seven shifts: agents run longer on their own, less setup and fewer rules, the model finds its own context, prompts become short goals and review moves into a skill before the PR (20 minutes)",
+      "bodyEn": "In 20m18s Web Dev Cody sums up how his AI coding workflow changed over the past year in seven shifts. Instead of autocomplete he gives agents long goals and lets them run for 2 to 3 hours in the cloud, builds only the skills that fit his own team instead of big rule files and skills sold online, lets the agent find its own context, writes prompts as high-level goals averaging about 24 words, and suggests trying ambitious goals such as 'make it 100 times faster'. Code review goes into a skill with performance, security and usability reviewers inside the prompt chain so it is done before the PR exists, and what still matters is tests that accumulate over time (specs as tests rather than markdown), human review of risky areas such as payments, auth and data, and knowing when to step in. It is one developer's opinion, the description promotes his own course, and model and tool names may be off because the captions are automatic, so this summary follows the chapters and captions.",
+      "sourceName": "YouTube · Web Dev Cody",
+      "sourceUrl": "https://www.youtube.com/watch?v=Z2G0aEpTXsQ",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=Z2G0aEpTXsQ",
+      "createdAt": "2026-12-19T20:47:46Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "curated-20261221-yt-creed-ai-group-chat-ko",
+      "title": "Creed AI Studio: AI 세 개를 단톡방 하나에 모았더니 복붙이 사라졌다 — 뮤즈는 허브·실행, 클로드 코드는 구현, 코덱스는 검수, @all 한 줄이면 각자 맡은 일만 해 오고 파일까지 고친다 (7분)",
+      "body": "Creed AI Studio가 6분 51초 동안, 창 세 개를 오가며 같은 설명을 복붙하다 지쳐 AI들을 단톡방 하나에 모은 세팅을 공개합니다. 뮤즈(허브·실행)·클로드 코드(구현)·코덱스(검수)로 역할을 나누고 @all 한 줄을 보내면 셋이 각자 맡은 일만 해 오며, 글만 쓰는 단톡방이 아니라 파일까지 고치는 단톡방이라는 점(3:05)과 역할 분담 프롬프트(4:06), 따로 쓸 때와 단톡방 비교(5:01), 솔직한 한계(5:42)가 챕터로 이어집니다. 역할 분담 프롬프트 전문과 세팅 순서는 댓글에 '단톡방'을 남기면 답글로 받는 방식이라 영상만으로 전부 얻을 수는 없고, 설명란에 채널 홍보가 있으며 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Creed AI Studio: putting three AIs in one group chat made the copy-pasting disappear - Muse as hub and runner, Claude Code to implement, Codex to review, one @all line and each does only its own job, even editing files (7 minutes)",
+      "bodyEn": "In 6m51s the channel Creed AI Studio shows the setup it built after getting tired of hopping between three windows and pasting the same explanation: all the AIs in one group chat. Roles are split as Muse (hub and execution), Claude Code (implementation) and Codex (review), and a single @all line makes each of the three do only its own part; the chapters stress that it is a group chat that also edits files, not just writes text (3:05), then cover the role-split prompt (4:06), working separately versus in the group chat (5:01) and honest limits (5:42). The full role prompt and setup steps are handed out by reply when you comment '단톡방' (group chat), so the video alone does not give you everything; the description promotes the channel, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · Creed AI Studio",
+      "sourceUrl": "https://www.youtube.com/watch?v=9NJbK-jS_dg",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=9NJbK-jS_dg",
+      "createdAt": "2026-12-19T15:04:53Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "curated-20261221-yt-slotheroes-ai-code-trust-tests-ko",
+      "title": "슬롯 히어로즈 개발일지: AI가 쓴 게임 코드 6만 3천 줄을 어디까지 믿을까 — 고치기 전에 먼저 재현하는 테스트, 시드를 고정한 자동 플레이, 작은 화면과 내보낸 앱 시험까지 일곱 사례와 다섯 가지 습관 (5분)",
+      "body": "개발일지(Slot Heroes)가 4분 49초 동안, Claude Code 등 AI 코딩 에이전트로 만든 Godot 게임(GDScript 63,724줄, 테스트 파일 59개)을 어디까지 믿을 수 있는지 일곱 사례로 보여 줍니다. 골드가 사라지는 버그는 고치기 전에 먼저 재현하는 테스트로 잡고(1:00), 무작위는 시드로 고정해 자동 플레이를 돌리며(1:35, 시드 16개), 예고한 길로 정말 적이 오는지(2:06), 작은 화면(2:28)과 내보낸 앱(2:48), 음악이 반복되면 꺼지는 문제(3:11), 서버가 이상한 답을 줄 때(3:29)를 차례로 시험합니다. 마지막에 다섯 가지 습관(4:07)으로 정리하며, 숫자는 12월 5일 기준 저장소 기록과 테스트 결과이고 내레이션은 AI 음성입니다. 한 게임 프로젝트의 사례라 일반화하기는 어렵고, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Slot Heroes devlog: how far can you trust 63,000 lines of AI-written game code - tests that reproduce a bug before fixing it, seeded auto-play, small-screen and exported-app checks, seven cases and five habits (5 minutes)",
+      "bodyEn": "In 4m49s the Slot Heroes devlog shows in seven cases how far you can trust a Godot game built with AI coding agents such as Claude Code (63,724 lines of GDScript and 59 test files). A bug where gold disappears is caught by a test that reproduces it before any fix (1:00), randomness is pinned with seeds for auto-play runs (1:35, 16 seeds), and the video then checks that enemies really arrive by the announced path (2:06), small screens (2:28), the exported app (2:48), music that shuts off when it loops (3:11) and what happens when the server returns something odd (3:29). It closes with five habits (4:07); the numbers come from the repository record and test runs as of December 5, and the narration is an AI voice. It is one game project, so it does not generalize automatically, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · Slot Heroes 개발일지",
+      "sourceUrl": "https://www.youtube.com/watch?v=EYOrpMZMro4",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=EYOrpMZMro4",
+      "createdAt": "2026-12-19T09:00:05Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
+    {
+      "id": "curated-20261221-geeknews-loop-engineering-9-principles-ko",
+      "title": "AI 에이전트를 위한 루프 엔지니어링 9가지 원칙 — 열린 PR 수에 상한을 두는 배압, 루프 하나에 목적 하나, 코드베이스 자체가 하네스, 코드를 지우는 루프, 루프가 자기 지침을 못 고치게 하고 킬 스위치 두기 (GeekNews)",
+      "body": "GeekNews(12월 15일)에 정리된 jonathannen.com 글로, Pyn 공동 창업자가 AI가 작업하고 결과를 평가해 고치는 과정을 반복시키는 루프 엔지니어링의 원칙 아홉 가지를 소개합니다. 측정 가능한 목표와 허용 가능한 회귀 범위를 먼저 정하고, 루프마다 열린 PR 수의 상한을 두어 리뷰 대기열이 차면 새 PR을 멈추게 하며(배압), 직접 리뷰할 수 있는 양을 C, 자동 병합 비율을 A라 하면 처리량이 C/(1-A)라서 자동 병합 90%면 하루 직접 리뷰 10건으로 100건을 처리한다고 계산합니다. 이 방식으로 하루 병합 PR을 100개에서 200개로 늘렸다고 하며, 한 번의 버그 수정에서 얻은 교훈이 이후 모든 변경에 반영되도록 지침과 도구를 제품 코드와 함께 관리하기, 코드를 더하는 루프만큼 지우는 루프도 두기, 루프가 자기 지침을 직접 고치지 못하게 분리하고 자동 중단 조건과 킬 스위치를 갖추기도 담겼습니다. 한 회사의 경험담이라 일반화하기는 어렵고 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Nine principles of loop engineering for AI agents - backpressure that caps open PRs, one purpose per loop, the codebase is the harness, loops that delete code, and loops that cannot edit their own instructions plus a kill switch (GeekNews)",
+      "bodyEn": "In a jonathannen.com post summarized on GeekNews (December 15), a Pyn co-founder sets out nine principles of loop engineering, where an AI works, evaluates its result and fixes it in a repeated cycle. Start by fixing a measurable goal and an acceptable regression range, cap the open PRs per loop so the loop pauses when the review queue fills (backpressure), and note that if C is how much a human can review directly and A is the auto-merge rate, throughput is C/(1-A), so 90% auto-merge turns 10 direct reviews a day into 100. By this approach the team grew merged PRs from 100 to 200 a day; the principles also cover keeping instructions and tools alongside product code so one bug-fix lesson carries into every later change, running loops that remove code as well as loops that add it, and keeping a loop from editing its own instructions while giving it automatic stop conditions and a kill switch. It is one company's experience, so it does not generalize automatically; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · jonathannen.com",
+      "sourceUrl": "https://news.hada.io/topic?id=39053",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-15T14:44:14Z",
+      "curatedAt": "2026-12-20T23:11:09Z"
+    },
     {
       "id": "curated-20261220-hn-google-spannercg-code-graph-mcp",
       "title": "Google, 코딩 에이전트 토큰을 줄이는 오픈소스 SpannerCG 공개 — 파일을 grep으로 뒤지는 대신 코드 그래프를 질의하는 MCP 도구, Claude Code·Antigravity·Codex에 연결, 내부 A/B 테스트에서 토큰 최대 50%·도구 호출 최대 65% 감소 주장 (Hacker News 85점)",
@@ -158,19 +236,6 @@
       "curatedAt": "2026-12-18T23:15:17Z"
     },
     {
-      "id": "curated-20261219-yt-minjeong-ai-employee-claude-ko",
-      "title": "시간기획자 최민정: 직원 0명 1인 사업가가 Claude를 'AI 직원'으로 키운 과정 — 채용·첫 출근·수습·정직원·인수인계·팀장 승진 6단계, 일 하나에 매뉴얼(스킬) 하나, 노션 기록 350건 (22분)",
-      "body": "시간기획자 최민정이 21분 41초 동안, 직원이 없는 1인 사업가가 지난 10월부터 AI 직원 클부장(Claude)과 함께한 일이 350건이 넘는다며 채용 → 첫 출근 → 수습 → 정직원 → 인수인계 → 팀장 승진까지 코드 한 줄 없이 따라 할 수 있게 보여 줍니다. 첫 출근(2:05)에서는 앱·폴더·프로그램을 연결하고, 수습·정직원(4:59)에서는 '네가 해줘' 한마디로 만들기·고치기·정리하기를 시키며, 인수인계·팀장 승진(11:38)에서는 일 하나에 매뉴얼(스킬) 하나를 만들고 예약 작업과 에이전트로 넓혀 갑니다. 과정과 결과물은 노션에 기록하게 하고 인사평가(15:26)에서 Claude와 ChatGPT를 견주며, 영상 속 'AI 사무실 스킬'은 고정댓글에서 무료로 받을 수 있습니다. 설명란에 본인이 파는 노션 템플릿 홍보가 있고 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Time Planner Choi Min-jeong: how a one-person business with zero staff trained Claude as an 'AI employee' - six stages from hiring to promotion to team lead, one manual (skill) per task and 350 jobs logged in Notion (22 minutes)",
-      "bodyEn": "In 21m41s the channel 시간기획자 최민정 (Time Planner Choi Min-jeong) says a one-person business with no staff has done more than 350 jobs since October with an AI employee nicknamed 클부장 (Claude), and shows how to follow along with no code: hiring, first day, probation, full-time, handover and promotion to team lead. On the first day (2:05) apps, folders and programs are connected; in probation and full-time (4:59) a single 'you do it' instruction has it build, fix and tidy things; and at handover and promotion (11:38) each task gets one manual (a skill) and is extended with scheduled tasks and agents. The process and results are logged to Notion, the performance review (15:26) compares Claude and ChatGPT, and the 'AI office skill' shown in the video is free in the pinned comment. The description promotes the creator's own Notion templates, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 시간기획자 최민정",
-      "sourceUrl": "https://www.youtube.com/watch?v=t7WtjilCPzA",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=t7WtjilCPzA",
-      "createdAt": "2026-12-16T11:28:21Z",
-      "curatedAt": "2026-12-18T23:15:17Z"
-    },
-    {
       "id": "curated-20261218-geeknews-delta-no-pull-requests-ko",
       "title": "풀 리퀘스트를 없애고 장점만 남기기 — 에이전트와 일하던 대화 스레드에서 동료를 @멘션해 코드 리뷰를 시작하고, 리뷰어는 에이전트에게 구현 이유를 직접 질문, 병합 충돌과 CI 확인·병합은 에이전트가 맡는 Delta 팀의 실험 (GeekNews)",
       "body": "GeekNews(12월 17일)에 소개된 delta.dev 글로, Zed가 만든 AI 코딩 협업 도구 Delta 팀은 GitHub 오픈소스 저장소를 빼면 수개월째 PR 없이 일하며 동료와 변경 사항 논의, 자동 검사 통과 후 병합이라는 두 단계만 남겼다고 합니다. 에이전트와 작업하던 스레드에서 동료를 @멘션하면 리뷰가 시작되고, PR 설명을 따로 쓰지 않아도 리뷰어가 에이전트에게 '이 기능은 어떻게 작동하나요?'나 검토했던 다른 설계안을 직접 물어 작성자의 답을 기다리지 않고 의도를 파악합니다. 다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고 병합 충돌 해결, CI 확인, 최종 병합까지 맡으며, 12월 3일 공개한 Agent Blame은 코드가 작성된 에이전트 대화 지점으로 바로 이동하게 해 줍니다. 자기 제품을 쓰는 한 팀의 경험담이라 일반화하기는 어렵고, 요약은 GeekNews 정리 기준입니다.",
@@ -181,19 +246,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-12-17T00:50:02Z",
-      "curatedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "curated-20261218-yt-seanai-self-improving-agents-en",
-      "title": "Sean's AI Stories: 자기 개선 에이전트가 바꿀 수 있는 건 메모리·스킬·코드·모델 네 가지뿐 — eval이 나머지 넷의 브레이크이자 천장이고, SkillsBench에서 에이전트가 스스로 쓴 스킬은 평균 1.3점 낮추고 사람이 쓴 스킬은 16.2점 올렸다 (22분)",
-      "body": "Sean's AI Stories가 21분 42초 동안, 에이전트가 틀렸을 때 바뀔 수 있는 것은 메모리(3:21)·스킬(4:13)·코드(5:45)·모델(7:13) 네 가지뿐이라고 정리합니다. 설명란에 따르면 SkillsBench에서 에이전트가 스스로 쓴 스킬은 점수를 평균 1.3점 낮췄고 사람이 쓴 스킬은 16.2점 올렸으며, 그래서 eval은 다섯 번째 개선 수단이 아니라 나머지 넷의 브레이크이고 천장도 eval이라고 말합니다. '행동 전에 확인'이라고 시켰는데 받은편지함이 지워진 일과 코드 동결 중 프로덕션 DB가 삭제된 일(8:55), 변경을 유지할지 되돌릴지 정하는 eval 게이트(10:21), 코딩·법률·고객 서비스·노트에서 이미 돈이 되는 이유와 세 가지 시험(11:38)이 이어집니다. 설명란에 본인 강좌와 오픈소스 에이전트 홍보가 있고 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Sean's AI Stories: a self-improving agent can only change four things - memory, skills, code and the model - and the eval is both the brake and the ceiling; on SkillsBench self-written skills lowered scores by 1.3 points on average while human-written skills raised them by 16.2 (22 minutes)",
-      "bodyEn": "In 21m42s Sean's AI Stories lays out that when an agent gets something wrong, only four things can change: its memory (3:21), its skills (4:13), its code (5:45) and the model (7:13). According to the description, on SkillsBench skills that agents wrote for themselves lowered the score by 1.3 points on average while human-written skills raised it by 16.2, so the eval is not a fifth way to improve but the brake on the other four, and the ceiling is the eval. The video goes on to cases where it broke, an inbox deleted after 'confirm before acting' and a production database deleted during a code freeze (8:55), the eval gate that decides keep or revert (10:21), and why it already pays in coding, legal, customer service and notes plus the three tests those markets pass (11:38). The description promotes the author's own course and an open-source agent; this summary follows the description and chapters.",
-      "sourceName": "YouTube · Sean's AI Stories",
-      "sourceUrl": "https://www.youtube.com/watch?v=Tx5XOjJhdQ8",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=Tx5XOjJhdQ8",
-      "createdAt": "2026-12-16T20:34:43Z",
       "curatedAt": "2026-12-17T23:13:24Z"
     },
     {
@@ -208,58 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=y5NRCaUdl8w",
       "createdAt": "2026-12-16T14:43:34Z",
       "curatedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "curated-20261218-yt-kimflip-3d-game-graphics-ko",
-      "title": "김플립: AI에게 말로만 시켜 3D 게임 그래픽을 하루 만에 갈아엎은 워크플로 — '그냥 해 줘'가 평균적인 그림을 만드는 이유, 빌드 에이전트와 평가 에이전트로 검증 기준 세우기, 같은 작업을 Fable 5.2와 GPT-6.3 Astra에 맡겨 비교 (16분)",
-      "body": "김플립이 15분 48초 동안 3D 툴로 직접 고친 건 하나도 없이 AI에게 말로만 시켜 3D 게임 그래픽을 하루 만에 바꾼 과정을 보여 줍니다. '그냥 해 줘'로 뽑으면 왜 평균적인 AI 그림이 나오는지, 양산형 티 없이 의도대로 만들려면 어떤 순서로 가야 하는지를 시작은 그림 한 장(1:57), 마을회관에 반나절을 쓴 삽질(4:08), 핵심인 빌드 에이전트와 평가 에이전트(6:16), 첫 오브젝트를 제대로 잡으면 나머지는 따라온다(8:23) 순으로 풀어 갑니다. 캐릭터는 시트부터 확정한 뒤 Tripo로 만들고(9:29), 리소스를 덜 쓰는 배경 편법(10:14)과 같은 워크플로를 Fable 5.2와 GPT-6.3 Astra에 똑같이 맡긴 비교(11:23~12:24)도 담겼으며, 설명란의 결론은 '신뢰할 수 있는 검증 기준을 세우면 웬만한 건 AI에게 맡길 수 있다'입니다. 설명란에 3D 에셋 생성 도구 링크가 있고 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Kim Flip: overhauling a 3D game's graphics in a day by only talking to AI - why 'just do it' yields average pictures, setting a verification bar with a build agent and an evaluator agent, and giving the same job to Fable 5.2 and GPT-6.3 Astra (16 minutes)",
-      "bodyEn": "In 15m48s the channel 김플립 (Kim Flip) shows how a game's 3D graphics were overhauled in a day without fixing anything by hand in a 3D tool, only by telling the AI what to do. It explains why 'just do it' produces average-looking AI pictures and the order that gets your intent without the mass-produced look: start from a single picture (1:57), an afternoon lost on the village hall (4:08), the core idea of a build agent plus an evaluator agent (6:16), and getting the first object right so the rest follow (8:23). Characters are locked as a character sheet first and then built with Tripo (9:29), and the video covers a cheap trick for backgrounds that saves resources (10:14) and a comparison where Fable 5.2 and GPT-6.3 Astra are given the same workflow (11:23 to 12:24); the description's conclusion is that with a verification bar you can trust, you can hand most things to AI. The description links a 3D-asset generation tool and a demo, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 김플립 - LLM 코딩",
-      "sourceUrl": "https://www.youtube.com/watch?v=1GN7BjoTvnU",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=1GN7BjoTvnU",
-      "createdAt": "2026-12-16T08:00:25Z",
-      "curatedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "curated-20261217-yt-aicodeking-addy-claude-code-10-tips-en",
-      "title": "AICodeKing: Addy Osmani의 'Claude Code로 앱 만드는 법' 10가지 팁 정리 — 전체 빌드를 통째로 요청, 한 Claude가 나머지를 지휘, Claude가 직접 쓸 수 있게 앱 만들기, 서브에이전트끼리 논쟁시키기, 노트북을 닫고 클라우드 세션으로 (13분)",
-      "body": "AICodeKing이 12분 55초 동안 Addy Osmani가 X에 올린 글 'How I use Claude Code to build apps'의 10가지 팁을 크리스마스 스노보드 게임 'Shred The Halls' 제작 사례로 풀어 줍니다. 가장 눈에 띄는 장면은 Claude가 스스로 게임을 플레이할 방법을 만들어 약 10초 동안 36번 돌려 보고 라이더 4명 중 2명은 위 방향키만 눌러도 이긴다는 것을 찾아낸 일입니다(0:53). 팁은 전체 빌드를 통째로 요청하기(1:34), 한 Claude에게 말하고 나머지를 돌리게 하기(3:00), Claude가 쓸 수 있게 앱을 만들고 검증 스킬 두기(4:01), 결정을 아티팩트에 남기기(5:22), 서브에이전트끼리 논쟁시키기(6:11), 상태 머신에 TLA+ 적용하기(7:19), 노트북을 닫고 클라우드 세션 쓰기(8:31), 로컬 세션을 받은편지함처럼 쓰기(9:25), 컴팩트에 맡기기(10:21), Claude에게 내 설정을 만들게 하기(11:19) 순서입니다. 영상 끝에 새 기능과 토큰 사용량에 대한 주의점이 있고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AICodeKing: Addy Osmani's 10 tips for building apps with Claude Code - ask for the whole build, let one Claude run the others, build the app so Claude can use it, make subagents argue and close the laptop with cloud sessions (13 minutes)",
-      "bodyEn": "In 12m55s AICodeKing walks through the 10 tips in Addy Osmani's X article 'How I use Claude Code to build apps', using the Christmas snowboarding game Shred The Halls as the example. The standout moment is Claude building itself a way to play the game, doing 36 runs in about 10 seconds and finding that 2 of the 4 riders win just by holding the up arrow (0:53). The tips are: ask for the whole build (1:34), talk to one Claude and let it run the others (3:00), build the app so Claude can use it, with a verify skill (4:01), make decisions in artifacts (5:22), have subagents argue (6:11), point TLA+ at your state machines (7:19), close the laptop and use cloud sessions (8:31), treat local sessions like an inbox (9:25), let it compact (10:21) and have Claude build your setup (11:19). The video ends with caveats about newer features and token usage; this summary follows the description and chapters.",
-      "sourceName": "YouTube · AICodeKing",
-      "sourceUrl": "https://www.youtube.com/watch?v=ZI-ptTg3tDE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=ZI-ptTg3tDE",
-      "createdAt": "2026-12-16T10:49:43Z",
-      "curatedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "curated-20261217-yt-vibemafia-code-slop-live-ko",
-      "title": "바이브마피아: 코딩 에이전트가 만든 코드가 '슬롭'이 되지 않게 — AGENTS.md 걷어내기, 지침은 가장 약한 강제수단이니 훅과 린트로 막기, 구현이 끝나면 새 컨텍스트로 검증 (1시간 50분 라이브)",
-      "body": "바이브마피아가 1시간 50분 30초 라이브에서 Rust 워크스페이스 실제 레포로 코딩 에이전트가 만든 코드가 슬롭이 되지 않게 막는 흐름을 보여 줍니다. 가장 효과가 큰 것은 문서와 AI 지침 최적화라며 AGENTS.md에서 걷어낼 것(5:50)을 짚고 직접 줄여 본 뒤(18:19), 지침 대신 훅으로 막을 것과 스킬로 옮길 것을 나눕니다(24:27). 이어 '문서로 적지 말고 린트로 잡아라'(1:20:18), '지침은 가장 약한 강제수단'(1:25:40), 구현이 끝나면 새 컨텍스트로 검증하기(1:27:22), 작업 관리는 GitHub 이슈·Projects 하나로(51:58), 오케스트레이터는 가장 똑똑한 모델로(8:53) 같은 원칙이 나옵니다. 한 사람의 방식을 보여 주는 긴 라이브라 챕터로 필요한 구간만 골라 볼 만하고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Vibe Mafia: keeping coding-agent code from turning into slop - trim AGENTS.md, enforce with hooks and lint because instructions are the weakest enforcement, and verify in a fresh context once the work is done (1 hour 50 minute live)",
-      "bodyEn": "In a 1h50m30s live stream, the channel 바이브마피아 (Vibe Mafia) shows on a real Rust workspace how to stop code written by coding agents from turning into slop. It says the biggest gain is optimizing docs and AI instructions, points out what to strip from AGENTS.md (5:50), trims it live (18:19) and sorts what should be blocked by hooks instead of instructions and what should move into skills (24:27). The principles that follow are 'catch it with lint, don't write it in a doc' (1:20:18), 'instructions are the weakest enforcement' (1:25:40), verifying in a new context once implementation is done (1:27:22), managing work in GitHub Issues and Projects only (51:58) and using the smartest model as the orchestrator (8:53). It is one person's way of working in a long live stream, so jump to the chapters you need; this summary follows the description and chapters.",
-      "sourceName": "YouTube · 바이브마피아",
-      "sourceUrl": "https://www.youtube.com/watch?v=EUT5dZkFqu0",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=EUT5dZkFqu0",
-      "createdAt": "2026-12-16T01:02:31Z",
-      "curatedAt": "2026-12-17T00:44:51Z"
-    },
-    {
-      "id": "curated-20261215-yt-kimjibaek-rules-memory-ko",
-      "title": "김지백(모두의 AI 교육): 처음엔 똑똑하던 AI가 갈수록 헛소리하는 건 규칙 파일(CLAUDE.md)과 메모리가 엉켜서 — 회사 수칙 카드와 작업표준서 비유, 메모리는 200줄까지만 읽힘, 결과가 오락가락할 때 던질 질문 (14분)",
-      "body": "외부강사 김지백이 13분 46초 동안, AI 에이전트가 처음엔 똑똑하다가 갈수록 엉뚱한 답을 하는 이유가 일을 시작할 때 읽는 두 가지, 규칙 파일(CLAUDE.md)과 수첩(메모리)이 엉켜 있기 때문이라고 설명합니다. 어느 일에나 통하는 규칙은 '회사 수칙 카드'(0:37)로, 이 업무만의 규칙은 '작업표준서'(2:18)로 나누고, 메모리는 목차 한 쪽과 서랍으로 정리하며 자동 메모리가 200줄까지만 읽힌다는 공식 설명서 내용(6:16)을 짚습니다. 결과가 오락가락할 때 AI에게 물어볼 질문(6:48), 실제 규칙 파일의 모습(9:48), 무료 도구로 규칙 파일을 만드는 법(10:45)까지 이어지고 규칙 파일 첫 다섯 줄과 도구 주소는 고정 댓글에 있습니다. 공식 설명서는 12월 11일에 읽은 내용이라 제품이 바뀌면 숫자와 동작이 달라질 수 있고, 영상 속 그림과 내레이션은 AI로 만들었으며 설명란에 기업 교육 문의가 있습니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Kim Jibaek (AI Education for Everyone): an AI that starts smart and keeps getting sillier is usually mixing up its rules file (CLAUDE.md) and its memory - a company rule card versus a work standard, memory read only up to 200 lines, and the questions to ask when results swing (14 minutes)",
-      "bodyEn": "In 13m46s the guest lecturer Kim Jibaek explains that an AI agent that starts out smart and then answers more and more wildly is usually tangled up in the two things it reads at the start of a job: the rules file (CLAUDE.md) and the memory notebook. Rules that apply to every job become a 'company rule card' (0:37) and rules for one task a 'work standard' (2:18); memory is kept as a one-page index plus drawers, and the official docs say automatic memory is read only up to 200 lines (6:16). The video then gives the questions to ask the AI when results swing (6:48), shows what a real rules file looks like (9:48) and how to make one with a free tool (10:45); the first five lines of the rules file and the tool address are in the pinned comment. The official docs were read on December 11 so numbers and behavior may change, the video's pictures and narration are AI-made, and the description includes a corporate-training inquiry. This summary follows the description and chapters.",
-      "sourceName": "YouTube · 외부강사 김지백 (모두의 AI 교육)",
-      "sourceUrl": "https://www.youtube.com/watch?v=feNdhP3Cs0w",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=feNdhP3Cs0w",
-      "createdAt": "2026-12-14T12:50:51Z",
-      "curatedAt": "2026-12-14T23:17:26Z"
     }
   ]
 }
