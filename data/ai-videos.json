@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-20T23:11:09Z",
+  "generatedAt": "2026-12-21T23:12:09Z",
   "videos": [
+    {
+      "id": "vid-osju-googlecloudtech-ai-coding-2026-2027",
+      "youtubeId": "osjUnYNjDwE",
+      "category": "lecture",
+      "title": "2026년 AI 코딩은 어떻게 바뀌었나, 2027년은? — 에이전트 코딩 워크플로, Antigravity 1년, 하네스 엔지니어링, 모바일 AI 코딩 5가지 변화",
+      "titleEn": "AI coding in 2026 & what's next in 2027 (from Google engineers)",
+      "descKo": "단발 프롬프트에서 계획·수정·테스트·검증을 하는 에이전트 코딩으로의 이동, Antigravity 1년(공유 하네스 하나에 표면 10개), 같은 모델의 SWE-sweep 점수를 12.8%에서 39%로 올린 하네스 엔지니어링 사례, Firebase AI Logic·MCP·Agent Skills·AGENTS.md를 다룬 모바일 AI 코딩 변화 5가지 (24분, 영어, 설명란 기준, Google 제작·자사 수치).",
+      "descEn": "The shift from single-task prompts to agentic coding where agents plan, edit, test and verify, Antigravity's first year (10 surfaces on one shared harness), a harness-engineering case that raised the same model's SWE-sweep score from 12.8% to 39%, and five changes in mobile AI coding covering Firebase AI Logic, MCP, Agent Skills and AGENTS.md (24 minutes; summarized from the description; produced by Google, so the figures are its own).",
+      "channel": "Google Cloud Tech",
+      "publishedAt": "2026-12-21T17:59:39Z",
+      "addedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "vid-bnj4-gogopostit-ai-game-one-month-ko",
+      "youtubeId": "bnj48PmFGy0",
+      "category": "usecase",
+      "title": "AI로 만든 모바일 게임 출시 한 달 후기 — 수익 3달러, 문제점 분석과 1.2.0·1.3.0 패치로 두 번 갈아엎은 과정",
+      "titleEn": "One Month After Shipping a Mobile Game Made with AI: $3 in Revenue and Two Overhauls",
+      "descKo": "AI(해시태그 #ClaudeCode)로 만든 APEX GRID 출시 한 달 성적, 문제점 분석, 1.2.0·1.3.0 패치 과정 (9분, 설명란·타임라인 기준, 한 게임의 사례).",
+      "descEn": "The one-month results of APEX GRID, a game built with AI (hashtag #ClaudeCode), a problem analysis and the 1.2.0 and 1.3.0 patches (9 minutes, Korean; summarized from the description and timeline; one game's story).",
+      "channel": "고고!포스트잇!(GoGo!Post_IT)",
+      "publishedAt": "2026-12-21T09:00:11Z",
+      "addedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "vid-9qr7-nosignal-huge-apps-ai-agents-setup",
+      "youtubeId": "9qR7E3Gjz5k",
+      "category": "usecase",
+      "title": "AI 에이전트로 거대한 앱을 만드는 내 전체 세팅 — 여섯 대의 머신, 마법은 없다",
+      "titleEn": "How I Build Huge Apps With AI Agents - My Whole Setup, Six Machines And No Magic",
+      "descKo": "직접 테스트하는 작업용 PC와 컴파일을 돌리는 헤드리스 박스, Tailscale로 묶은 여러 머신, 프로젝트마다 마지막 에이전트와 세션을 기억하는 Herd 프로젝트 패널, 머신끼리 일을 나누는 방식과 1년 쓴 에이전트 평가 (28분, 영어, 설명란 앞부분 기준).",
+      "descEn": "A workstation you test on plus a headless box that compiles, several machines joined over Tailscale, a Herd projects panel that remembers each project's last agent and session, how machines share work, and a verdict on agents after a year (28 minutes; summarized from the first part of the description).",
+      "channel": "NO SIGNAL",
+      "publishedAt": "2026-12-20T11:28:09Z",
+      "addedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "vid-28e5-duncanrogoff-anthropic-skills-not-agents",
+      "youtubeId": "28E5K1O9byQ",
+      "category": "lecture",
+      "title": "Anthropic 엔지니어들은 에이전트를 만들지 않는다 — 대신 만드는 것, Claude 스킬 6단계",
+      "titleEn": "Anthropic's Engineers Don't Build AI Agents (Here's What They Build Instead)",
+      "descKo": "에이전트 하나에 스킬을 얹는 방식, 스킬 폴더 구조, skill-creator로 첫 스킬 만들기, 화면 녹화로 스킬 가르치기, 남이 만든 스킬 찾기와 안전 확인, 스킬 없이 돌리는 단계까지 (14분, 영어, 설명란·챕터 기준, 유료 커뮤니티 홍보 포함).",
+      "descEn": "Loading one agent with skills, what is inside a skill folder, letting skill-creator build your first skill, teaching a skill by recording your screen, finding community skills and checking they are safe, and running with no skills (14 minutes; summarized from the description and chapters; promotes a paid community).",
+      "channel": "Duncan Rogoff | Learn Claude Code",
+      "publishedAt": "2026-12-19T17:00:36Z",
+      "addedAt": "2026-12-21T23:12:09Z"
+    },
     {
       "id": "vid-phbn-offworkdev-usage-limit-context-ko",
       "youtubeId": "pHBnji_Srus",
@@ -122,30 +170,6 @@
       "addedAt": "2026-12-18T23:15:17Z"
     },
     {
-      "id": "vid-bv1f-simonscrapes-7-levels-claude",
-      "youtubeId": "Bv1fmIknjTU",
-      "category": "lecture",
-      "title": "Claude로 일하는 7단계 — 터미널에서 알아서 도는 뉴스레터까지, 단계마다 올라가는 습관",
-      "titleEn": "The 7 Levels of Building With Claude (and how to level up)",
-      "descKo": "영상을 주간 뉴스레터로 바꾸는 한 가지 일을 터미널, 프로젝트, 컨텍스트 작성, 규칙 작성, 자체 점검 체크리스트, 스킬 테스트, 예약 실행의 7단계로 돌려 보고 단계마다 올라가는 습관을 짚습니다 (17분, 영어, 설명란·챕터 기준, 커뮤니티 홍보 포함).",
-      "descEn": "Runs one job, turning a YouTube video into a weekly newsletter, seven ways - terminal, Projects, writing context, writing rules, a self-check checklist, testing skills and a schedule - with the one habit that moves you up at each level (17 minutes; summarized from the description and chapters; promotes the channel's community).",
-      "channel": "Simon Scrapes",
-      "publishedAt": "2026-12-17T16:30:36Z",
-      "addedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "vid-ij3y-kantan-12-laws-ai-coding",
-      "youtubeId": "ij3yt5rBbyM",
-      "category": "tip",
-      "title": "시니어 엔지니어의 AI 코딩 12법칙 — 리뷰 병목 없이 AI 코드를 내보내는 법",
-      "titleEn": "The Senior Engineer's 12 Laws of AI Coding",
-      "descKo": "도구 권한 최소화, 임베딩 중복 탐지, 깨끗한 작업 트리, 깊은 인터페이스, 퍼징·뮤테이션 테스트, 긴 규칙 파일 금지, 보안 검사를 넣은 피드백 루프, 무한 재시도 금지까지 12가지 (23분, 영어, 설명란·챕터 기준).",
-      "descEn": "Twelve laws including least-privilege tool access, embedding-based duplicate detection, a clean working tree, deep interfaces, fuzzing and mutation testing, no long rules files, a feedback loop with security checks and no infinite retries (23 minutes; summarized from the description and chapters).",
-      "channel": "Kantan Coding",
-      "publishedAt": "2026-12-17T16:12:59Z",
-      "addedAt": "2026-12-18T23:15:17Z"
-    },
-    {
       "id": "vid-sdix-dante-freehand-light-harness-ko",
       "youtubeId": "-SDIX5Ybbls",
       "category": "tip",
@@ -156,30 +180,6 @@
       "channel": "단테",
       "publishedAt": "2026-12-17T09:00:37Z",
       "addedAt": "2026-12-19T23:14:19Z"
-    },
-    {
-      "id": "vid-y5nr-hurdai-joseon-squad-ko",
-      "youtubeId": "y5NRCaUdl8w",
-      "category": "usecase",
-      "title": "게임 개발이 처음인데 코덱스·클로드 코드로 1달 만에 대만 앱스토어 유료 RPG 2위 게임을 만든 과정",
-      "titleEn": "How I Built a Game That Hit No. 2 Paid RPG in Taiwan's App Store in One Month (Revenue Disclosed)",
-      "descKo": "100시간 웹 게임 챌린지에서 2D 조선 민화 도트로 방향을 꺾은 과정, 'HTML 금지' 규칙, 페이블 5.2·Veo 도트·모션 파이프라인, 봇 시뮬레이션 밸런싱, 광고·인앱결제 없는 유료 출시와 수익 대시보드 (13분, 설명란·챕터 기준, 본인 게임 링크 포함).",
-      "descEn": "From a 100-hour web-game challenge to 2D Joseon folk-painting pixel art: the 'no HTML' rule, a Fable 5.2 and Veo pipeline for pixel art and motion, bot-simulation balancing, a paid launch with no ads or in-app purchases and the revenue dashboard (13 minutes, Korean; summarized from the description and chapters; links their own game).",
-      "channel": "허드 AI",
-      "publishedAt": "2026-12-16T14:43:34Z",
-      "addedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "vid-1ptk-firstcode-paseo-multi-ai-team-ko",
-      "youtubeId": "1pTkZzhuF1g",
-      "category": "tip",
-      "title": "클로드·코덱스·안티그래비티 따로 켜지 마세요 — 무료 앱 하나로 한 팀 묶는 법 (Paseo)",
-      "titleEn": "Stop Opening Claude, Codex and Antigravity Separately: Combine Them into One Team with a Free App (Paseo)",
-      "descKo": "구독 한도가 새는 이유, Orca·Herdr·T3 Code와 Paseo 비교, 주특기 분업·빈 코덱스 창 교차 검수·AGENTS.md 한도 바통 터치 3가지 패턴, 복사해 쓸 AGENTS.md 뼈대와 계정 정지 주의점 (9분, 설명란·챕터 기준).",
-      "descEn": "Why subscription limits leak, Paseo compared with Orca, Herdr and T3 Code, three patterns (specialty division of labor, cross-checking in a blank Codex window, handing over at a usage limit through AGENTS.md), a copy-ready AGENTS.md skeleton and account-suspension cautions (9 minutes, Korean; summarized from the description and chapters).",
-      "channel": "첫코드 | AI 바이브코딩",
-      "publishedAt": "2026-12-16T12:59:28Z",
-      "addedAt": "2026-12-18T23:15:17Z"
     }
   ]
 }

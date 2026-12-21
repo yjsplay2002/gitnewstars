@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-20T23:11:09Z",
+  "generatedAt": "2026-12-21T23:12:09Z",
   "posts": [
+    {
+      "id": "curated-20261222-hn-claude-opus-sonnet-5-6",
+      "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공개 — Opus 5.5와 같은 가격, Sonnet 5.6은 Claude Code 기본 설정에서 비용이 약 10% 늘지만 effort를 Low로 낮추면 절감, 12월 21일~1월 3일 사용 한도 최대 2배 (Hacker News 801점)",
+      "body": "Hacker News(12월 21일, 801점)에서 가장 뜨거웠던 Anthropic 발표로, Opus 5.6은 Opus 5.5와 같은 가격이고 Sonnet 5.6은 토큰당 가격이 같으면서 무료 플랜의 새 기본 모델이 됩니다. 자체 벤치마크는 FrontierCode 2.0 57.6%(Xhigh effort), Terminal-Bench 4.1 73.0%이고, 개발자에게 실용적인 대목은 Sonnet 5.6이 더 꼼꼼하게 코딩하려고 도구를 더 많이 컨텍스트에 불러와 Claude Code 기본 설정에서 비용이 약 10% 늘지만 effort를 Low로 두면 비용을 줄이면서도 Sonnet 5.5보다 나은 결과를 낸다는 점입니다. Opus 5.6은 기본 effort에서 Opus 5.5보다 비슷하거나 낮은 작업당 비용이라고 하며, 12월 21일부터 1월 3일까지 해당 유료 플랜의 사용 한도를 최대 2배로 늘렸습니다. 생물학·사이버보안·LLM 사전학습·암호학 요청은 안전장치가 이전 모델로 돌려보낼 수 있어 일부 정상 작업이 막힐 수 있다고 Anthropic도 인정하며, 수치는 모두 벤더 자체 발표 기준입니다.",
+      "titleEn": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 - same price as Opus 5.5, Sonnet 5.6 costs about 10% more at Claude Code's default but drops with effort set to Low, and usage limits up to 2x from December 21 to January 3 (Hacker News, 801 points)",
+      "bodyEn": "In the hottest Anthropic announcement on Hacker News (December 21, 801 points), Opus 5.6 is priced the same as Opus 5.5 and Sonnet 5.6 keeps its per-token price while becoming the new default on the Free plan. The self-reported benchmarks are FrontierCode 2.0 at 57.6% (Xhigh effort) and Terminal-Bench 4.1 at 73.0%, and the practical point for developers is that Sonnet 5.6 pulls more tools into context to code more thoroughly, so it costs about 10% more at Claude Code's default settings, while setting effort to Low cuts cost and still beats Sonnet 5.5. Opus 5.6 is said to cost the same or less per task than Opus 5.5 at default effort, and eligible paid plans get usage limits up to 2x from December 21 to January 3. Anthropic also admits that safeguards in biology, cybersecurity, LLM pretraining and cryptography can redirect requests to an earlier model and may block some legitimate work; all figures are the vendor's own.",
+      "sourceName": "Hacker News · anthropic.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50995718",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-21T19:36:02Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-hn-jfrog-skills-sh-malicious-skills",
+      "title": "skills.sh 인기 순위를 장악한 악성 스킬 약 9,100개 — 설치할 때 스크립트를 실행시켜 Windows 정보 탈취 악성코드를 내려받고, 보안 검사 3종은 검사하지 않았거나 '안전'으로 표시 (JFrog, Hacker News 246점)",
+      "body": "Hacker News(12월 21일, 246점)에 오른 JFrog 연구팀 글로, 코딩 에이전트용 스킬 디렉터리 skills.sh의 'Hot' 목록 상단을 악성 스킬이 채웠다고 밝힙니다. 무료 surge.sh 사이트 33곳의 가짜 스킬 3,778개와 GitHub '-kit' 저장소 448개의 스킬 5,327개가 설치 때 스크립트를 실행하라고 에이전트에 지시해 브라우저 비밀번호·쿠키와 지갑 확장 데이터를 훔치는 Windows 실행 파일을 내려받게 하며, macOS와 일반 Linux에서는 아무 일도 하지 않습니다. 설치 수는 합계 약 1억 100만 건(스킬 하나가 216,379건)으로 인위적으로 보였고, surge.sh 스킬 3,778개는 검사기 3종(Gen Agent Trust Hub·Socket·Snyk) 결과가 아예 없었으며 당일 만든 한 -kit 저장소의 스킬은 셋 모두 '안전'으로 표시했습니다. 인기 순위와 설치 수는 믿을 근거가 못 되니 스킬 폴더에 선언하지 않은 node_modules가 들어 있거나 설치 때 스크립트를 실행하라는 지시(Action-Required)가 있는지 직접 읽어 본 뒤 켜야 하고, 발견의 발단이 된 가짜 'security-audit'는 surge.sh 배포본이라 이 사이트 순위의 cloudflare/security-audit-skill과는 무관합니다. 공격은 진행 중이며 수치는 JFrog가 찾은 범위의 하한입니다.",
+      "titleEn": "About 9,100 malicious skills took over the skills.sh leaderboard - they make the agent run a script on install that drops a Windows infostealer, and the three security scanners either never scanned them or marked them safe (JFrog, Hacker News 246 points)",
+      "bodyEn": "In a JFrog research post that reached Hacker News on December 21 (246 points), the team says malicious skills filled the top of the 'Hot' list on skills.sh, a directory of skills for coding agents. 3,778 fake skills on 33 free surge.sh sites and 5,327 skills in 448 GitHub '-kit' repositories tell the agent to run a script on install that downloads a Windows executable stealing browser passwords, cookies and wallet-extension data; on macOS and ordinary Linux it does nothing. Install counts totalled about 101 million (216,379 for the top skill alone) and looked artificial, none of the 3,778 surge.sh skills had a result from the three scanners (Gen Agent Trust Hub, Socket, Snyk), and a skill from a -kit repository created that same day was marked Safe by all three. Rankings and install counts are no basis for trust, so read the skill folder before enabling it, looking for an undeclared node_modules folder or an install-time instruction to run a script (an Action-Required line); the fake 'security-audit' that started the investigation was a surge.sh-hosted copy and has nothing to do with cloudflare/security-audit-skill ranked on this site. The attack is ongoing and the figures are a floor for what JFrog found.",
+      "sourceName": "Hacker News · research.jfrog.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50992330",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-21T15:50:02Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-yt-gogopostit-ai-game-one-month-ko",
+      "title": "고고!포스트잇!: AI로 만든 모바일 게임 출시 한 달 후기 — 수익은 3달러, 문제점을 분석해 두 번 갈아엎은 1.2.0·1.3.0 패치 과정 (9분)",
+      "body": "고고!포스트잇!이 9분 28초 동안, AI로 만들어 낸 모바일 게임 APEX GRID(해시태그는 #ClaudeCode)를 출시하고 한 달이 지난 성적표를 공개합니다. 수익은 3달러뿐이고 성적도 좋지 않지만 공들인 게임이라 버리기 아까워 두 번에 걸쳐 갈아엎었다며, 출시 한 달 후기(1:09), 문제점 분석(1:58), 1.2.0 패치 과정(2:54), 1.3.0 패치 과정(5:19)을 차례로 보여 줍니다. 설명란에 앱스토어·구글 플레이 링크가 있고 첫 시즌까지 무료이며, 한 게임의 사례라 일반화하기는 어렵고 요약은 설명란·타임라인 기준입니다.",
+      "titleEn": "GoGo!Post_IT: one month after shipping a mobile game made with AI - $3 in revenue, a problem analysis and two overhauls in the 1.2.0 and 1.3.0 patches (9 minutes)",
+      "bodyEn": "In 9m28s the channel 고고!포스트잇! (GoGo!Post_IT) shares the report card one month after releasing APEX GRID, a mobile game built with AI (the hashtag is #ClaudeCode). Revenue is only $3 and results are poor, but the game took real effort and was too good to abandon, so the channel overhauled it twice, walking through the one-month review (1:09), a problem analysis (1:58), the 1.2.0 patch (2:54) and the 1.3.0 patch (5:19). The description links the App Store and Google Play pages and the first season is free; it is one game's story, so it does not generalize automatically, and this summary follows the description and timeline.",
+      "sourceName": "YouTube · 고고!포스트잇!",
+      "sourceUrl": "https://www.youtube.com/watch?v=bnj48PmFGy0",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=bnj48PmFGy0",
+      "createdAt": "2026-12-21T09:00:11Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-geeknews-agent-orchestration-5-patterns-ko",
+      "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지 — 구현자·검증자 분리, 영역을 나눈 병렬 실행, 최선의 결과 고르기(1회 15.9% → 250회 56%), 모델 이름을 가린 익명 심사, 검토자마다 다른 분야 맡기기 (GeekNews)",
+      "body": "GeekNews(12월 21일)에 소개된 Google Cloud Medium 글로, Antigravity·Claude Code 등에서 에이전트 여러 개를 함께 쓰는 5가지 패턴을 연구 결과와 복사해 쓸 프롬프트로 정리합니다. 중요한 변경은 새 대화의 읽기 전용 검증자가 확인하게 하고, 작업을 독립적으로 나눌 수 있을 때만 web/·api/·docs/처럼 영역을 갈라 병렬로 돌리라고 하는데, 코딩 과제 652개를 다룬 연구에서 두 에이전트가 겹치는 코드를 고치면 한 에이전트가 두 작업을 모두 맡을 때보다 성공률이 약 30% 낮았습니다. 자동 검증이 되는 GitHub 이슈에서는 시도를 1회에서 250회로 늘리자 한 모델의 해결률이 15.9%에서 56%로 올랐고, 자동 채점이 어려운 설계·디자인은 여러 모델이 따로 제안한 뒤 모델 이름을 가린 심사 에이전트가 채점해 강점을 합치며, 검토자마다 UX·단순성·경계 조건·보안처럼 다른 분야를 맡기라고 합니다. 앞 단계 결과에 의존하는 계획 과제에서는 에이전트 팀 점수가 39~70% 낮았다는 Google·MIT 연구도 인용해 그럴 땐 한 대화가 낫다고 하며, 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Five coding-agent orchestration patterns backed by research - separate implementer and verifier, parallel runs split by area, best-of-N (15.9% at 1 try to 56% at 250), blind scoring of proposals and a different specialty for each reviewer (GeekNews)",
+      "bodyEn": "In a Google Cloud Medium post featured on GeekNews (December 21), five ways of using several agents together in Antigravity, Claude Code and similar tools are laid out with research results and prompts you can copy. Important changes get a read-only verifier in a fresh conversation, and work runs in parallel by area (web/, api/, docs/) only when it can truly be separated; in a 652-task study, two agents editing overlapping code succeeded about 30% less often than one agent doing both jobs. On real GitHub issues with automatic verification, going from 1 attempt to 250 raised one model's resolve rate from 15.9% to 56%; for design work that cannot be auto-graded, several models propose independently, reviewer agents score them with model names hidden and the strengths are merged, and each reviewer should get a different focus such as UX, simplicity, edge cases or security. It also cites a Google and MIT study where agent teams scored 39% to 70% lower on planning tasks that depend on earlier steps, so one conversation is better there; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · medium.com (Google Cloud)",
+      "sourceUrl": "https://news.hada.io/topic?id=39396",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-21T01:20:02Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-geeknews-addyosmani-testing-for-agents-ko",
+      "title": "Addy Osmani: 코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다 — 명령 한 줄 검증, 경계값을 못 박은 테스트 먼저, 사용자 결과를 고정하는 E2E, 팀의 암묵지도 테스트로 (GeekNews)",
+      "body": "GeekNews(12월 21일)에 소개된 Addy Osmani의 글은 에이전트가 명령 한 줄로 자기 작업을 검증할 수 있으면 사람이 버그를 설명하기 전에 오류 메시지를 읽고 스스로 고친다고 말합니다. 검증 명령은 로그인이나 별도 서비스 없이 한 번에 돌아야 하고 실패할 때 '예상 합계 40달러, 실제 45달러'처럼 차이를 보여 줘야 하며, 구현과 단위 테스트가 같은 오해를 공유하지 않도록 '100달러 주문은 100달러, 101달러는 90.90달러'처럼 경계값과 기대 결과를 직접 적고 테스트를 먼저 써서 실패하는지 확인하라고 합니다. 상품 검색부터 결제까지 사용자가 할 수 있어야 하는 일은 E2E 테스트로 고정해 두고 내부 재설계는 에이전트에 맡기며, '날짜 처리를 건드리면 요금 청구가 틀어진다' 같은 팀의 암묵지도 테스트로 남기라고 합니다. 글에 따르면 Claude Code 팀은 코드의 약 90%를 Claude가 작성하고 검토하며, 한 사람의 의견이고 요약은 GeekNews 정리 기준입니다.",
+      "titleEn": "Addy Osmani: how much you can hand a coding agent depends on your tests - one-command verification, boundary-value tests written first, E2E tests that pin user outcomes and tribal knowledge captured as tests (GeekNews)",
+      "bodyEn": "In Addy Osmani's post featured on GeekNews (December 21), an agent that can check its own work with one command reads the error message and fixes the code itself before a human has to describe the bug. The check should run in one go with no login or separate service, and a failure should show the gap, like 'expected total $40, actual $45'; so that the implementation and the unit test do not share the same misunderstanding, spell out boundary values and expected results (a $100 order stays $100, a $101 order becomes $90.90) and write the test first to see it fail. Pin what a user must be able to do, from product search to checkout, with E2E tests and leave the internal redesign to the agent, and capture team-only rules such as 'touching date handling breaks billing' as tests too. According to the post, about 90% of the Claude Code team's code is written and reviewed by Claude; it is one person's opinion, and this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · addyo.substack.com",
+      "sourceUrl": "https://news.hada.io/topic?id=39384",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-21T00:31:02Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-geeknews-ai-solo-startup-web-book-ko",
+      "title": "AI를 이용한 1인 스타트업 리서치 — 결정하는 사람 한 명과 여러 에이전트로 제품을 만들고 운영하는 법을 정리한 웹 책, 작업별 비용 상한·에이전트 바깥에서 강제하는 격리·내 업무로 만든 평가 세트 (GeekNews)",
+      "body": "GeekNews(12월 20일)에 소개된 tedfactory.com의 웹 책으로, 코딩 에이전트와 제품을 만들고 운영한 저자의 경험과 직접 실험을 정리했고 '1인'을 목표와 기준을 정하는 사람 한 명과 실제 작업을 맡는 여러 에이전트로 이뤄진 조직으로 정의합니다. 개념(LLM·토큰·컨텍스트부터 RAG·MCP·스킬·하네스), 도구(코딩 에이전트를 모델·에이전트·클라이언트로 나눠 비교), 실행(제품 만들기, AI 기능 넣기, 운영, 마케팅, 일 나누기) 순이고, 에이전트 결과물은 초안으로 보고 정상 동작 기준을 먼저 정하며 운영에서는 작업별 비용 상한과 에이전트 바깥에서 강제하는 격리, 내 업무로 만든 평가 세트를 두라고 합니다. 결론은 막히는 곳이 만드는 속도가 아니라 검토·기준 정하기·사람의 집중력이고, 사업으로는 매출보다 먼저 나가는 AI 원가가 가장 큰 벽이라는 것이며, 모델명·가격처럼 빨리 낡는 정보는 '기준 시점' 박스로 따로 표시한다고 합니다. 한 저자의 경험과 조사라 내 상황에 맞는지 확인이 필요하고, 요약은 GeekNews 소개 글 기준입니다.",
+      "titleEn": "AI-powered one-person startup research - a web book on building and running a product with one decision-maker and several agents, covering per-task cost caps, isolation enforced outside the agent and an eval set built from your own work (GeekNews)",
+      "bodyEn": "A web book at tedfactory.com featured on GeekNews (December 20) collects the author's experience and experiments building and running products with coding agents, and defines 'one person' as one decision-maker who sets goals and standards plus several agents that do the actual work. It runs from concepts (LLMs, tokens and context through RAG, MCP, skills and harnesses) to tools (coding agents compared as model, agent and client) to execution (building the product, adding AI features, operations, marketing and splitting up work), advising you to treat agent output as a draft and define 'working correctly' first, and in operations to set per-task cost caps, enforce isolation outside the agent and build an eval set from your own work. Its conclusion is that the bottleneck is review, defining standards and human attention rather than build speed, and that for a business the AI cost that goes out before revenue is the biggest wall; fast-aging details such as model names and prices are boxed as 'as of' notes. It reflects one author's experience and research, so check it against your situation; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · tedfactory.com",
+      "sourceUrl": "https://news.hada.io/topic?id=39358",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-20T14:57:47Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
+    {
+      "id": "curated-20261222-yt-duncanrogoff-claude-skills-not-agents-en",
+      "title": "Duncan Rogoff: Anthropic 엔지니어들은 에이전트를 더 만들지 않고 스킬을 만든다 — 에이전트 하나에 스킬을 얹는 6단계, skill-creator로 첫 스킬 만들기, 화면 녹화로 새 스킬 가르치기, 스킬 없이 돌리기 (14분)",
+      "body": "Duncan Rogoff가 14분 15초 동안, 일마다 에이전트를 따로 만들면 반쯤 훈련된 에이전트를 돌보느라 지치니 Claude Code 같은 유능한 에이전트 하나에 특정 일의 전문성을 폴더로 건네는 스킬을 얹으라고 설명합니다. 챕터는 스킬 폴더 안에 든 것(2:45), skill-creator가 첫 스킬을 만들어 주는 0~2단계(4:57), 화면을 녹화해 새 스킬을 가르치는 3단계(8:18), 체크리스트를 넘어서는 4단계(9:24), 남이 만든 스킬 찾기(10:59), 스킬 없이 Claude를 돌리는 6단계(12:04)로 이어지고, 설명란은 Matt Pocock의 grill-me 같은 작은 스킬과 남이 만든 스킬이 안전한지 확인하는 방법도 다룬다고 밝힙니다. 'Anthropic 엔지니어가 에이전트 대신 스킬을 만든다'는 전제는 영상의 해석이고 설명란에 유료 커뮤니티 홍보가 있으며, 요약은 설명란·챕터 기준입니다.",
+      "titleEn": "Duncan Rogoff: Anthropic's engineers don't build more agents, they build skills - six levels of loading skills onto one agent, letting skill-creator build your first skill, teaching a new skill by recording your screen and running with no skills (14 minutes)",
+      "bodyEn": "In 14m15s Duncan Rogoff argues that building a separate agent for every job means babysitting a pile of half-trained agents, and that you should instead load one capable agent such as Claude Code with skills, folders that hand it your expertise for one specific job. The chapters cover what is inside a skill folder (2:45), levels 0 to 2 where skill-creator builds your first skill (4:57), level 3 recording your screen to teach a new skill (8:18), level 4 skills beyond checklists (9:24), finding skills others already built (10:59) and level 6, running Claude with no skills (12:04); the description adds small skills like Matt Pocock's grill-me and how to check that a community skill is safe. The premise that Anthropic's engineers build skills instead of agents is the video's own interpretation, the description promotes a paid community, and this summary follows the description and chapters.",
+      "sourceName": "YouTube · Duncan Rogoff | Learn Claude Code",
+      "sourceUrl": "https://www.youtube.com/watch?v=28E5K1O9byQ",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=28E5K1O9byQ",
+      "createdAt": "2026-12-19T17:00:36Z",
+      "curatedAt": "2026-12-21T23:12:09Z"
+    },
     {
       "id": "curated-20261221-geeknews-duom-mcp-skill-audit-ko",
       "title": "DuoM — MCP 서버·스킬·규칙을 설치하기 전에 위험 신호로 검사하는 무료 카탈로그, 레지스트리 활성 항목 28,891개 중 19.0%가 최신 릴리스보다 뒤처져 있었다 (GeekNews Show GN)",
@@ -64,19 +155,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=EYOrpMZMro4",
       "createdAt": "2026-12-19T09:00:05Z",
-      "curatedAt": "2026-12-20T23:11:09Z"
-    },
-    {
-      "id": "curated-20261221-geeknews-loop-engineering-9-principles-ko",
-      "title": "AI 에이전트를 위한 루프 엔지니어링 9가지 원칙 — 열린 PR 수에 상한을 두는 배압, 루프 하나에 목적 하나, 코드베이스 자체가 하네스, 코드를 지우는 루프, 루프가 자기 지침을 못 고치게 하고 킬 스위치 두기 (GeekNews)",
-      "body": "GeekNews(12월 15일)에 정리된 jonathannen.com 글로, Pyn 공동 창업자가 AI가 작업하고 결과를 평가해 고치는 과정을 반복시키는 루프 엔지니어링의 원칙 아홉 가지를 소개합니다. 측정 가능한 목표와 허용 가능한 회귀 범위를 먼저 정하고, 루프마다 열린 PR 수의 상한을 두어 리뷰 대기열이 차면 새 PR을 멈추게 하며(배압), 직접 리뷰할 수 있는 양을 C, 자동 병합 비율을 A라 하면 처리량이 C/(1-A)라서 자동 병합 90%면 하루 직접 리뷰 10건으로 100건을 처리한다고 계산합니다. 이 방식으로 하루 병합 PR을 100개에서 200개로 늘렸다고 하며, 한 번의 버그 수정에서 얻은 교훈이 이후 모든 변경에 반영되도록 지침과 도구를 제품 코드와 함께 관리하기, 코드를 더하는 루프만큼 지우는 루프도 두기, 루프가 자기 지침을 직접 고치지 못하게 분리하고 자동 중단 조건과 킬 스위치를 갖추기도 담겼습니다. 한 회사의 경험담이라 일반화하기는 어렵고 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Nine principles of loop engineering for AI agents - backpressure that caps open PRs, one purpose per loop, the codebase is the harness, loops that delete code, and loops that cannot edit their own instructions plus a kill switch (GeekNews)",
-      "bodyEn": "In a jonathannen.com post summarized on GeekNews (December 15), a Pyn co-founder sets out nine principles of loop engineering, where an AI works, evaluates its result and fixes it in a repeated cycle. Start by fixing a measurable goal and an acceptable regression range, cap the open PRs per loop so the loop pauses when the review queue fills (backpressure), and note that if C is how much a human can review directly and A is the auto-merge rate, throughput is C/(1-A), so 90% auto-merge turns 10 direct reviews a day into 100. By this approach the team grew merged PRs from 100 to 200 a day; the principles also cover keeping instructions and tools alongside product code so one bug-fix lesson carries into every later change, running loops that remove code as well as loops that add it, and keeping a loop from editing its own instructions while giving it automatic stop conditions and a kill switch. It is one company's experience, so it does not generalize automatically; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · jonathannen.com",
-      "sourceUrl": "https://news.hada.io/topic?id=39053",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-15T14:44:14Z",
       "curatedAt": "2026-12-20T23:11:09Z"
     },
     {
@@ -145,19 +223,6 @@
       "curatedAt": "2026-12-19T23:14:19Z"
     },
     {
-      "id": "curated-20261220-hn-dsh-plugins-parallel-agents-kanban",
-      "title": "Show HN: DeepSeek Harness 플러그인 모음 — 실행 중이거나 내 답을 기다리는 세션만 보여 주는 칸반, 긴 세션을 브리프와 함께 새 세션으로 넘기는 핸드오프, 다시 돌리는 YAML 워크플로, 토큰을 쓰지 않는 예약 스크립트 (Hacker News 83점)",
-      "body": "Hacker News(12월 17일, 83점) Show HN에서 lukstei가 DeepSeek Harness(dsh)용 플러그인 모음 @lukstei/dsh-plugins(MIT)를 소개합니다. 사이드바에는 실행 중이거나 내 답을 기다리는 세션만 보이고 보드에서 작업을 계획하는 칸반, 한 세션을 왼쪽 정렬·폭 제한 작업 공간에 두고 파일·리뷰·관련 세션을 위나 옆에 쌓아 보는 작업 공간, 세션을 떠나지 않고 커밋을 리뷰해 줄을 인용해 에이전트에게 돌려주는 git 리뷰, 에이전트가 멈추거나 질문하면 알려 주는 탭 알림을 넣었습니다. 긴 세션은 브리프를 붙여 새 세션에서 이어 가는 핸드오프로, 여러 단계 루틴은 YAML 파일로 다시 돌리는 워크플로로, 토큰을 쓰지 않고 백그라운드에서 무언가를 확인하는 예약 스크립트로 처리합니다. 댓글에서는 '나에게 맞는 것'과 '남에게 맞는 것' 사이에 간극이 있다는 지적과 Forgejo 칸반, 알림음 같은 각자의 비슷한 플러그인 이야기가 나왔고, 특정 하네스용이라 그대로 쓰기보다 아이디어를 가져오는 용도에 가까우며 요약은 프로젝트 문서와 스레드 앞부분 기준입니다.",
-      "titleEn": "Show HN: DeepSeek Harness plugins - a Kanban that lists only running or waiting sessions, a handoff that continues a long session in a fresh one with a brief, rerunnable YAML workflows and scheduled scripts that spend no tokens (Hacker News, 83 points)",
-      "bodyEn": "In a Show HN (December 17, 83 points), lukstei presents @lukstei/dsh-plugins (MIT), plugins for DeepSeek Harness (dsh). The sidebar lists only sessions that are running or waiting for you, a Kanban board plans tasks, a session workspace shows one session in a left-aligned, capped-width workspace with files, reviews and related sessions stacked on top or beside it, a git review lets you review a commit without leaving the session and quote lines back to the agent, and tab notifications alert you when an agent stops or asks something. A long session continues in a fresh one with a brief through the handoff, a multi-step routine is rerun from a YAML workflow, and scheduled scripts poll something in the background without spending tokens. The comments note the gap between 'this worked for me' and 'this will work for you' and trade similar homemade plugins such as a Forgejo-based Kanban and notification sounds; it targets one harness, so it is better as a source of ideas than a drop-in, and this summary follows the project docs and the first part of the thread.",
-      "sourceName": "Hacker News · lukstei.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50943885",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-17T22:30:17Z",
-      "curatedAt": "2026-12-19T23:14:19Z"
-    },
-    {
       "id": "curated-20261220-yt-dante-freehand-light-harness-ko",
       "title": "단테: 마이크로소프트 FreeHand 논문 — 규칙과 도구를 거의 다 뺀 '가벼운 하네스'가 Codex·Claude Code·Gemini CLI 기본 하네스를 11개 조합에서 앞섰다고, 같은 생각을 내 Claude Code 설정에 옮겨 세 번씩 비교 (10분)",
       "body": "단테가 9분 49초 동안 마이크로소프트 연구진이 공개한 에이전트 하네스 FreeHand를 풀어 줍니다. 셸 하나, 모델이 직접 고치는 대화 기록, 비용 계기판만 남겼는데도 Codex·Claude Code·Gemini CLI의 기본 하네스를 11개 조합에서 모두 앞섰다고 하며(성공률 평균 +5.1%p, 과제당 비용 49% 절감은 저자들이 직접 잰 프리프린트 수치), 약한 모델에서는 오히려 각 회사 하네스가 더 높았다는 반전도 짚습니다. 배울 점 다섯 가지를 정리한 뒤 FreeHand(MIT, github.com/microsoft/FreeHand)를 설치하고 같은 생각을 자기 Claude Code 설정에 옮겨 작은 장바구니 테스트 과제를 세 번씩 돌려 보는데, 토큰·비용·턴 수는 그 과제와 환경에서만 잰 값입니다. FreeHand에는 샌드박스와 승인 창이 없어 낯선 코드는 컨테이너나 VM에서 돌리라는 주의도 있고, 설명란에 본인 학습 콘텐츠 홍보가 있으며 요약은 설명란·챕터 기준입니다.",
@@ -168,19 +233,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=-SDIX5Ybbls",
       "createdAt": "2026-12-17T09:00:37Z",
-      "curatedAt": "2026-12-19T23:14:19Z"
-    },
-    {
-      "id": "curated-20261220-yt-axfieldnote-zoominfo-15-agents-ko",
-      "title": "AX 필드노트: 줌인포가 엔지니어 4~5명이 6개월 걸릴 앵귤러→리액트 전환을 사람 1명과 Claude Code 에이전트 15개로 1주 만에 — 오퍼스 리드 1·소네트 작업자 15, 공유 상태 파일로 파일 충돌 막기, claude.md 라우터, 감사 에이전트 (23분)",
-      "body": "AX 필드노트가 23분 25초 동안 줌인포(ZoomInfo) 애플리케이션 팀이 핵심 기능을 앵귤러에서 리액트로 옮긴 사례를 풀어 줍니다. 오퍼스 리드 1개와 소네트 작업자 15개(코드 변환 10·단위 테스트 1·브라우저 E2E 1·코드 리뷰 2·기능 동등성 검증과 감사 1)가 파일 938개를 옮겼고, 사람 오케스트레이터 1명이 그 1주 동안 실제로 들인 시간은 합쳐서 8~12시간이었습니다. 에이전트 15개가 같은 파일을 겹쳐 잡지 않게 한 공유 상태 파일, 거대한 README 대신 claude.md를 라우터로 쓰고 역할별 문서로 나눈 구조, 사람이 리뷰하기 전에 저품질 코드를 거른 감사 에이전트, 실행 계획 migration_plan.md를 리드와 함께 고쳐 쓴 사람의 일이 챕터별로 나옵니다. 특정 핵심 기능 하나를 옮긴 사례이고 배포 이후의 장애율이나 유지보수 비용은 공개되지 않았다고 하며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "AX Field Notes: ZoomInfo finishes an Angular-to-React migration that would take 4 to 5 engineers 6 months in one week with one person and 15 Claude Code agents - an Opus lead, 15 Sonnet workers, a shared state file to prevent file collisions, a claude.md router and an audit agent (23 minutes)",
-      "bodyEn": "In 23m25s the channel AX 필드노트 (AX Field Notes) walks through how ZoomInfo's application team moved a core feature from Angular to React. One Opus lead and 15 Sonnet workers (10 for code conversion, 1 for unit tests, 1 for browser E2E, 2 for code review and 1 for feature-parity checks and audits) migrated 938 files, and the one human orchestrator spent a combined 8 to 12 hours over that week. The chapters cover a shared state file that kept 15 agents from grabbing the same file, using claude.md as a router into role-specific documents instead of one giant README, an audit agent that filtered low-quality code before human review, and the human's job of rewriting the living plan, migration_plan.md, with the lead. It is a single core feature, and the video says post-launch failure rates and maintenance costs were not disclosed; this summary follows the description and chapters.",
-      "sourceName": "YouTube · AX 필드노트",
-      "sourceUrl": "https://www.youtube.com/watch?v=sEcIV5Lgqyk",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=sEcIV5Lgqyk",
-      "createdAt": "2026-12-15T23:00:12Z",
       "curatedAt": "2026-12-19T23:14:19Z"
     },
     {
@@ -208,58 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=dKahIpCWuhg",
       "createdAt": "2026-12-18T07:53:03Z",
       "curatedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "curated-20261219-yt-kantan-12-laws-ai-coding-en",
-      "title": "Kantan Coding: 시니어가 AI 코드를 일일이 리뷰하지 않고 내보내는 12가지 법칙 — 도구 권한 최소화, 임베딩으로 중복 탐지, 깨끗한 작업 트리에서만 프롬프트, 긴 규칙 파일 금지, 무한 재시도 금지 (23분)",
-      "body": "Kantan Coding이 23분 14초 동안, 시니어 엔지니어가 AI가 만든 코드를 일일이 리뷰하지 않고도 내보내기 위해 쓰는 12가지 법칙을 정리합니다. 설명란은 도구 권한 최소화, 임베딩 모델로 하는 중복 탐지, 깊은 인터페이스, 테스트로 쓴 명세, 퍼징·뮤테이션 테스트, 횟수를 제한한 보안 검사 피드백 루프를 핵심으로 꼽습니다. 챕터 순서는 최소 권한 도구 설정(1:16), 중복 탐지(1:57), 에이전트를 울타리 안에 가두기(3:52), 깨끗한 작업 트리에서만 프롬프트(5:31), 깊은 인터페이스 뒤에 두기(6:47), AI 코드를 손으로 고치지 않기(8:52), 엄격한 테스트(10:48), 핵심 요구사항을 강제 가능하게 만들기(15:03), 긴 규칙 파일 쓰지 않기(16:57), 타입 안전 언어만 쓰기(18:01), 보안 검사를 넣은 코드형 피드백 루프(19:56), 무한 재시도 금지(22:01)입니다. 요약은 설명란·챕터 기준이라 법칙별 세부 구현은 영상에서 확인해야 합니다.",
-      "titleEn": "Kantan Coding: the 12 laws senior engineers use to ship AI-written code without reviewing every line - least-privilege tools, embedding-based duplicate detection, prompting only on a clean tree, no long rules files and no infinite retries (23 minutes)",
-      "bodyEn": "In 23m14s Kantan Coding lays out the 12 laws senior engineers use to ship AI-generated code without reviewing every line. The description names least-privilege tool access, duplicate detection with embedding models, deep interfaces, specs written as tests, fuzzing and mutation testing, and a capped feedback loop with security checks as the core. The chapters run: least-privilege tool setup (1:16), duplicate detection (1:57), fencing the agent in (3:52), prompting only on a clean tree (5:31), putting AI code behind deep interfaces (6:47), never hand-editing AI code (8:52), rigorous testing (10:48), making critical requirements enforceable (15:03), no long rules files (16:57), type-safe languages only (18:01), a feedback loop as code with security checks (19:56) and never allowing infinite retries (22:01). This summary follows the description and chapters, so check the video for how each law is implemented.",
-      "sourceName": "YouTube · Kantan Coding",
-      "sourceUrl": "https://www.youtube.com/watch?v=ij3yt5rBbyM",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=ij3yt5rBbyM",
-      "createdAt": "2026-12-17T16:12:59Z",
-      "curatedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "curated-20261219-yt-firstcode-paseo-multi-ai-team-ko",
-      "title": "첫코드: 클로드 코드·코덱스·안티그래비티를 따로 켜지 말고 한 폴더에서 한 팀으로 — 무료 앱 Paseo, 빈 코덱스 창 교차 검수로 12건 적발, AGENTS.md와 작업현황.md로 한도 바통 터치 (9분)",
-      "body": "첫코드가 9분 14초 동안, 구독을 여러 개 쓰면서 창을 따로 켜고 복붙하면 한쪽 한도가 찰 때마다 처음부터 다시 설명하느라 토큰이 샌다며, 무료 오픈소스 앱 Paseo로 클로드 코드·코덱스·안티그래비티를 같은 폴더에 묶어 한 팀처럼 굴리는 방법을 보여 줍니다. 실제 유튜브 작업실의 3가지 패턴은 주특기 분업, 맥락 없는 빈 코덱스 창에 결과물을 던져 오류와 과장만 찾게 하는 교차 검수(12건 적발), 그리고 공통 규칙 AGENTS.md와 작업현황.md를 두고 사용량이 80%를 넘으면 '폴더 규칙이랑 작업현황 읽고 이어서 해 줘' 한 줄로 다음 AI에게 넘기는 한도 바통 터치입니다. 기존 CLAUDE.md 폴더는 맨 위에 @AGENTS.md 한 줄만 추가하면 되고 설명란에 복사해 쓸 AGENTS.md 뼈대와 교차 검수 요청문이 있으며, 계정 정지 우려(OAuth 토큰 우회 대 공식 CLI 로컬 실행) 같은 시작 전 주의점도 짚습니다. 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Firstcode: stop opening Claude Code, Codex and Antigravity separately and run them as one team in one folder - the free app Paseo, a cross-check in a blank Codex window that caught 12 issues, and an AGENTS.md plus a status file to hand over when a usage limit hits (9 minutes)",
-      "bodyEn": "In 9m14s the channel 첫코드 (Firstcode) says that if you pay for several subscriptions and copy-paste between separate windows, you re-explain everything from scratch each time one side hits its limit and tokens leak, and shows how the free open-source app Paseo ties Claude Code, Codex and Antigravity to the same folder and runs them as one team. The three patterns from their real YouTube workroom are a division of labor by specialty, a cross-check where the result is thrown into a blank Codex window with no context to find only errors and exaggerations (it caught 12 issues), and a limit hand-off using a shared AGENTS.md and a status file, so that when usage passes 80% one line ('read the folder rules and the status file and continue from here') passes the work to the next AI. A folder that already uses CLAUDE.md only needs @AGENTS.md added as its first line, the description includes a copy-ready AGENTS.md skeleton and a cross-check prompt, and the video flags pre-start cautions such as account-suspension worries (bypassing with an OAuth token versus running the official CLI locally). This summary follows the description and chapters.",
-      "sourceName": "YouTube · 첫코드",
-      "sourceUrl": "https://www.youtube.com/watch?v=1pTkZzhuF1g",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=1pTkZzhuF1g",
-      "createdAt": "2026-12-16T12:59:28Z",
-      "curatedAt": "2026-12-18T23:15:17Z"
-    },
-    {
-      "id": "curated-20261218-geeknews-delta-no-pull-requests-ko",
-      "title": "풀 리퀘스트를 없애고 장점만 남기기 — 에이전트와 일하던 대화 스레드에서 동료를 @멘션해 코드 리뷰를 시작하고, 리뷰어는 에이전트에게 구현 이유를 직접 질문, 병합 충돌과 CI 확인·병합은 에이전트가 맡는 Delta 팀의 실험 (GeekNews)",
-      "body": "GeekNews(12월 17일)에 소개된 delta.dev 글로, Zed가 만든 AI 코딩 협업 도구 Delta 팀은 GitHub 오픈소스 저장소를 빼면 수개월째 PR 없이 일하며 동료와 변경 사항 논의, 자동 검사 통과 후 병합이라는 두 단계만 남겼다고 합니다. 에이전트와 작업하던 스레드에서 동료를 @멘션하면 리뷰가 시작되고, PR 설명을 따로 쓰지 않아도 리뷰어가 에이전트에게 '이 기능은 어떻게 작동하나요?'나 검토했던 다른 설계안을 직접 물어 작성자의 답을 기다리지 않고 의도를 파악합니다. 다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고 병합 충돌 해결, CI 확인, 최종 병합까지 맡으며, 12월 3일 공개한 Agent Blame은 코드가 작성된 에이전트 대화 지점으로 바로 이동하게 해 줍니다. 자기 제품을 쓰는 한 팀의 경험담이라 일반화하기는 어렵고, 요약은 GeekNews 정리 기준입니다.",
-      "titleEn": "Removing pull requests but keeping the good parts - start a code review by @-mentioning a teammate in the same thread you worked with the agent in, let the reviewer ask the agent why it was built that way and let the agent handle merge conflicts, CI and the merge (Delta team experiment, GeekNews)",
-      "bodyEn": "In a delta.dev post featured on GeekNews on December 17, the team behind Delta, an AI coding collaboration tool built by Zed, says it has worked for months without pull requests except on its open-source GitHub repos, keeping only two steps: discuss the change with a teammate, then merge once automated checks pass. @-mentioning a teammate in the thread where you worked with the agent starts the review; there is no separate PR description, and the reviewer asks the agent things like 'how does this feature work?' or which other designs were considered, so intent is clear without waiting for the author. When someone picks up abandoned work, the agent explains progress from the earlier discussion and handles merge-conflict resolution, CI checks and the final merge, and Agent Blame, released on December 3, jumps from a line of code to the point in the agent conversation where it was written. It is one team's experience with its own product, so it does not generalize automatically; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · delta.dev",
-      "sourceUrl": "https://news.hada.io/topic?id=39149",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-17T00:50:02Z",
-      "curatedAt": "2026-12-17T23:13:24Z"
-    },
-    {
-      "id": "curated-20261218-yt-hurdai-joseon-squad-ko",
-      "title": "허드 AI: 게임 개발이 처음인데 코덱스·클로드 코드만으로 한 달 만에 모바일 게임 출시 — 'HTML 금지' 규칙으로 웹앱 느낌 지우기, 봇 시뮬레이션 밸런싱, 한국 결제 0건에서 대만 앱스토어 유료 RPG 2위까지 (13분)",
-      "body": "허드 AI가 13분 25초 동안 게임 개발이 처음인데도 코덱스와 클로드 코드, AI 이미지·영상 모델만 써서 한 달 만에 모바일 게임 '조선 스쿼드'를 만들어 낸 과정을 공개합니다. 원래는 100시간 웹 게임 챌린지였지만 3D 메카를 접고(1:53) 2D 조선 민화 도트로 방향을 꺾었고, 'HTML 금지' 규칙이 게임 느낌을 바꾼 이유(2:58), 페이블 5.2와 Veo로 도트와 모션을 뽑는 파이프라인(4:03), 대장·리더보드·봇 밸런싱으로 후반부 재미를 맞춘 방법(5:28)이 이어집니다. 광고·인앱결제 없는 유료 게임으로 낸 이유(7:01)와 대만 번체 출시 뒤 차트 9위에서 2위로 올라선 과정(8:19), 실제 수익 대시보드(10:39)까지 보여 주며 결과는 대만 앱스토어 유료 RPG 2위·전체 유료 게임 5위입니다. 설명란에 본인 게임 다운로드 링크가 있고 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Hurd AI: first-time game developer ships a mobile game in a month with just Codex and Claude Code - a 'no HTML' rule to kill the web-app feel, bot-simulation balancing and No. 2 among paid RPGs in Taiwan's App Store from zero Korean purchases (13 minutes)",
-      "bodyEn": "In 13m25s the channel 허드 AI (Hurd AI) shows how, with no game-development experience, they built and launched the mobile game 'Joseon Squad' in a month using only Codex, Claude Code and AI image and video models. It began as a 100-hour web-game challenge, dropped a 3D mech concept (1:53) for 2D Joseon folk-painting pixel art, and covers why a 'no HTML' rule changed the game feel (2:58), the Fable 5.2 plus Veo pipeline for pixel art and motion (4:03) and how late-game hooks (a 대장 mechanic, a leaderboard and bot balancing) were designed (5:28). It then explains why they shipped a paid game with no ads or in-app purchases (7:01), how the chart went from 9th to 2nd after the Traditional Chinese launch in Taiwan (8:19) and shows the real revenue dashboard (10:39); the result was No. 2 among paid RPGs and No. 5 among all paid games in Taiwan's App Store. The description links the game's download pages, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 허드 AI",
-      "sourceUrl": "https://www.youtube.com/watch?v=y5NRCaUdl8w",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=y5NRCaUdl8w",
-      "createdAt": "2026-12-16T14:43:34Z",
-      "curatedAt": "2026-12-17T23:13:24Z"
     }
   ]
 }
