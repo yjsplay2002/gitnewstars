@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-22T23:11:49Z",
+  "generatedAt": "2026-12-23T23:07:51Z",
   "videos": [
+    {
+      "id": "vid-vtik-nateherk-boris-cherny-tips",
+      "youtubeId": "vtI-k9Zt_LI",
+      "category": "tip",
+      "title": "Claude Code 만든 사람의 사용 팁 12가지 해설",
+      "titleEn": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
+      "descKo": "Projects·클라우드 실행·auto 모드·검증·routines 등 Boris Cherny의 팁을 하나씩 비교 (영어, 홍보 포함).",
+      "descEn": "Boris Cherny’s tips on Projects, cloud sessions, auto mode, verification and routines, reviewed one by one (includes promotion).",
+      "channel": "Nate Herk | AI Automation",
+      "publishedAt": "2026-12-23T21:29:39Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "vid-qh1i-peteryang-claude-code-35-tips",
+      "youtubeId": "qH1I5qr3PD4",
+      "category": "lecture",
+      "title": "30분에 배우는 Claude Code 팁 35가지 (Opus 5.6 기준)",
+      "titleEn": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
+      "descKo": "아이용 앱을 처음부터 만들며 설정·디자인·반복·검증·자동화 5단계를 안내 (30분, 영어, Anthropic 후원).",
+      "descEn": "Builds a kids app through setup, design, iteration, verification and automation (30 minutes; sponsored by Anthropic).",
+      "channel": "Peter Yang",
+      "publishedAt": "2026-12-23T14:00:33Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "vid-g6w0-heoai-claude-code-token-saving-ko",
+      "youtubeId": "g6w09POFk9A",
+      "category": "tip",
+      "title": "클로드 코드 토큰 아끼는 방법 5가지",
+      "titleEn": "5 Ways to Save Claude Code Tokens",
+      "descKo": "/btw·/fork, 캐시와 /compact, 서브에이전트 위임, 자가 점검 프롬프트 (13분, 한국어).",
+      "descEn": "/btw and /fork, cache and /compact, subagent delegation and a self-audit prompt (13 minutes, Korean).",
+      "channel": "허드 AI",
+      "publishedAt": "2026-12-23T12:22:17Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "vid-93b2-gitjandi-codex-hidden-features-ko",
+      "youtubeId": "93b28ptyzEQ",
+      "category": "tip",
+      "title": "직장인이 모르는 코덱스 꿀기능 TOP 10",
+      "titleEn": "Top 10 Codex Features Office Workers Miss",
+      "descKo": "앱샷, Record & Replay, 이벤트 자동 작업 등 공식 문서 기준 기능 정리 (6분, 한국어).",
+      "descEn": "Appshot, Record & Replay, event-triggered automations and more, checked against the docs (6 minutes, Korean).",
+      "channel": "깃잔디",
+      "publishedAt": "2026-12-23T04:00:05Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "vid-15r7-jangpm-apps-script-tools-ko",
+      "youtubeId": "15r7EPcQ8vk",
+      "category": "usecase",
+      "title": "구글 시트만으로 사내 업무 도구 만들기",
+      "titleEn": "Build Internal Tools with Google Sheets and Claude Code / Codex",
+      "descKo": "clasp CLI로 에이전트가 Apps Script를 만들고 배포하는 접수·QR 체크인·수료증 시연 (한국어).",
+      "descEn": "An agent builds and deploys Apps Script tools with clasp: sign-ups, QR check-in, certificates (Korean).",
+      "channel": "일잘러 장피엠",
+      "publishedAt": "2026-12-22T10:51:00Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "vid-gikg-natie-agent-15-terms-ko",
+      "youtubeId": "GikgGBkEszE",
+      "category": "lecture",
+      "title": "AI 에이전트 핵심 용어 15가지로 이해하는 Claude Code·Codex",
+      "titleEn": "15 Essential Terms Behind Claude Code and Codex Agents",
+      "descKo": "에이전트·권한·압축·서브에이전트·훅·스킬·하네스까지 작동 원리를 한 번에 (한국어).",
+      "descEn": "Agents, permissions, compaction, subagents, hooks, skills and harnesses explained together (Korean).",
+      "channel": "네이티",
+      "publishedAt": "2026-12-18T08:00:20Z",
+      "addedAt": "2026-12-23T23:07:51Z"
+    },
     {
       "id": "vid-ljzq-ailabs-meta-claude-code-system",
       "youtubeId": "ljZqAFnEtDM",
@@ -23,18 +95,6 @@
       "descEn": "Why RAG was dropped, fewer tools, context rot, long-running memory, multi-agent use and cache-aware design (18 minutes; sponsored).",
       "channel": "Marina Wyss - AI & Machine Learning",
       "publishedAt": "2026-12-22T15:00:18Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-deda-seedboost-opus-56-summary-ko",
-      "youtubeId": "deDA_1OUTnw",
-      "category": "tip",
-      "title": "클로드 오푸스 5.6 총정리 — 달라진 점, 쓰는 법, 사용량 2배 기간",
-      "titleEn": "Claude Opus 5.6 Roundup: What Improved and Where to Use It",
-      "descKo": "발표문·시스템 카드·공식 가이드 요약, 바로 쓰는 한 줄 프롬프트, 안전장치 불만, 1월 4일까지 사용량 2배와 12월 25일 마감 초기화 버튼 (10분, AI 음성).",
-      "descEn": "A summary of the announcement, system card and official guide, one-line prompts, safeguard complaints, double usage until January 4 and a reset button that expires December 25 (10 minutes, Korean, AI voice).",
-      "channel": "씨더부스트",
-      "publishedAt": "2026-12-22T04:30:01Z",
       "addedAt": "2026-12-22T23:11:49Z"
     },
     {
@@ -110,42 +170,6 @@
       "addedAt": "2026-12-22T23:11:49Z"
     },
     {
-      "id": "vid-z2g0-webdevcody-ai-coding-workflows-changed",
-      "youtubeId": "Z2G0aEpTXsQ",
-      "category": "tip",
-      "title": "지난 1년간 내 AI 코딩 워크플로가 바뀐 방식 — 목표 중심 프롬프트, 적은 셋업, PR 전에 끝내는 리뷰 스킬",
-      "titleEn": "How My AI Coding Workflows Changed Over the Last Year",
-      "descKo": "에이전트가 오래 혼자 달리기, 셋업·규칙 줄이기, AI가 직접 컨텍스트 찾기, 짧은 목표형 프롬프트, 야심 찬 목표, 한 프롬프트로 기능 하나, 여전히 중요한 테스트·위험 영역 검토까지 일곱 가지 전환 (20분, 영어, 챕터·자막 기준, 강좌 홍보 포함).",
-      "descEn": "Seven shifts: agents that run longer on their own, less setup and fewer rules, the AI finding its own context, short goal-style prompts, ambitious goals, one prompt per feature, and what still matters in tests and risky-area review (20 minutes; summarized from the chapters and captions; promotes his course).",
-      "channel": "Web Dev Cody",
-      "publishedAt": "2026-12-19T20:47:46Z",
-      "addedAt": "2026-12-20T23:11:09Z"
-    },
-    {
-      "id": "vid-28e5-duncanrogoff-anthropic-skills-not-agents",
-      "youtubeId": "28E5K1O9byQ",
-      "category": "lecture",
-      "title": "Anthropic 엔지니어들은 에이전트를 만들지 않는다 — 대신 만드는 것, Claude 스킬 6단계",
-      "titleEn": "Anthropic's Engineers Don't Build AI Agents (Here's What They Build Instead)",
-      "descKo": "에이전트 하나에 스킬을 얹는 방식, 스킬 폴더 구조, skill-creator로 첫 스킬 만들기, 화면 녹화로 스킬 가르치기, 남이 만든 스킬 찾기와 안전 확인, 스킬 없이 돌리는 단계까지 (14분, 영어, 설명란·챕터 기준, 유료 커뮤니티 홍보 포함).",
-      "descEn": "Loading one agent with skills, what is inside a skill folder, letting skill-creator build your first skill, teaching a skill by recording your screen, finding community skills and checking they are safe, and running with no skills (14 minutes; summarized from the description and chapters; promotes a paid community).",
-      "channel": "Duncan Rogoff | Learn Claude Code",
-      "publishedAt": "2026-12-19T17:00:36Z",
-      "addedAt": "2026-12-21T23:12:09Z"
-    },
-    {
-      "id": "vid-a7dc-ailabs-anthropic-claude-code-playbook",
-      "youtubeId": "A7DCx2ZTEWg",
-      "category": "tip",
-      "title": "Anthropic이 새로 낸 Claude Code 사용 가이드 풀이 — 프롬프트보다 세팅, 테스트 먼저·Stop 훅·deny 규칙",
-      "titleEn": "Anthropic Just Released A New Playbook For Using Claude Code",
-      "descKo": "테스트를 먼저 쓰고 git으로 잠그기, Stop 훅으로 검증 실패 시 되돌려 보내기, 되돌릴 수 없는 일에 deny 규칙, auto mode 신뢰 목록, 대문자 규칙을 걷어낸 CLAUDE.md, 현재 세팅을 점검하는 한 방 프롬프트 (15분, 영어, 설명란·챕터 기준, 후원·홍보 포함).",
-      "descEn": "Writing tests first and locking them with git, a Stop hook that sends the agent back when checks fail, deny rules for what cannot be undone, auto mode trust lists, a CLAUDE.md without ALL-CAPS rules and one prompt that audits your current setup (15 minutes; summarized from the description and chapters; includes sponsorship and promotion).",
-      "channel": "AI LABS",
-      "publishedAt": "2026-12-19T15:52:50Z",
-      "addedAt": "2026-12-19T23:14:19Z"
-    },
-    {
       "id": "vid-vn2r-dekilab-claude-code-video-ko",
       "youtubeId": "vN2ra7sMgQc",
       "category": "usecase",
@@ -156,30 +180,6 @@
       "channel": "데키랩",
       "publishedAt": "2026-12-19T10:25:46Z",
       "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-hdbm-mildcode-github-claude-skills-test-ko",
-      "youtubeId": "HdbMhpPkucY",
-      "category": "tip",
-      "title": "깃허브 최고 인기 클로드 스킬 12개 직접 실험해 비교 — 기획·디자인·구현·검증, 지금 설치할 스킬 티어표",
-      "titleEn": "I Tested the Most Popular GitHub Claude Skills Myself and Compared the Differences",
-      "descKo": "스킬 12개를 기획·디자인·구현·검증으로 나눠 스킬 없는 클로드 코드와 세 번씩 비교한 실험, 디자인 스킬 블라인드 테스트, Mealie 실제 버그 수정·리뷰 실험, 스킬 티어표와 스킬이 필요 없어진 이유 (17분, 설명란·챕터 기준).",
-      "descEn": "Twelve skills grouped into planning, design, implementation and review and compared three runs each against plain Claude Code, a blind test of design skills, a real Mealie bug fix and review experiment, a tier list and why skills that teach the model how to work are no longer needed (17 minutes, Korean; summarized from the description and chapters).",
-      "channel": "마일드코드",
-      "publishedAt": "2026-12-19T00:06:07Z",
-      "addedAt": "2026-12-19T23:14:19Z"
-    },
-    {
-      "id": "vid-dkah-silvalley-chief-of-staff-ko",
-      "youtubeId": "dKahIpCWuhg",
-      "category": "usecase",
-      "title": "내가 병목인 이유 — 실리콘밸리 엔지니어가 에이전트 수십 개를 비서실장 세션 하나로 관리하는 법 (Chief of Staff 스킬)",
-      "titleEn": "Why I Am the Bottleneck: How a Silicon Valley Engineer Manages Dozens of Agents Through One Chief of Staff Session",
-      "descKo": "비서 → 리드 → 워커 3층 구조, hook으로 비서의 write 권한 막기, Artifact 보고서와 Agent Inbox 대시보드, 로컬 DB·GitHub 이슈 트래킹, 모델 라우팅과 Claude·Codex 사용량 분산, 리뷰 모델 규칙까지 (28분, 설명란·챕터 기준, 강의·경품 홍보 포함).",
-      "descEn": "A three-layer chief of staff, lead and worker design, blocking the chief's write access with a hook, Artifact reports and an Agent Inbox dashboard, issue tracking with a local DB and GitHub Issues, model routing with Claude and Codex usage balancing and a rule on which models may review (28 minutes, Korean; summarized from the description and chapters; promotes a course and a giveaway).",
-      "channel": "실밸개발자",
-      "publishedAt": "2026-12-18T07:53:03Z",
-      "addedAt": "2026-12-18T23:15:17Z"
     }
   ]
 }

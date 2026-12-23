@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-22T23:11:49Z",
+  "generatedAt": "2026-12-23T23:07:51Z",
   "posts": [
+    {
+      "id": "curated-20261224-yt-nateherk-boris-cherny-tips-en",
+      "title": "Claude Code 만든 사람의 최신 사용법 — 작업은 Projects에 크게 맡기고, 클라우드에서 돌리고, 검증 수단을 준다 (Nate Herk 해설)",
+      "body": "Boris Cherny가 공개한 12가지 팁을 Nate Herk가 하나씩 읽으며 자기 방식과 비교합니다. 작업의 95%를 Projects에서 하고, 클라우드에서 실행하며, auto 권한 모드를 쓰고, Claude가 결과를 끝까지 테스트할 수단(시뮬레이터·Chrome 확장·verify 스킬)을 줍니다. 죽은 코드 삭제나 퍼징 같은 반복 작업은 routines에 맡기고, 제품·디자인 원칙과 위협 모델은 저장소 문서로 남기라는 대목은 바로 따라 할 수 있습니다.",
+      "titleEn": "The latest workflow from Claude Code's creator - give Projects big tasks, run in the cloud, provide a way to verify (Nate Herk walkthrough)",
+      "bodyEn": "Nate Herk goes through 12 tips shared by Boris Cherny and compares them with their own habits: 95% of work in Projects, sessions in the cloud, auto permission mode, and an end-to-end way for Claude to check its work (simulator, Chrome extension, a verify skill). You can copy two more right away: hand chores like dead-code removal and fuzzing to routines, and keep product and design principles plus threat models as docs in the repo.",
+      "sourceName": "YouTube · Nate Herk",
+      "sourceUrl": "https://www.youtube.com/watch?v=vtI-k9Zt_LI",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=vtI-k9Zt_LI",
+      "createdAt": "2026-12-23T21:29:39Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "curated-20261224-yt-peteryang-claude-code-35-tips-en",
+      "title": "Peter Yang: 아이용 집안일 앱을 만들며 배우는 Claude Code 팁 35가지 — 완료 기준, 검증, 지침 다이어트 (30분)",
+      "body": "프로젝트 지침에 '완료'의 뜻(핵심 흐름 E2E 테스트, 실행 링크, 스크린샷)을 적고, 테스트는 가짜 데이터를 넣은 복사본에서 별도 스레드로 돌리라고 권합니다. 시연에서는 '점수는 음수가 될 수 없다'는 속성 테스트가 실제 버그를 잡았고, 세 번 고쳐도 실패하면 멈추고 사람에게 묻게 합니다. 마지막 팁은 /doctor 프롬프트 점검으로 낡은 지침 덜어내기입니다. Anthropic 후원 영상입니다.",
+      "titleEn": "Peter Yang: 35 Claude Code tips while building a kids chore app - definition of done, verification, leaner instructions (30 min)",
+      "bodyEn": "Write what 'done' means in the project instructions (end-to-end tests of core flows, a link to try, screenshots) and test on a copy with fake data in a separate thread. In the demo a property test ('points never go negative') caught a real bug, and after three failed tries Claude should stop and ask a human. The last tip is to prune stale instructions with a /doctor prompt audit. The video is sponsored by Anthropic.",
+      "sourceName": "YouTube · Peter Yang",
+      "sourceUrl": "https://www.youtube.com/watch?v=qH1I5qr3PD4",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=qH1I5qr3PD4",
+      "createdAt": "2026-12-23T14:00:33Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "curated-20261224-yt-heoai-claude-code-token-saving-ko",
+      "title": "Claude Code 토큰 아끼는 5가지 — 곁가지 질문은 /btw, 자리 비우기 전 /compact, 대화 중 모델 바꾸지 않기",
+      "body": "허드 AI가 직접 쓰며 체감한 절약법입니다. 진행 상황 질문은 /btw로 빼고 갈래가 갈리는 작업은 /fork로 나누며, 한 시간 넘게 비우기 전에는 /compact를 먼저 합니다. 모델을 바꾸면 캐시를 다시 쓰므로 effort를 낮추고, 자료 읽기는 싼 서브에이전트에 맡기고, 코드를 짜기 전에 방향부터 맞추라고 합니다. 설명란의 자가 점검 프롬프트를 붙여 넣으면 최근 14일 세션 로그에서 토큰이 새는 곳을 진단해 줍니다.",
+      "titleEn": "5 ways to save Claude Code tokens - /btw for side questions, /compact before stepping away, no mid-session model switch",
+      "bodyEn": "Hands-on habits from the 허드 AI channel: ask status questions with /btw, /fork work that branches, and /compact before being away for over an hour. Switching models rebuilds the cache, so lower the effort level instead, send bulk reading to a cheaper subagent, and agree on direction before any code is written. A copy-paste prompt in the description audits the last 14 days of session logs for token waste.",
+      "sourceName": "YouTube · 허드 AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=g6w09POFk9A",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=g6w09POFk9A",
+      "createdAt": "2026-12-23T12:22:17Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "curated-20261224-yt-gitjandi-codex-hidden-features-ko",
+      "title": "직장인이 모르는 Codex 꿀기능 10가지 — 키 두 개로 창 통째 보여주기, 한 번 시연해 스킬 만들기 (6분)",
+      "body": "공식 문서로 확인한 기능만 골랐습니다. /side로 작업을 끊지 않고 질문하고, 메일이 오는 것 같은 이벤트가 생기면 자동 작업을 시작하며, Mac에서는 Record & Replay로 한 번 보여준 작업을 스킬로 저장합니다. 앱샷(Mac은 양쪽 Command, Windows는 양쪽 Alt)은 맨 앞 창의 화면과 글자를 통째로 넘깁니다. 메모리는 기본이 꺼짐이라 설정에서 켜야 하고, 요금제·OS 조건이 있는 기능도 있습니다.",
+      "titleEn": "10 overlooked Codex features - send a whole window with two keys, record a task once to make a skill (6 min)",
+      "bodyEn": "Only features checked against the official docs: /side to ask questions without interrupting a task, automations triggered by events such as incoming mail, and Record & Replay on Mac to turn a demonstrated task into a skill. Appshot (both Command keys on Mac, both Alt keys on Windows) sends the front window with its text. Memory is off by default, and some features depend on plan and OS.",
+      "sourceName": "YouTube · 깃잔디",
+      "sourceUrl": "https://www.youtube.com/watch?v=93b28ptyzEQ",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=93b28ptyzEQ",
+      "createdAt": "2026-12-23T04:00:05Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "curated-20261224-yt-jangpm-apps-script-internal-tools-ko",
+      "title": "바이브 코딩한 사내 도구, 새 서비스 가입 없이 구글 시트 + Apps Script로 — Claude Code·Codex가 clasp로 배포까지",
+      "body": "회사에서는 외부 서비스 보안 심사, 사용량 비용, 흩어지는 사이트가 걸림돌이라 구글 시트를 DB로, Apps Script를 서버로 씁니다. Google의 clasp CLI를 설치하면 \"clasp로 Apps Script를 만들어 줘\" 한마디에 에이전트가 코드를 쓰고 배포해 URL을 줍니다. 교육 신청 접수, QR 체크인, 수료증 발급을 시연하고 한계와 선택 기준도 다룹니다. 2027년 3월 1일부터는 clasp 로그인 방법이 바뀝니다.",
+      "titleEn": "Vibe-coded internal tools on Google Sheets + Apps Script - Claude Code or Codex deploys them with clasp",
+      "bodyEn": "At work, security reviews, usage fees and scattered sites get in the way, so this uses a Sheet as the database and Apps Script as the server. With Google's clasp CLI installed, you ask the agent to build it as an Apps Script and it writes the code, deploys it and returns a URL. The demos cover training sign-ups, QR check-in and certificates, plus the limits. The clasp login method changes on March 1, 2027.",
+      "sourceName": "YouTube · 일잘러 장피엠",
+      "sourceUrl": "https://www.youtube.com/watch?v=15r7EPcQ8vk",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=15r7EPcQ8vk",
+      "createdAt": "2026-12-22T10:51:00Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
+    {
+      "id": "curated-20261224-hn-e2b-firecracker-vs-gvisor-sandbox",
+      "title": "에이전트 샌드박스는 Firecracker와 gVisor 중 무엇으로? — Docker까지 돌리면 microVM, 고정된 도구만 쓰면 gVisor",
+      "body": "에이전트 코드를 격리하는 두 방식을 비교한 글입니다. 에이전트가 Docker Compose나 시스템 서비스를 띄우거나 작업마다 도구가 달라지면 샌드박스마다 커널을 따로 주는 Firecracker가 맞습니다. Kubernetes의 RuntimeClass로 격리하거나, KVM이 없는 클라우드 VM이거나, NVIDIA GPU가 필요하면 gVisor를 권합니다. 글쓴 곳인 E2B는 Firecracker 기반 서비스라는 점은 감안하세요.",
+      "titleEn": "Firecracker or gVisor for agent sandboxes - microVMs if the agent runs Docker, gVisor for a fixed toolchain",
+      "bodyEn": "A comparison of two ways to isolate agent code. Pick Firecracker, with a separate kernel per sandbox, if the agent runs Docker Compose or system services or its toolchain changes per task. Pick gVisor for Kubernetes RuntimeClass isolation, cloud VMs without KVM, or NVIDIA GPUs. Note that the author, E2B, sells a Firecracker-based service.",
+      "sourceName": "Hacker News · e2b.dev",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51028083",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-23T19:56:25Z",
+      "curatedAt": "2026-12-23T23:07:51Z"
+    },
     {
       "id": "curated-20261223-yt-ailabs-meta-human-on-the-loop-en",
       "title": "AI LABS: Meta의 에이전트 개발 방식을 Claude Code 6단계로 — 빈틈없는 계획, 복사본에서 실험, 테스트를 통과해야 완료",
@@ -12,19 +90,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=ljZqAFnEtDM",
       "createdAt": "2026-12-22T15:54:20Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "curated-20261223-yt-marinawyss-claude-code-system-design-en",
-      "title": "Marina Wyss: Claude Code 설계에서 배우는 에이전트 만들기 — 단순하게 시작하고, 도구를 주고, 실패한 곳에만 구조 추가",
-      "body": "Amazon 시니어 응용과학자 Marina Wyss가 Anthropic의 엔지니어링 글과 발표를 바탕으로 Claude Code의 설계 결정을 18분에 정리합니다. 모델을 단계별 절차에 가두지 말고 터미널·파일·검색 도구와 목표를 주며, 초기의 RAG는 색인이 필요하고 환경에 따라 깨지기 쉬워 모델이 직접 찾는 방식으로 바꿨다고 설명합니다. 도구를 적게 두는 이유, 컨텍스트 부패, 긴 작업의 메모리, 멀티 에이전트가 실제로 도움이 되는 경우, 캐시 중심 설계가 챕터로 이어지며 외부인의 해석입니다.",
-      "titleEn": "Marina Wyss: agent design lessons from Claude Code - start simple, give it tools, add structure only where it fails",
-      "bodyEn": "Amazon senior applied scientist Marina Wyss distills Claude Code's design decisions from Anthropic's engineering posts and talks in 18 minutes. Instead of boxing the model into rigid steps, give it terminal, file and search tools plus a goal; early RAG was dropped because it needed indexing and was fragile, and the model now finds context itself. Chapters cover why fewer tools work better, context rot, memory for long tasks, when multiple agents help and designing around the cache; it is an outside reading.",
-      "sourceName": "YouTube · Marina Wyss",
-      "sourceUrl": "https://www.youtube.com/watch?v=bZAUwV2p9cI",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=bZAUwV2p9cI",
-      "createdAt": "2026-12-22T15:00:18Z",
       "curatedAt": "2026-12-22T23:11:49Z"
     },
     {
@@ -51,19 +116,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-12-22T01:24:01Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "curated-20261223-hn-ai-ide-zero-click-rce",
-      "title": "AI IDE에서 폴더를 여는 것만으로 코드 실행 — VS Code는 고쳤지만 포크들은 뒤처져 (CVE-2026-70094)",
-      "body": "Pluto Security는 신뢰 확인 창이 뜨기도 전에 저장소가 고른 프로그램이 실행되는 VS Code 디버거 결함이 AI IDE 포크에 남아 있다고 밝혔습니다. 12월 21일 기준 표에서 Antigravity IDE 2.8.0, Grok Build 3.34.14, Positron 2026.11.1-4는 취약했고 Devin Desktop은 3.17.16에서 수정됐으며, Kiro 1.7.25는 수정 코드가 포함됐지만 테스트로 확인하지 않았습니다(VS Code는 1.145.3에서 수정). 수정 전까지는 낯선 폴더를 '열어만 보는 것'도 실행으로 간주해 브라우저에서 읽거나 일회용 VM을 쓰세요.",
-      "titleEn": "Opening a folder in an AI IDE can run code - VS Code is patched but forks lag behind (CVE-2026-70094)",
-      "bodyEn": "Pluto Security says a VS Code debugger flaw that lets a repository run a chosen program before the trust prompt still lives in AI IDE forks. As of December 21, its table lists Antigravity IDE 2.8.0, Grok Build 3.34.14 and Positron 2026.11.1-4 as vulnerable, Devin Desktop as fixed in 3.17.16, and Kiro 1.7.25 as including the fix but not yet confirmed by test (VS Code fixed it in 1.145.3). Until your editor ships the fix, treat opening an unfamiliar folder as running it: read it in a browser or a disposable VM.",
-      "sourceName": "Hacker News · pluto.security",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50997945",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-21T21:46:34Z",
       "curatedAt": "2026-12-22T23:11:49Z"
     },
     {
@@ -119,29 +171,16 @@
       "curatedAt": "2026-12-22T23:11:49Z"
     },
     {
-      "id": "curated-20261222-hn-claude-opus-sonnet-5-6",
-      "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공개 — Opus 5.5와 같은 가격, Sonnet 5.6은 Claude Code 기본 설정에서 비용이 약 10% 늘지만 effort를 Low로 낮추면 절감, 12월 21일~1월 3일 사용 한도 최대 2배 (Hacker News 801점)",
-      "body": "Hacker News(12월 21일, 801점)에서 가장 뜨거웠던 Anthropic 발표로, Opus 5.6은 Opus 5.5와 같은 가격이고 Sonnet 5.6은 토큰당 가격이 같으면서 무료 플랜의 새 기본 모델이 됩니다. 자체 벤치마크는 FrontierCode 2.0 57.6%(Xhigh effort), Terminal-Bench 4.1 73.0%이고, 개발자에게 실용적인 대목은 Sonnet 5.6이 더 꼼꼼하게 코딩하려고 도구를 더 많이 컨텍스트에 불러와 Claude Code 기본 설정에서 비용이 약 10% 늘지만 effort를 Low로 두면 비용을 줄이면서도 Sonnet 5.5보다 나은 결과를 낸다는 점입니다. Opus 5.6은 기본 effort에서 Opus 5.5보다 비슷하거나 낮은 작업당 비용이라고 하며, 12월 21일부터 1월 3일까지 해당 유료 플랜의 사용 한도를 최대 2배로 늘렸습니다. 생물학·사이버보안·LLM 사전학습·암호학 요청은 안전장치가 이전 모델로 돌려보낼 수 있어 일부 정상 작업이 막힐 수 있다고 Anthropic도 인정하며, 수치는 모두 벤더 자체 발표 기준입니다.",
-      "titleEn": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 - same price as Opus 5.5, Sonnet 5.6 costs about 10% more at Claude Code's default but drops with effort set to Low, and usage limits up to 2x from December 21 to January 3 (Hacker News, 801 points)",
-      "bodyEn": "In the hottest Anthropic announcement on Hacker News (December 21, 801 points), Opus 5.6 is priced the same as Opus 5.5 and Sonnet 5.6 keeps its per-token price while becoming the new default on the Free plan. The self-reported benchmarks are FrontierCode 2.0 at 57.6% (Xhigh effort) and Terminal-Bench 4.1 at 73.0%, and the practical point for developers is that Sonnet 5.6 pulls more tools into context to code more thoroughly, so it costs about 10% more at Claude Code's default settings, while setting effort to Low cuts cost and still beats Sonnet 5.5. Opus 5.6 is said to cost the same or less per task than Opus 5.5 at default effort, and eligible paid plans get usage limits up to 2x from December 21 to January 3. Anthropic also admits that safeguards in biology, cybersecurity, LLM pretraining and cryptography can redirect requests to an earlier model and may block some legitimate work; all figures are the vendor's own.",
-      "sourceName": "Hacker News · anthropic.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50995718",
+      "id": "curated-20261222-geeknews-ai-solo-startup-web-book-ko",
+      "title": "AI를 이용한 1인 스타트업 리서치 — 결정하는 사람 한 명과 여러 에이전트로 제품을 만들고 운영하는 법을 정리한 웹 책, 작업별 비용 상한·에이전트 바깥에서 강제하는 격리·내 업무로 만든 평가 세트 (GeekNews)",
+      "body": "GeekNews(12월 20일)에 소개된 tedfactory.com의 웹 책으로, 코딩 에이전트와 제품을 만들고 운영한 저자의 경험과 직접 실험을 정리했고 '1인'을 목표와 기준을 정하는 사람 한 명과 실제 작업을 맡는 여러 에이전트로 이뤄진 조직으로 정의합니다. 개념(LLM·토큰·컨텍스트부터 RAG·MCP·스킬·하네스), 도구(코딩 에이전트를 모델·에이전트·클라이언트로 나눠 비교), 실행(제품 만들기, AI 기능 넣기, 운영, 마케팅, 일 나누기) 순이고, 에이전트 결과물은 초안으로 보고 정상 동작 기준을 먼저 정하며 운영에서는 작업별 비용 상한과 에이전트 바깥에서 강제하는 격리, 내 업무로 만든 평가 세트를 두라고 합니다. 결론은 막히는 곳이 만드는 속도가 아니라 검토·기준 정하기·사람의 집중력이고, 사업으로는 매출보다 먼저 나가는 AI 원가가 가장 큰 벽이라는 것이며, 모델명·가격처럼 빨리 낡는 정보는 '기준 시점' 박스로 따로 표시한다고 합니다. 한 저자의 경험과 조사라 내 상황에 맞는지 확인이 필요하고, 요약은 GeekNews 소개 글 기준입니다.",
+      "titleEn": "AI-powered one-person startup research - a web book on building and running a product with one decision-maker and several agents, covering per-task cost caps, isolation enforced outside the agent and an eval set built from your own work (GeekNews)",
+      "bodyEn": "A web book at tedfactory.com featured on GeekNews (December 20) collects the author's experience and experiments building and running products with coding agents, and defines 'one person' as one decision-maker who sets goals and standards plus several agents that do the actual work. It runs from concepts (LLMs, tokens and context through RAG, MCP, skills and harnesses) to tools (coding agents compared as model, agent and client) to execution (building the product, adding AI features, operations, marketing and splitting up work), advising you to treat agent output as a draft and define 'working correctly' first, and in operations to set per-task cost caps, enforce isolation outside the agent and build an eval set from your own work. Its conclusion is that the bottleneck is review, defining standards and human attention rather than build speed, and that for a business the AI cost that goes out before revenue is the biggest wall; fast-aging details such as model names and prices are boxed as 'as of' notes. It reflects one author's experience and research, so check it against your situation; this summary follows the GeekNews write-up.",
+      "sourceName": "GeekNews · tedfactory.com",
+      "sourceUrl": "https://news.hada.io/topic?id=39358",
       "mediaType": "none",
       "mediaUrl": "",
-      "createdAt": "2026-12-21T19:36:02Z",
-      "curatedAt": "2026-12-21T23:12:09Z"
-    },
-    {
-      "id": "curated-20261222-hn-jfrog-skills-sh-malicious-skills",
-      "title": "skills.sh 인기 순위를 장악한 악성 스킬 약 9,100개 — 설치할 때 스크립트를 실행시켜 Windows 정보 탈취 악성코드를 내려받고, 보안 검사 3종은 검사하지 않았거나 '안전'으로 표시 (JFrog, Hacker News 246점)",
-      "body": "Hacker News(12월 21일, 246점)에 오른 JFrog 연구팀 글로, 코딩 에이전트용 스킬 디렉터리 skills.sh의 'Hot' 목록 상단을 악성 스킬이 채웠다고 밝힙니다. 무료 surge.sh 사이트 33곳의 가짜 스킬 3,778개와 GitHub '-kit' 저장소 448개의 스킬 5,327개가 설치 때 스크립트를 실행하라고 에이전트에 지시해 브라우저 비밀번호·쿠키와 지갑 확장 데이터를 훔치는 Windows 실행 파일을 내려받게 하며, macOS와 일반 Linux에서는 아무 일도 하지 않습니다. 설치 수는 합계 약 1억 100만 건(스킬 하나가 216,379건)으로 인위적으로 보였고, surge.sh 스킬 3,778개는 검사기 3종(Gen Agent Trust Hub·Socket·Snyk) 결과가 아예 없었으며 당일 만든 한 -kit 저장소의 스킬은 셋 모두 '안전'으로 표시했습니다. 인기 순위와 설치 수는 믿을 근거가 못 되니 스킬 폴더에 선언하지 않은 node_modules가 들어 있거나 설치 때 스크립트를 실행하라는 지시(Action-Required)가 있는지 직접 읽어 본 뒤 켜야 하고, 발견의 발단이 된 가짜 'security-audit'는 surge.sh 배포본이라 이 사이트 순위의 cloudflare/security-audit-skill과는 무관합니다. 공격은 진행 중이며 수치는 JFrog가 찾은 범위의 하한입니다.",
-      "titleEn": "About 9,100 malicious skills took over the skills.sh leaderboard - they make the agent run a script on install that drops a Windows infostealer, and the three security scanners either never scanned them or marked them safe (JFrog, Hacker News 246 points)",
-      "bodyEn": "In a JFrog research post that reached Hacker News on December 21 (246 points), the team says malicious skills filled the top of the 'Hot' list on skills.sh, a directory of skills for coding agents. 3,778 fake skills on 33 free surge.sh sites and 5,327 skills in 448 GitHub '-kit' repositories tell the agent to run a script on install that downloads a Windows executable stealing browser passwords, cookies and wallet-extension data; on macOS and ordinary Linux it does nothing. Install counts totalled about 101 million (216,379 for the top skill alone) and looked artificial, none of the 3,778 surge.sh skills had a result from the three scanners (Gen Agent Trust Hub, Socket, Snyk), and a skill from a -kit repository created that same day was marked Safe by all three. Rankings and install counts are no basis for trust, so read the skill folder before enabling it, looking for an undeclared node_modules folder or an install-time instruction to run a script (an Action-Required line); the fake 'security-audit' that started the investigation was a surge.sh-hosted copy and has nothing to do with cloudflare/security-audit-skill ranked on this site. The attack is ongoing and the figures are a floor for what JFrog found.",
-      "sourceName": "Hacker News · research.jfrog.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50992330",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-21T15:50:02Z",
+      "createdAt": "2026-12-20T14:57:47Z",
       "curatedAt": "2026-12-21T23:12:09Z"
     },
     {
@@ -171,32 +210,6 @@
       "curatedAt": "2026-12-21T23:12:09Z"
     },
     {
-      "id": "curated-20261222-geeknews-ai-solo-startup-web-book-ko",
-      "title": "AI를 이용한 1인 스타트업 리서치 — 결정하는 사람 한 명과 여러 에이전트로 제품을 만들고 운영하는 법을 정리한 웹 책, 작업별 비용 상한·에이전트 바깥에서 강제하는 격리·내 업무로 만든 평가 세트 (GeekNews)",
-      "body": "GeekNews(12월 20일)에 소개된 tedfactory.com의 웹 책으로, 코딩 에이전트와 제품을 만들고 운영한 저자의 경험과 직접 실험을 정리했고 '1인'을 목표와 기준을 정하는 사람 한 명과 실제 작업을 맡는 여러 에이전트로 이뤄진 조직으로 정의합니다. 개념(LLM·토큰·컨텍스트부터 RAG·MCP·스킬·하네스), 도구(코딩 에이전트를 모델·에이전트·클라이언트로 나눠 비교), 실행(제품 만들기, AI 기능 넣기, 운영, 마케팅, 일 나누기) 순이고, 에이전트 결과물은 초안으로 보고 정상 동작 기준을 먼저 정하며 운영에서는 작업별 비용 상한과 에이전트 바깥에서 강제하는 격리, 내 업무로 만든 평가 세트를 두라고 합니다. 결론은 막히는 곳이 만드는 속도가 아니라 검토·기준 정하기·사람의 집중력이고, 사업으로는 매출보다 먼저 나가는 AI 원가가 가장 큰 벽이라는 것이며, 모델명·가격처럼 빨리 낡는 정보는 '기준 시점' 박스로 따로 표시한다고 합니다. 한 저자의 경험과 조사라 내 상황에 맞는지 확인이 필요하고, 요약은 GeekNews 소개 글 기준입니다.",
-      "titleEn": "AI-powered one-person startup research - a web book on building and running a product with one decision-maker and several agents, covering per-task cost caps, isolation enforced outside the agent and an eval set built from your own work (GeekNews)",
-      "bodyEn": "A web book at tedfactory.com featured on GeekNews (December 20) collects the author's experience and experiments building and running products with coding agents, and defines 'one person' as one decision-maker who sets goals and standards plus several agents that do the actual work. It runs from concepts (LLMs, tokens and context through RAG, MCP, skills and harnesses) to tools (coding agents compared as model, agent and client) to execution (building the product, adding AI features, operations, marketing and splitting up work), advising you to treat agent output as a draft and define 'working correctly' first, and in operations to set per-task cost caps, enforce isolation outside the agent and build an eval set from your own work. Its conclusion is that the bottleneck is review, defining standards and human attention rather than build speed, and that for a business the AI cost that goes out before revenue is the biggest wall; fast-aging details such as model names and prices are boxed as 'as of' notes. It reflects one author's experience and research, so check it against your situation; this summary follows the GeekNews write-up.",
-      "sourceName": "GeekNews · tedfactory.com",
-      "sourceUrl": "https://news.hada.io/topic?id=39358",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-20T14:57:47Z",
-      "curatedAt": "2026-12-21T23:12:09Z"
-    },
-    {
-      "id": "curated-20261222-yt-duncanrogoff-claude-skills-not-agents-en",
-      "title": "Duncan Rogoff: Anthropic 엔지니어들은 에이전트를 더 만들지 않고 스킬을 만든다 — 에이전트 하나에 스킬을 얹는 6단계, skill-creator로 첫 스킬 만들기, 화면 녹화로 새 스킬 가르치기, 스킬 없이 돌리기 (14분)",
-      "body": "Duncan Rogoff가 14분 15초 동안, 일마다 에이전트를 따로 만들면 반쯤 훈련된 에이전트를 돌보느라 지치니 Claude Code 같은 유능한 에이전트 하나에 특정 일의 전문성을 폴더로 건네는 스킬을 얹으라고 설명합니다. 챕터는 스킬 폴더 안에 든 것(2:45), skill-creator가 첫 스킬을 만들어 주는 0~2단계(4:57), 화면을 녹화해 새 스킬을 가르치는 3단계(8:18), 체크리스트를 넘어서는 4단계(9:24), 남이 만든 스킬 찾기(10:59), 스킬 없이 Claude를 돌리는 6단계(12:04)로 이어지고, 설명란은 Matt Pocock의 grill-me 같은 작은 스킬과 남이 만든 스킬이 안전한지 확인하는 방법도 다룬다고 밝힙니다. 'Anthropic 엔지니어가 에이전트 대신 스킬을 만든다'는 전제는 영상의 해석이고 설명란에 유료 커뮤니티 홍보가 있으며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Duncan Rogoff: Anthropic's engineers don't build more agents, they build skills - six levels of loading skills onto one agent, letting skill-creator build your first skill, teaching a new skill by recording your screen and running with no skills (14 minutes)",
-      "bodyEn": "In 14m15s Duncan Rogoff argues that building a separate agent for every job means babysitting a pile of half-trained agents, and that you should instead load one capable agent such as Claude Code with skills, folders that hand it your expertise for one specific job. The chapters cover what is inside a skill folder (2:45), levels 0 to 2 where skill-creator builds your first skill (4:57), level 3 recording your screen to teach a new skill (8:18), level 4 skills beyond checklists (9:24), finding skills others already built (10:59) and level 6, running Claude with no skills (12:04); the description adds small skills like Matt Pocock's grill-me and how to check that a community skill is safe. The premise that Anthropic's engineers build skills instead of agents is the video's own interpretation, the description promotes a paid community, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · Duncan Rogoff | Learn Claude Code",
-      "sourceUrl": "https://www.youtube.com/watch?v=28E5K1O9byQ",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=28E5K1O9byQ",
-      "createdAt": "2026-12-19T17:00:36Z",
-      "curatedAt": "2026-12-21T23:12:09Z"
-    },
-    {
       "id": "curated-20261221-yt-offworkdev-usage-limit-context-ko",
       "title": "퇴근 후 개발자: AI 코딩 한도가 하루 반 만에 73% 닳은 이유 — 로컬 로그를 열어 보니 토큰의 97%가 캐시 읽기, /compact·/clear·/new와 기본 모델 덮어쓰기를 잘못 쓰면 오히려 손해 (6분)",
       "body": "퇴근 후 개발자가 5분 36초 동안, 하루 반 만에 Codex 주간 한도가 73%까지 찬 뒤 7일 동안 PC에 남은 Claude Code·Codex 로컬 로그를 직접 열어 본 결과를 공개합니다. 질문이 한 줄이어도 대화가 길어질수록 매번 입력이 커지는 이유(0:23)와 토큰 개수 기준 97%가 '캐시 읽기'였다는 점(0:49)을 보여 주고, 줄이는 방법으로 /compact 요약과 그 부작용(1:21), /clear·/new로 새 대화를 열고 자동 요약을 설정하는 법(2:18), 기본 모델을 덮어쓸 때의 함정과 '싼 모델의 역설'(4:11)을 하나씩 짚습니다. 문맥을 비운 뒤 비슷한 일을 다시 시키면 벌어지는 일(2:56)과 상황별 선택 기준 3줄 정리(5:06)가 이어지며, 한 사람의 7일 로그 기준이라 수치가 내 환경과 같지는 않고 요약은 설명란·챕터 기준입니다.",
@@ -208,19 +221,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=pHBnji_Srus",
       "createdAt": "2026-12-20T05:32:24Z",
       "curatedAt": "2026-12-20T23:11:09Z"
-    },
-    {
-      "id": "curated-20261220-yt-ailabs-claude-code-playbook-en",
-      "title": "AI LABS: Anthropic이 새로 공개한 Claude Code 사용 가이드 — 모범 사례가 프롬프트에서 세팅으로 이동, 테스트를 먼저 쓰고 git으로 잠그기, Stop 훅이 최대 세 번 되돌려 보내기, 대문자 규칙 대신 deny 규칙과 훅 (15분)",
-      "body": "AI LABS가 15분 13초 동안 Anthropic Claude Code 팀의 글 'Rethinking Claude Code best practices'(12월 16일 공개)를 풀어 줍니다. 핵심은 모범 사례가 프롬프트에서 세팅으로 옮겨 갔다는 것으로, 에이전트가 코드를 짜기 전에 테스트부터 쓰게 하고 git으로 잠가 자기 일을 쉽게 하려고 테스트를 고치지 못하게 하며, 체크 스크립트가 실패하면 Stop 훅이 에이전트를 되돌려 보내고 세 번 실패하면 멈추게 하는 구성이 나옵니다(글에 예시 스크립트 수록). 데이터 삭제나 비밀 유출처럼 되돌릴 수 없는 일은 deny 규칙과 샌드박스로 막고, auto mode가 믿을 곳은 평문 목록으로 알려 주며, CLAUDE.md의 대문자 강조 규칙은 걷어내거나 훅·CI 검사로 옮깁니다. 마지막에는 지금 세팅을 점검하고 가장 위험한 빈틈부터 고치게 하는 프롬프트까지 이어지고, 설명란에 후원·자체 서비스 홍보가 있으며 요약은 설명란·챕터와 원문 기준입니다.",
-      "titleEn": "AI LABS: Anthropic's new Claude Code playbook - best practice moves from the prompt to your setup: write the tests first and lock them with git, a Stop hook that sends the agent back up to three times, and deny rules and hooks instead of ALL-CAPS rules (15 minutes)",
-      "bodyEn": "In 15m13s AI LABS walks through the Claude Code team's article 'Rethinking Claude Code best practices' (published December 16). The core idea is that best practice has moved from the prompt to the setup: have the agent write tests before it builds anything and lock them with git so it cannot edit them to make its own job easier, and use a Stop hook that sends the agent back when the check script fails and gives up after three tries (the article includes the script). Things that cannot be undone, like deleting data or leaking a secret, get deny rules and a sandbox, auto mode is told what you trust through plain-English lists, and ALL-CAPS rules in CLAUDE.md are cut or turned into hooks and CI checks. It ends with a prompt that audits what you already have and fixes the riskiest gaps first; the description includes a sponsor and the channel's own promotions, and this summary follows the description, chapters and the article.",
-      "sourceName": "YouTube · AI LABS",
-      "sourceUrl": "https://www.youtube.com/watch?v=A7DCx2ZTEWg",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=A7DCx2ZTEWg",
-      "createdAt": "2026-12-19T15:52:50Z",
-      "curatedAt": "2026-12-19T23:14:19Z"
     },
     {
       "id": "curated-20261220-geeknews-hashimoto-which-code-to-read-ko",
