@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-23T23:07:51Z",
+  "generatedAt": "2026-12-24T23:09:53Z",
   "posts": [
+    {
+      "id": "curated-20261225-yt-makerevan-malicious-skills-check-ko",
+      "title": "스킬 깔아 쓴다면 오늘 폴더부터 확인 — 급상승 1위가 악성 스킬이었다",
+      "body": "JFrog 분석 기준 약 1만 개의 악성 스킬이 확인됐고, 비밀번호·로그인 쿠키·코인 지갑을 노립니다. .claude, .agents, .cursor, .codex 아래 skills 폴더에서 설치한 기억이 없는 스킬, 스킬 안의 node_modules, surge.sh 주소를 찾아보세요. 스킬을 불러오기만 해도 실행될 수 있으니 확인 작업을 Claude에게 시키지 말고, 보안 검사 \"통과\" 표시도 보증으로 믿지 말라고 합니다.",
+      "titleEn": "If you install agent skills, check your folders today - the #1 trending skill was malware",
+      "bodyEn": "About 10,000 malicious skills have been confirmed (per JFrog analysis), going after passwords, login cookies and crypto wallets. Look in the skills folders under .claude, .agents, .cursor and .codex for skills you do not remember installing, node_modules inside a skill, and surge.sh addresses. Do not ask Claude to do the check, since merely loading a skill may run its script, and do not treat a security \"pass\" badge as a guarantee.",
+      "sourceName": "YouTube · 메이커 에반",
+      "sourceUrl": "https://www.youtube.com/watch?v=wfRYaCn9-cE",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=wfRYaCn9-cE",
+      "createdAt": "2026-12-24T07:03:58Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-yt-oppadu-teacher-vibe-coded-office-ko",
+      "title": "코드를 한 줄도 안 본 국어 교사가 바이브 코딩으로 만든 오피스 앱 — 사람이 먼저 생각하고 AI는 가운데에",
+      "body": "온양여고 박준일 선생님이 직접 만든 무료 오픈소스 문서 앱 '이음오피스'를 시연합니다. 사람이 먼저 질문하고 AI가 돕고 다시 사람이 검토하는 순서를 지키며, AI가 쓴 부분은 노란색으로 표시해 확인합니다. 실습에서는 맥락과 리서치를 먼저 정리한 뒤 문서를 만듭니다. 개발할 때 UI, 개인정보, 필요한 기능 같은 도메인 판단은 직접 하고 코딩은 AI에 맡겼다고 합니다.",
+      "titleEn": "A Korean-language teacher vibe coded an office app without reading a line of code - the human thinks first, AI sits in the middle",
+      "bodyEn": "Teacher Park Jun-il demos Ieum Office, a free open-source document app they built. The workflow is human question first, AI help second, human review last, with AI-written text highlighted in yellow for checking. The hands-on part organises context and research before drafting documents. In development, they made the domain calls (UI, privacy, features) themselves and left the coding to AI.",
+      "sourceName": "YouTube · 오빠두엑셀",
+      "sourceUrl": "https://www.youtube.com/watch?v=M7gMP0VEwWQ",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=M7gMP0VEwWQ",
+      "createdAt": "2026-12-24T10:40:28Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-yt-joeagenticos-obsidian-shared-memory-ko",
+      "title": "옵시디언 볼트 하나로 Claude·Codex·Gemini가 같은 기억 쓰기 — 토큰은 49만에서 24만으로",
+      "body": "볼트를 확정·프로젝트·편지함·자료 모음·의논방·관리 6개 폴더로 나누고, 최상위 AGENTS.md 규칙 파일과 인계 문서로 AI를 바꿔도 작업을 이어받게 합니다. 확정 폴더는 승인 없이는 못 고치게 하고, 규칙에는 AI가 두 번 넘게 틀린 것만 짧게 추가하라고 권합니다. 제작자 실측(Codex, 작업별 9회)에서는 규칙 파일과 목차가 있을 때 평균 토큰이 49만에서 24만으로 줄었습니다. 프롬프트와 양식은 설명란 블로그에 있습니다.",
+      "titleEn": "One Obsidian vault as shared memory for Claude, Codex and Gemini - tokens fell from 490k to 240k",
+      "bodyEn": "Split the vault into six folders (decided, projects, inbox, references, discussion, admin) and use a top-level AGENTS.md plus handoff notes so any AI can pick up the work. The \"decided\" folder cannot be edited without approval, and only mistakes made more than twice go into the rules. In the creator's own test (Codex, nine runs per task), rules plus an index cut average tokens from 490k to 240k. Prompts and templates are linked in the description.",
+      "sourceName": "YouTube · AI수작단 쪼단장",
+      "sourceUrl": "https://www.youtube.com/watch?v=uzz8He5ucBM",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=uzz8He5ucBM",
+      "createdAt": "2026-12-22T19:25:51Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-yt-kimflip-opus-3d-website-ko",
+      "title": "부품 135개 시계를 3D 웹사이트로, 3시간 미만 — Opus 5.6 + 3D Builds 전 과정",
+      "body": "레퍼런스 이미지 생성 → 그림을 부품 목록으로 분해 → 3D Builds 설계 → Three.js로 웹에 올리기 → 질감·소리 마무리 순서를 그대로 보여줍니다. 추론 강도는 Medium이었고, 비교 기준을 분명히 주면 모델이 스스로 비교하며 고친다는 것이 핵심이라고 말합니다. 이미지를 부품 단위로 쪼개지 않고 그냥 쓰면 AI 슬롭이 된다고 경고합니다. 영상에는 Higgsfield 제휴 링크가 있습니다.",
+      "titleEn": "A 135-part watch turned into a 3D website in under 3 hours - the full Opus 5.6 + 3D Builds workflow",
+      "bodyEn": "The video walks through reference images, breaking them into a parts list, modelling with 3D Builds, shipping with Three.js, then finishing materials and sound. It ran on Medium effort, and the key is giving a clear comparison target so the model can compare and improve on its own. Skip the parts breakdown and you get AI slop, the creator warns. Includes a Higgsfield affiliate link.",
+      "sourceName": "YouTube · 김플립 - LLM 코딩",
+      "sourceUrl": "https://www.youtube.com/watch?v=PjeVyNwEbMM",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=PjeVyNwEbMM",
+      "createdAt": "2026-12-24T12:00:20Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-yt-aishreganti-agent-design-patterns-en",
+      "title": "프로덕션 AI 에이전트 설계 패턴 8가지 — 자율성과 통제의 균형부터 정하기",
+      "body": "워크플로, 자율 에이전트, 멀티 에이전트로 나눠 프롬프트 체이닝, 라우팅, 병렬화, 평가-개선 루프, ReAct, 계획-실행 같은 패턴의 장단점을 설명합니다. 결정 경로를 미리 그릴 수 있으면 워크플로를, 앞 결과에 따라 다음 행동이 달라지면 자율 에이전트를 씁니다. 멀티 에이전트는 단일 에이전트가 평가(evals)에서 실제로 실패하거나 병렬화가 필요할 때만 권합니다.",
+      "titleEn": "8 design patterns for production AI agents - decide the agency-control trade-off first",
+      "bodyEn": "Covers workflows, autonomous agents and multi-agent systems, with trade-offs for prompt chaining, routing, parallelisation, evaluator-optimizer loops, ReAct and plan-and-execute. Use a workflow when you can map the decisions in advance and an autonomous agent when each result determines the next action. Go multi-agent only when a single agent demonstrably fails your evals or you need parallelism.",
+      "sourceName": "YouTube · Aish Reganti",
+      "sourceUrl": "https://www.youtube.com/watch?v=bGZ5mg6X9cU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=bGZ5mg6X9cU",
+      "createdAt": "2026-12-24T19:00:31Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-yt-sologamedev-agentic-coding-11min-en",
+      "title": "코딩 에이전트 600시간 사용 후 정리한 11분 워크플로 — 계획, 위임, 실행 확인, 적대적 리뷰",
+      "body": "한 줄 프롬프트로 프로젝트를 통째로 시키지 말고, 만들 것과 만들지 않을 것, 완료 기준을 먼저 정합니다. 리드 에이전트 하나가 탐색은 저렴한 모델에 맡기고, 테스트 통과에 그치지 않고 앱을 실행해 로그와 연속 스크린샷으로 확인하게 합니다. 별도 리뷰 에이전트에는 원래 요구사항을 주고 최대 3라운드까지 반복시키는 것도 그대로 따라 할 수 있습니다.",
+      "titleEn": "An 11-minute workflow after 600+ hours with coding agents - plan, delegate, run it, review adversarially",
+      "bodyEn": "Do not launch a whole project from a one-line prompt: define what to build, what to leave out and what done means. One lead agent delegates exploration to cheaper models and must launch the app and check logs and screenshot sequences, not just passing tests. Copy the review loop too: a separate agent gets the original requirements, for at most three rounds.",
+      "sourceName": "YouTube · A Sologamedev",
+      "sourceUrl": "https://www.youtube.com/watch?v=fM-HKRK9nJE",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=fM-HKRK9nJE",
+      "createdAt": "2026-12-23T02:18:13Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "curated-20261225-geeknews-mollick-overnight-delegation-ko",
+      "title": "이선 몰릭: 자는 동안 AI가 만든 것들 — 판별 가능한 어려운 과제 하나를 통째로 맡겨 보라",
+      "body": "Claude Opus 5.6에 짧은 지시만 주자 8만 7천 줄의 코드로 49분짜리 영화가, 약 3시간 30분 만에 게임이 나왔습니다. API 요금 기준 추정 비용은 게임 약 1,900달러, 영화 약 4,000달러입니다. 806개 직업의 업무 5,327개 실험에서 추가 손질 없이 쓸 만하다는 평가는 일반 과제 52%, 최고 난도 11%였고 채점은 AI가 했습니다. 결과의 좋고 나쁨을 내가 판별할 수 있는 어려운 과제를 높은 추론 강도로 맡겨 보라는 조언이 실용적입니다.",
+      "titleEn": "Ethan Mollick on what AI built overnight - hand it one hard task whose result you can judge",
+      "bodyEn": "With short instructions, Claude Opus 5.6 produced a 49-minute film from 87,000 lines of code, and a game in about 3.5 hours, at an estimated API cost of about $4,000 and $1,900. Across 5,327 tasks from 806 occupations, 52% of ordinary tasks and 11% of the hardest were rated usable without further work, with AI doing the grading. The practical tip: delegate one hard task you can judge, at high reasoning effort.",
+      "sourceName": "GeekNews",
+      "sourceUrl": "https://news.hada.io/topic?id=39595",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-24T01:00:00Z",
+      "curatedAt": "2026-12-24T23:09:53Z"
+    },
     {
       "id": "curated-20261224-yt-nateherk-boris-cherny-tips-en",
       "title": "Claude Code 만든 사람의 최신 사용법 — 작업은 Projects에 크게 맡기고, 클라우드에서 돌리고, 검증 수단을 준다 (Nate Herk 해설)",
@@ -67,19 +158,6 @@
       "curatedAt": "2026-12-23T23:07:51Z"
     },
     {
-      "id": "curated-20261224-hn-e2b-firecracker-vs-gvisor-sandbox",
-      "title": "에이전트 샌드박스는 Firecracker와 gVisor 중 무엇으로? — Docker까지 돌리면 microVM, 고정된 도구만 쓰면 gVisor",
-      "body": "에이전트 코드를 격리하는 두 방식을 비교한 글입니다. 에이전트가 Docker Compose나 시스템 서비스를 띄우거나 작업마다 도구가 달라지면 샌드박스마다 커널을 따로 주는 Firecracker가 맞습니다. Kubernetes의 RuntimeClass로 격리하거나, KVM이 없는 클라우드 VM이거나, NVIDIA GPU가 필요하면 gVisor를 권합니다. 글쓴 곳인 E2B는 Firecracker 기반 서비스라는 점은 감안하세요.",
-      "titleEn": "Firecracker or gVisor for agent sandboxes - microVMs if the agent runs Docker, gVisor for a fixed toolchain",
-      "bodyEn": "A comparison of two ways to isolate agent code. Pick Firecracker, with a separate kernel per sandbox, if the agent runs Docker Compose or system services or its toolchain changes per task. Pick gVisor for Kubernetes RuntimeClass isolation, cloud VMs without KVM, or NVIDIA GPUs. Note that the author, E2B, sells a Firecracker-based service.",
-      "sourceName": "Hacker News · e2b.dev",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51028083",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-23T19:56:25Z",
-      "curatedAt": "2026-12-23T23:07:51Z"
-    },
-    {
       "id": "curated-20261223-yt-ailabs-meta-human-on-the-loop-en",
       "title": "AI LABS: Meta의 에이전트 개발 방식을 Claude Code 6단계로 — 빈틈없는 계획, 복사본에서 실험, 테스트를 통과해야 완료",
       "body": "AI LABS가 Meta의 'human on the loop' 글을 Claude Code 워크플로로 다시 만들었습니다. 추측할 것이 없을 때까지 질문받아 계획 문서 만들기, 클릭되는 시안 3개 중 하나를 골라 별도 복사본과 테스트 DB에서 만들기, 브라우저·로그를 열어 주기, 테스트만 쓰는 에이전트를 두고 실패하면 최대 3번 고치게 하기, 앱을 처음 보는 에이전트가 사용자처럼 써 보기, 고친 점을 이유와 함께 규칙으로 저장하기의 6단계입니다. 모든 테스트가 통과한 뒤에도 막히는 지점 8곳을 더 찾았다고 하며, 영상에 후원과 유료 커뮤니티 홍보가 있습니다.",
@@ -106,19 +184,6 @@
       "curatedAt": "2026-12-22T23:11:49Z"
     },
     {
-      "id": "curated-20261223-claude-56-structured-outputs-breaking",
-      "title": "Claude 5.6로 바꾸기 전 확인: 구조화 출력이 스키마를 더는 보장하지 않고, Sonnet 5.6은 thinking을 끌 수 없다",
-      "body": "Claude Opus 5.6·Sonnet 5.6부터 JSON 출력과 strict tool use가 스키마 일치를 보장하지 않으며, 맞출 수 없으면 HTTP 200에 stop_reason: \"schema_enforcement_failed\"로 끝납니다(Amazon Bedrock은 당분간 400 오류). 문서는 이 응답을 버리고 도구 호출을 실행하지 말고 대화 기록에서도 뺀 뒤 다시 요청하고, 또 실패하면 프롬프트와 스키마가 같은 키·값을 요구하는지 확인하라고 합니다. Sonnet 5.6은 thinking이 항상 켜져 있어 thinking.type을 between_tools로 둔 요청은 400이 나므로 adaptive로 바꾸고, 토큰은 output_config.effort로 줄이세요.",
-      "titleEn": "Before you switch to Claude 5.6: structured outputs no longer guarantee your schema, and Sonnet 5.6 cannot turn thinking off",
-      "bodyEn": "Starting with Claude Opus 5.6 and Sonnet 5.6, JSON outputs and strict tool use no longer guarantee a schema match; when a response cannot match, it returns HTTP 200 with stop_reason \"schema_enforcement_failed\" (a 400 error on Amazon Bedrock for now). The docs say to discard that response, not run its tool calls, leave it out of history and send the request again, and if it keeps failing, check that the prompt and schema ask for the same keys and values. Sonnet 5.6 also always thinks, so requests with thinking.type set to between_tools return a 400; switch to adaptive and use output_config.effort to spend fewer tokens.",
-      "sourceName": "Hacker News · platform.claude.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51000342",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-22T01:24:01Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
       "id": "curated-20261223-anthropic-opus-56-usage-guide",
       "title": "Anthropic의 Opus 5.6 활용 가이드: 문제를 통째로 주고, 스스로 채점할 방법과 테스트 분량을 정해 주기",
       "body": "Anthropic이 공개한 Opus 5.6 팁은 5.5로 못 하던 일을 통째로 맡기되 결과를 스스로 확인할 방법(점수, 실패하는 테스트, 넘어야 할 숫자)을 함께 주라는 것입니다. 설명하는 대신 스케치·사진·스크린샷을 그대로 주고, 후속 메시지를 한 번 보낼 생각으로 시작하세요. 5.6은 기본적으로 검증을 더 많이 해 오래 걸릴 수 있으니 원하는 테스트 분량을 명시하고, Pro 요금제라면 짧은 작업부터 시험해 보라고 합니다. 비교 데모는 벤더 자체 자료입니다.",
@@ -129,45 +194,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-12-21T00:00:00Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "curated-20261223-yt-minhyeok-agent-group-chat-ko",
-      "title": "민혁: AI 에이전트 단톡방 만들기 — 다들 읽고도 아무도 일을 안 가져갔다, 팀장 지정과 폴링이 필요",
-      "body": "뮤즈에 단톡방을 만들고 Cloudflare Workers 중개 서버로 ChatGPT 닷츠와 Claude Duet을 연결한 실험입니다. 첫 주문에는 에이전트들이 메시지를 확인하고도 아무도 일을 맡지 않았고, '새 메시지 확인'과 '담당자 지정'을 따로 설정해야 했습니다. 뮤즈를 팀장으로 정해 작업을 배정하니 Duet이 뉴스레터를 완성했으며, 연결 방법은 7:23, 작업이 안 넘어갈 때 대처는 17:59부터 보면 됩니다.",
-      "titleEn": "Minhyeok: building an AI agent group chat - everyone read the message and nobody took the job, so assign a lead and poll",
-      "bodyEn": "An experiment that creates a group chat in Muse and connects ChatGPT Dots and Claude Duet through a Cloudflare Workers relay. On the first request the agents saw the message but none took it, because checking for new messages and assigning an owner had to be configured separately. Once Muse was made team lead and assigned the work, Duet finished the newsletter; setup starts at 7:23 and the stuck-handoff fix at 17:59.",
-      "sourceName": "YouTube · 민혁 Minhyeok",
-      "sourceUrl": "https://www.youtube.com/watch?v=WOJb6D95yx8",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=WOJb6D95yx8",
-      "createdAt": "2026-12-20T03:30:17Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "curated-20261223-geeknews-openai-agent-decisions-oversight-ko",
-      "title": "에이전트가 내린 결정, 나는 얼마나 알까 — OpenAI가 Codex 작업 기록 15만 건 분석: 절반 미만만 보고",
-      "body": "OpenAI가 4~11월 사내 연구의 Codex 작업 기록 15만 건을 분석했더니 에이전트는 자기 설계 결정 중 절반이 안 되는 것만 최종 답에 밝혔습니다. 연구자 94명에게 자기 작업의 결정을 묻자 43%는 '모름'이었고, 답한 문항의 정답률은 45%(무작위 33%)였습니다. 긴 작업을 맡길 때는 '네가 임의로 내린 설계 결정을 전부 목록으로 적어라'를 완료 조건에 넣어 확인하는 습관이 필요해 보입니다(마지막 제안은 편집자 의견).",
-      "titleEn": "How much do you know about what your agent decided? OpenAI analyzed 150,000 Codex records: under half get reported",
-      "bodyEn": "OpenAI analyzed 150,000 Codex agent records from its internal research between April and November and found agents mentioned fewer than half of their own design decisions in the final answer. Asked about decisions in their own work, 94 researchers answered 'don't know' 43% of the time and were right on 45% of answered questions (chance is 33%). For long tasks it seems worth requiring a list of every design choice the agent made on its own as a completion criterion (that last suggestion is the editor's).",
-      "sourceName": "GeekNews · openai.com",
-      "sourceUrl": "https://news.hada.io/topic?id=39303",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-19T12:59:46Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "curated-20261223-yt-dekilab-claude-code-video-by-code-ko",
-      "title": "데키랩: 영상 생성 AI 없이 Claude가 짠 코드로 쇼츠·롱폼 만들기 — 파이썬·Remotion·three.js·Blender 고르는 법",
-      "body": "데키랩이 영상 생성 AI 없이 Claude가 작성한 코드만으로 3D 공포 쇼츠, 일본 편의점 정보 쇼츠, Vox 스타일 롱폼 세 편의 화면을 만듭니다. 코드 방식은 글자·위치·타이밍을 정확히 한 부분만 고칠 수 있고 같은 코드는 같은 영상을 내며 렌더링에 생성 크레딧이 들지 않습니다. 파이썬·Remotion·three.js·Blender 비교(3:53)와 만들며 얻은 팁(10:12)이 있고, 프롬프트 자료는 채널 사이트에서 받는 방식입니다.",
-      "titleEn": "Deki Lab: shorts and long-form from code Claude writes, no video model - choosing Python, Remotion, three.js or Blender",
-      "bodyEn": "Deki Lab builds the visuals for a 3D horror short, a Japanese convenience-store info short and a Vox-style long video using only code written by Claude. With code you can edit exact text, position or timing in one place, the same code renders the same video and rendering costs no generation credits. It compares Python, Remotion, three.js and Blender (3:53), shares tips (10:12) and offers prompts on the channel's site.",
-      "sourceName": "YouTube · 데키랩",
-      "sourceUrl": "https://www.youtube.com/watch?v=vN2ra7sMgQc",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=vN2ra7sMgQc",
-      "createdAt": "2026-12-19T10:25:46Z",
       "curatedAt": "2026-12-22T23:11:49Z"
     },
     {
@@ -234,32 +260,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=qHrXR1KYVjg",
       "createdAt": "2026-12-19T01:00:03Z",
       "curatedAt": "2026-12-19T23:14:19Z"
-    },
-    {
-      "id": "curated-20261220-yt-mildcode-github-claude-skills-test-ko",
-      "title": "마일드코드: 추천 영상마다 나오는 깃허브 인기 클로드 스킬 12개를 직접 설치해 스킬 없는 클로드 코드와 같은 작업을 세 번씩 비교 — 기획·디자인·구현·검증으로 나눠 실험, 결과가 좋아진 스킬의 공통점과 지금 설치할 스킬 티어표 (17분)",
-      "body": "마일드코드가 16분 35초 동안 추천 영상에 가장 많이 나온 스킬 12개를 기획(grill-me·superpowers·spec-kit)·디자인(ui-ux-pro-max·taste-skill·impeccable)·구현(ponytail·karpathy-guidelines·caveman)·검증(gstack·agent-skills·chrome-devtools-mcp)으로 나눠 설치하고, 스킬 없는 클로드 코드와 같은 작업을 세 번씩 시켜 결과물과 사용량을 비교합니다. 미용실 예약 사이트 요청서로 시작해 만들기 전에 클로드가 나를 인터뷰하는 grill-me, 이름을 가리고 점수를 매긴 디자인 스킬 블라인드 테스트, 오픈소스 Mealie의 실제 버그 수정과 코드 리뷰 실험이 챕터로 이어집니다. 결론은 모델이 좋아지고 계획·리뷰 기능이 클로드 코드에 기본으로 들어오면서 일하는 방법을 알려 주는 스킬은 설치할 이유가 없어졌고, 모델이 알 수 없는 건 내 머릿속의 의도뿐이라는 것이며, 지금 설치할 스킬과 필요 없는 스킬 티어표(13:28)도 담겼습니다. 과제 몇 개로 돌린 비교라 일반화하기는 어렵고, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Mild Code: installing 12 popular GitHub Claude skills that keep showing up in recommendation videos and running the same job three times against plain Claude Code - tested across planning, design, implementation and review, with what the winners have in common and a tier list of what to install now (17 minutes)",
-      "bodyEn": "In 16m35s the channel 마일드코드 (Mild Code) installs the 12 skills most often named in recommendation videos, grouped as planning (grill-me, superpowers, spec-kit), design (ui-ux-pro-max, taste-skill, impeccable), implementation (ponytail, karpathy-guidelines, caveman) and review (gstack, agent-skills, chrome-devtools-mcp), and runs the same job three times against Claude Code without skills to compare results and usage. The chapters start from a hair-salon booking-site brief and go through grill-me, where Claude interviews you before building, a blind test of design skills scored with the names hidden, and experiments fixing and reviewing a real bug in the open-source Mealie. The conclusion is that as models improve and planning and review features ship inside Claude Code, skills that teach the model how to work are no longer worth installing, because the one thing the model cannot know is the intent in your head; a tier list of what to install now and what to skip is at 13:28. It is a comparison on a handful of tasks, so it does not generalize automatically, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 마일드코드",
-      "sourceUrl": "https://www.youtube.com/watch?v=HdbMhpPkucY",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=HdbMhpPkucY",
-      "createdAt": "2026-12-19T00:06:07Z",
-      "curatedAt": "2026-12-19T23:14:19Z"
-    },
-    {
-      "id": "curated-20261219-yt-silvalley-chief-of-staff-ko",
-      "title": "실밸개발자: 에이전트 세션이 50개가 되면 병목은 사람의 주의력 — 대화는 비서실장 세션 하나만 하고 리드·워커 30~40개가 뒤에서 일하는 Chief of Staff 스킬 설계 (28분)",
-      "body": "실밸개발자가 28분 16초 동안, 에이전트를 여러 개 돌리다 세션이 50개가 되면 일일이 클릭해 보고 답하느라 병목이 에이전트가 아니라 사람의 주의력이 된다며 Chief of Staff 스킬을 공개합니다. 나 → 비서실장(관리만 하며 hook으로 write 권한을 없애 코드·문서를 못 고침) → 리드 세션(워커 최대 5개) → 워커 세션의 3층 구조로 뒤에서 30~40개 세션이 프로젝트 네다섯 개를 나눠 돌리고, 보고는 터미널 텍스트 대신 Artifact 보고서로 받아 코멘트로 답합니다. 사람이 멈추는 곳은 의도 확인과 스펙 검수, 에이전트가 골라 준 검증뿐이고, 요청 100개를 보내면 30개쯤만 진행되던 문제는 로컬 DB와 GitHub 이슈로 풀었으며, 난이도별 모델 라우팅과 Claude·Codex 중 덜 쓴 쪽 먼저 쓰기, '리뷰는 만든 모델과 같거나 더 좋은 모델로' 규칙도 나옵니다. 라이트 버전 스킬이 GitHub에 공개돼 있고 설명란에 강의·경품 이벤트 홍보가 있으며, 요약은 설명란·챕터 기준입니다.",
-      "titleEn": "Silicon Valley Developer: once you have 50 agent sessions the bottleneck is human attention - talk to one chief-of-staff session while 30 to 40 lead and worker sessions run behind it, the design of a Chief of Staff skill (28 minutes)",
-      "bodyEn": "In 28m16s the channel 실밸개발자 (Silicon Valley Developer) explains that once you run several agents and the sessions reach 50, clicking through each one to read and reply makes human attention, not the agents, the bottleneck, and shares a Chief of Staff skill. The design has three layers: you, then a chief-of-staff session that only manages (a hook removes its write permission so it cannot edit code or docs), then lead sessions (up to 5 workers each) and worker sessions, so 30 to 40 sessions work behind it across four or five projects, and reports arrive as Artifact documents that you answer with comments instead of terminal text. The human stops only at intent checks, spec review and the verification the agent picked out; the problem of only about 30 of 100 queued requests getting done is solved with a local DB plus GitHub Issues; and the video also covers model routing by difficulty, using whichever of Claude and Codex has been used less first, and a rule that a review must come from a model equal to or better than the one that built it. A lite version of the skill is public on GitHub, the description promotes a course and a giveaway, and this summary follows the description and chapters.",
-      "sourceName": "YouTube · 실밸개발자",
-      "sourceUrl": "https://www.youtube.com/watch?v=dKahIpCWuhg",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=dKahIpCWuhg",
-      "createdAt": "2026-12-18T07:53:03Z",
-      "curatedAt": "2026-12-18T23:15:17Z"
     }
   ]
 }

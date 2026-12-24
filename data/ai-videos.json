@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-23T23:07:51Z",
+  "generatedAt": "2026-12-24T23:09:53Z",
   "videos": [
+    {
+      "id": "vid-wfry-makerevan-malicious-skills-ko",
+      "youtubeId": "wfRYaCn9-cE",
+      "category": "tip",
+      "title": "악성 스킬 감염 여부 확인하는 법",
+      "titleEn": "Using Claude Code Skills? Check Your Folders Today",
+      "descKo": "약 1만 개 악성 스킬 사건의 구조와 내 컴퓨터 점검 3단계.",
+      "descEn": "How the malicious-skill campaign worked and how to check your machine (Korean).",
+      "channel": "메이커 에반 | Maker Evan",
+      "publishedAt": "2026-12-24T07:03:58Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "vid-m7gm-oppadu-teacher-office-ko",
+      "youtubeId": "M7gMP0VEwWQ",
+      "category": "usecase",
+      "title": "국어 교사가 바이브 코딩으로 만든 이음오피스",
+      "titleEn": "\"I Never Read a Line of Code\": Ieum Office, Vibe Coded by a Korean-Language Teacher",
+      "descKo": "코드를 안 보고 만든 오픈소스 문서 앱 시연과 작업 원칙.",
+      "descEn": "A teacher demos an open-source office app built without reading code (Korean).",
+      "channel": "오빠두엑셀",
+      "publishedAt": "2026-12-24T10:40:28Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "vid-uzz8-joe-obsidian-second-brain-ko",
+      "youtubeId": "uzz8He5ucBM",
+      "category": "tip",
+      "title": "옵시디언으로 AI끼리 기억 공유하기",
+      "titleEn": "Obsidian + Claude Code AI Second Brain: Keep Your Memory When You Switch to Codex",
+      "descKo": "6개 폴더, AGENTS.md, 인계 문서로 AI를 바꿔도 작업 이어가기.",
+      "descEn": "Six folders, AGENTS.md and handoff notes so any AI resumes the work (Korean).",
+      "channel": "AI수작단 쪼단장",
+      "publishedAt": "2026-12-22T19:25:51Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "vid-pjev-kimflip-3d-website-ko",
+      "youtubeId": "PjeVyNwEbMM",
+      "category": "usecase",
+      "title": "Opus 5.6 + 3D Builds로 3D 웹사이트 만들기",
+      "titleEn": "A Dynamic 3D Website with Opus 5.6 + 3D Builds, Start to Finish",
+      "descKo": "레퍼런스 이미지부터 Three.js 배포까지 3시간 미만 (제휴 링크 포함).",
+      "descEn": "From reference images to a Three.js site in under 3 hours (Korean, affiliate link).",
+      "channel": "김플립 - LLM 코딩",
+      "publishedAt": "2026-12-24T12:00:20Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "vid-bgz5-aishreganti-agent-patterns",
+      "youtubeId": "bGZ5mg6X9cU",
+      "category": "lecture",
+      "title": "프로덕션 AI 에이전트 설계 패턴 8가지",
+      "titleEn": "How to Design AI Agents for Production (8 Patterns Explained)",
+      "descKo": "워크플로·자율·멀티 에이전트 패턴과 선택 기준 (영어).",
+      "descEn": "Workflow, autonomous and multi-agent patterns and when to pick each.",
+      "channel": "Aish Reganti",
+      "publishedAt": "2026-12-24T19:00:31Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
+    {
+      "id": "vid-fmhk-sologamedev-agentic-coding",
+      "youtubeId": "fM-HKRK9nJE",
+      "category": "tip",
+      "title": "11분에 정리한 에이전트 코딩 워크플로",
+      "titleEn": "Agentic Coding, but I Respect Your Time",
+      "descKo": "계획, 컨텍스트 관리, 위임, 실행 검증, 적대적 리뷰 (영어).",
+      "descEn": "Planning, context, delegation, runtime verification and adversarial review.",
+      "channel": "A Sologamedev",
+      "publishedAt": "2026-12-23T02:18:13Z",
+      "addedAt": "2026-12-24T23:09:53Z"
+    },
     {
       "id": "vid-vtik-nateherk-boris-cherny-tips",
       "youtubeId": "vtI-k9Zt_LI",
@@ -62,18 +134,6 @@
       "addedAt": "2026-12-23T23:07:51Z"
     },
     {
-      "id": "vid-gikg-natie-agent-15-terms-ko",
-      "youtubeId": "GikgGBkEszE",
-      "category": "lecture",
-      "title": "AI 에이전트 핵심 용어 15가지로 이해하는 Claude Code·Codex",
-      "titleEn": "15 Essential Terms Behind Claude Code and Codex Agents",
-      "descKo": "에이전트·권한·압축·서브에이전트·훅·스킬·하네스까지 작동 원리를 한 번에 (한국어).",
-      "descEn": "Agents, permissions, compaction, subagents, hooks, skills and harnesses explained together (Korean).",
-      "channel": "네이티",
-      "publishedAt": "2026-12-18T08:00:20Z",
-      "addedAt": "2026-12-23T23:07:51Z"
-    },
-    {
       "id": "vid-ljzq-ailabs-meta-claude-code-system",
       "youtubeId": "ljZqAFnEtDM",
       "category": "tip",
@@ -119,66 +179,6 @@
       "descEn": "Install, login and connection checks for non-developers, a quote-comparison exercise and cross-AI review (13 minutes, Korean; summarized from the description and captions).",
       "channel": "옆에 영",
       "publishedAt": "2026-12-21T04:17:16Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-1tso-maddyzhang-ai-agents-11min",
-      "youtubeId": "1tSO4UW1Vkg",
-      "category": "lecture",
-      "title": "AI 에이전트 핵심 11분 — Claude Code와 Managed Agents로 논문 요약 에이전트 만들기",
-      "titleEn": "10,000+ hours of Learning AI Agents in 11 Minutes",
-      "descKo": "성공 기준 5가지를 먼저 정하고 도구·메모리·가드레일·테스트·자동화를 붙이는 과정 (11분, 영어, Anthropic 협찬).",
-      "descEn": "Define five success criteria first, then add tools, memory, guardrails, tests and automation (11 minutes; made in partnership with Anthropic).",
-      "channel": "Maddy Zhang",
-      "publishedAt": "2026-12-20T20:00:07Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-9qr7-nosignal-huge-apps-ai-agents-setup",
-      "youtubeId": "9qR7E3Gjz5k",
-      "category": "usecase",
-      "title": "AI 에이전트로 거대한 앱을 만드는 내 전체 세팅 — 여섯 대의 머신, 마법은 없다",
-      "titleEn": "How I Build Huge Apps With AI Agents - My Whole Setup, Six Machines And No Magic",
-      "descKo": "직접 테스트하는 작업용 PC와 컴파일을 돌리는 헤드리스 박스, Tailscale로 묶은 여러 머신, 프로젝트마다 마지막 에이전트와 세션을 기억하는 Herd 프로젝트 패널, 머신끼리 일을 나누는 방식과 1년 쓴 에이전트 평가 (28분, 영어, 설명란 앞부분 기준).",
-      "descEn": "A workstation you test on plus a headless box that compiles, several machines joined over Tailscale, a Herd projects panel that remembers each project's last agent and session, how machines share work, and a verdict on agents after a year (28 minutes; summarized from the first part of the description).",
-      "channel": "NO SIGNAL",
-      "publishedAt": "2026-12-20T11:28:09Z",
-      "addedAt": "2026-12-21T23:12:09Z"
-    },
-    {
-      "id": "vid-phbn-offworkdev-usage-limit-context-ko",
-      "youtubeId": "pHBnji_Srus",
-      "category": "tip",
-      "title": "AI 코딩 한도가 하루 반 만에 73% 닳은 이유 — Claude Code·Codex 문맥 관리와 부작용",
-      "titleEn": "Why My AI Coding Limit Burned 73% in a Day and a Half | Claude Code and Codex Context Management and Its Side Effects",
-      "descKo": "로컬 로그로 본 토큰의 97% 캐시 읽기, /compact 요약의 부작용, /clear·/new와 자동 요약 설정, 기본 모델 덮어쓰기 함정과 싼 모델의 역설, 상황별 선택 기준 3줄 (6분, 설명란·챕터 기준).",
-      "descEn": "97% of tokens being cache reads in local logs, the side effects of a /compact summary, /clear and /new with an automatic summary, the default-model override trap and the cheap-model paradox, and a three-line guide to choosing (6 minutes, Korean; summarized from the description and chapters).",
-      "channel": "퇴근 후 개발자",
-      "publishedAt": "2026-12-20T05:32:24Z",
-      "addedAt": "2026-12-20T23:11:09Z"
-    },
-    {
-      "id": "vid-wojb-minhyeok-agent-group-chat-ko",
-      "youtubeId": "WOJb6D95yx8",
-      "category": "usecase",
-      "title": "AI 에이전트 단톡방 만들기 — 뮤즈 팀장에 닷츠·듀엣 연결",
-      "titleEn": "Building an AI Agent Group Chat with Muse, Dots and Duet",
-      "descKo": "Cloudflare Workers 중개 서버, 작업이 안 넘어가는 원인, 폴링과 푸시 비교, 토큰 사용량 (27분, 설명란·챕터 기준).",
-      "descEn": "A Cloudflare Workers relay, why handoffs stall, polling versus push and token usage (27 minutes, Korean; summarized from the description and chapters).",
-      "channel": "민혁 Minhyeok",
-      "publishedAt": "2026-12-20T03:30:17Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-vn2r-dekilab-claude-code-video-ko",
-      "youtubeId": "vN2ra7sMgQc",
-      "category": "usecase",
-      "title": "클로드 코드로 영상 만들기 2탄 — 코드만으로 쇼츠부터 롱폼까지",
-      "titleEn": "Making Shorts and Long-form Video with Claude Code, Part 2",
-      "descKo": "파이썬·Remotion·three.js·Blender 비교와 세 편 제작 과정 (12분, 설명란·챕터 기준).",
-      "descEn": "Comparing Python, Remotion, three.js and Blender while building three videos (12 minutes, Korean; summarized from the description and chapters).",
-      "channel": "데키랩",
-      "publishedAt": "2026-12-19T10:25:46Z",
       "addedAt": "2026-12-22T23:11:49Z"
     }
   ]
