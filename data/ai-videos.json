@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-24T23:09:53Z",
+  "generatedAt": "2026-12-25T23:14:16Z",
   "videos": [
+    {
+      "id": "vid-p2sx-aicfo-vibe-security-ko",
+      "youtubeId": "P2sx97rEpb0",
+      "category": "tip",
+      "title": "바이브 코딩 보안 다섯 가지",
+      "titleEn": "Vibe coding security: five checks for non-developers",
+      "descKo": "로그인·권한·API 키·비밀번호·AI 기능 점검법.",
+      "descEn": "Login, permissions, API keys, passwords and AI-feature checks (Korean).",
+      "channel": "회계사의 AI 업무 자동화 | AICFOLab",
+      "publishedAt": "2026-12-24T14:10:58Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
+    {
+      "id": "vid-iltf-rain-claude-dashboard-ko",
+      "youtubeId": "iLTf-UtoJ-w",
+      "category": "tip",
+      "title": "Claude로 AI 티 안 나는 대시보드 만들기",
+      "titleEn": "Domain-driven AI dashboard design with Claude",
+      "descKo": "상황별 차트 6가지와 배치, 인터랙티브 HTML까지.",
+      "descEn": "Six chart types by situation, layout and interactive HTML (Korean).",
+      "channel": "Rain | AI Vibe Coding",
+      "publishedAt": "2026-12-24T07:56:26Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
+    {
+      "id": "vid-vmkt-aihaju-opus56-usecases-ko",
+      "youtubeId": "VM-kTsUTf8M",
+      "category": "usecase",
+      "title": "Opus 5.6 활용 사례 7가지",
+      "titleEn": "Seven Claude Opus 5.6 use cases",
+      "descKo": "화이트보드 앱, 3D 수리 설명서, 게임 등 실제 결과물.",
+      "descEn": "Whiteboard-to-app, 3D repair guide, games and more (Korean).",
+      "channel": "AI하쥬",
+      "publishedAt": "2026-12-24T14:29:54Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
+    {
+      "id": "vid-uywf-chaebusim-codex-video-editor-ko",
+      "youtubeId": "UyWffkG_lhE",
+      "category": "usecase",
+      "title": "코덱스로 자체 영상 편집 도구를 만든 실사용기",
+      "titleEn": "Saving outsourced editing costs with Claude and Codex",
+      "descKo": "비개발자가 월 5~600만 원 들던 외주 편집을 직접 만든 도구로 바꾼 브이로그.",
+      "descEn": "A non-developer replaces outsourced editing with a self-built tool (Korean vlog).",
+      "channel": "채부심 - 채상욱의 부동산 심부름센터",
+      "publishedAt": "2026-12-24T08:00:13Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
+    {
+      "id": "vid-04ac-rasmic-verification-loops",
+      "youtubeId": "__04AcpyskA",
+      "category": "tip",
+      "title": "검증 루프로 AI 코드 맡기기",
+      "titleEn": "I stopped reading AI code...",
+      "descKo": "PR 리뷰 점수를 통과할 때까지 반복하는 검증 스킬 구성.",
+      "descEn": "Standalone, embedded and chained verification skills.",
+      "channel": "Ras Mic",
+      "publishedAt": "2026-12-22T22:51:04Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
+    {
+      "id": "vid-uwyk-gregisenberg-agent-masterclass",
+      "youtubeId": "UWYktifEeEc",
+      "category": "lecture",
+      "title": "2027년 AI 에이전트 마스터클래스",
+      "titleEn": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
+      "descKo": "지시·메모리·스킬·평가·안전까지 (영어).",
+      "descEn": "Briefs, memory, skills, evals and safety.",
+      "channel": "Greg Isenberg",
+      "publishedAt": "2026-12-23T21:00:07Z",
+      "addedAt": "2026-12-25T23:14:16Z"
+    },
     {
       "id": "vid-wfry-makerevan-malicious-skills-ko",
       "youtubeId": "wfRYaCn9-cE",
@@ -35,18 +107,6 @@
       "descEn": "Six folders, AGENTS.md and handoff notes so any AI resumes the work (Korean).",
       "channel": "AI수작단 쪼단장",
       "publishedAt": "2026-12-22T19:25:51Z",
-      "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "vid-pjev-kimflip-3d-website-ko",
-      "youtubeId": "PjeVyNwEbMM",
-      "category": "usecase",
-      "title": "Opus 5.6 + 3D Builds로 3D 웹사이트 만들기",
-      "titleEn": "A Dynamic 3D Website with Opus 5.6 + 3D Builds, Start to Finish",
-      "descKo": "레퍼런스 이미지부터 Three.js 배포까지 3시간 미만 (제휴 링크 포함).",
-      "descEn": "From reference images to a Three.js site in under 3 hours (Korean, affiliate link).",
-      "channel": "김플립 - LLM 코딩",
-      "publishedAt": "2026-12-24T12:00:20Z",
       "addedAt": "2026-12-24T23:09:53Z"
     },
     {
@@ -120,66 +180,6 @@
       "channel": "깃잔디",
       "publishedAt": "2026-12-23T04:00:05Z",
       "addedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "vid-15r7-jangpm-apps-script-tools-ko",
-      "youtubeId": "15r7EPcQ8vk",
-      "category": "usecase",
-      "title": "구글 시트만으로 사내 업무 도구 만들기",
-      "titleEn": "Build Internal Tools with Google Sheets and Claude Code / Codex",
-      "descKo": "clasp CLI로 에이전트가 Apps Script를 만들고 배포하는 접수·QR 체크인·수료증 시연 (한국어).",
-      "descEn": "An agent builds and deploys Apps Script tools with clasp: sign-ups, QR check-in, certificates (Korean).",
-      "channel": "일잘러 장피엠",
-      "publishedAt": "2026-12-22T10:51:00Z",
-      "addedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "vid-ljzq-ailabs-meta-claude-code-system",
-      "youtubeId": "ljZqAFnEtDM",
-      "category": "tip",
-      "title": "Meta 방식을 옮긴 Claude Code 6단계 워크플로",
-      "titleEn": "Meta Just Released Their Ultimate Claude Code System",
-      "descKo": "계획·복사본 실험·앱 관찰·테스트 통과 조건·사용자 테스트·규칙 저장의 6단계와 프롬프트 (15분, 영어, 후원·홍보 포함).",
-      "descEn": "Six steps with prompts: plan, safe copy, app visibility, tests as the finish line, user-style testing and saved rules (15 minutes; includes sponsorship and promotion).",
-      "channel": "AI LABS",
-      "publishedAt": "2026-12-22T15:54:20Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-bzau-marinawyss-claude-code-design",
-      "youtubeId": "bZAUwV2p9cI",
-      "category": "lecture",
-      "title": "Anthropic은 에이전트를 어떻게 만드나 — Claude Code 시스템 설계",
-      "titleEn": "How Anthropic Builds AI Agents (Claude Code's System Design, Explained)",
-      "descKo": "RAG를 버린 이유, 적은 도구, 컨텍스트 부패, 긴 작업 메모리, 멀티 에이전트, 캐시 설계까지 (18분, 영어, 후원 포함).",
-      "descEn": "Why RAG was dropped, fewer tools, context rot, long-running memory, multi-agent use and cache-aware design (18 minutes; sponsored).",
-      "channel": "Marina Wyss - AI & Machine Learning",
-      "publishedAt": "2026-12-22T15:00:18Z",
-      "addedAt": "2026-12-22T23:11:49Z"
-    },
-    {
-      "id": "vid-osju-googlecloudtech-ai-coding-2026-2027",
-      "youtubeId": "osjUnYNjDwE",
-      "category": "lecture",
-      "title": "2026년 AI 코딩은 어떻게 바뀌었나, 2027년은? — 에이전트 코딩 워크플로, Antigravity 1년, 하네스 엔지니어링, 모바일 AI 코딩 5가지 변화",
-      "titleEn": "AI coding in 2026 & what's next in 2027 (from Google engineers)",
-      "descKo": "단발 프롬프트에서 계획·수정·테스트·검증을 하는 에이전트 코딩으로의 이동, Antigravity 1년(공유 하네스 하나에 표면 10개), 같은 모델의 SWE-sweep 점수를 12.8%에서 39%로 올린 하네스 엔지니어링 사례, Firebase AI Logic·MCP·Agent Skills·AGENTS.md를 다룬 모바일 AI 코딩 변화 5가지 (24분, 영어, 설명란 기준, Google 제작·자사 수치).",
-      "descEn": "The shift from single-task prompts to agentic coding where agents plan, edit, test and verify, Antigravity's first year (10 surfaces on one shared harness), a harness-engineering case that raised the same model's SWE-sweep score from 12.8% to 39%, and five changes in mobile AI coding covering Firebase AI Logic, MCP, Agent Skills and AGENTS.md (24 minutes; summarized from the description; produced by Google, so the figures are its own).",
-      "channel": "Google Cloud Tech",
-      "publishedAt": "2026-12-21T17:59:39Z",
-      "addedAt": "2026-12-21T23:12:09Z"
-    },
-    {
-      "id": "vid-83qw-yeopyoung-three-ai-orchestration-ko",
-      "youtubeId": "83qWel0TMOE",
-      "category": "tip",
-      "title": "AI 3개를 하나로 연결하는 법 — Codex를 팀장으로 Claude·Antigravity 부리기",
-      "titleEn": "Connecting Three AIs: Codex as Lead with Claude Code and Antigravity CLI",
-      "descKo": "비개발자용 설치·로그인·연결 확인과 견적서 비교 실습, 다른 AI에게 결과 검토시키기 (13분, 설명란·자막 기준).",
-      "descEn": "Install, login and connection checks for non-developers, a quote-comparison exercise and cross-AI review (13 minutes, Korean; summarized from the description and captions).",
-      "channel": "옆에 영",
-      "publishedAt": "2026-12-21T04:17:16Z",
-      "addedAt": "2026-12-22T23:11:49Z"
     }
   ]
 }
