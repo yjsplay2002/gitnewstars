@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-25T23:14:16Z",
+  "generatedAt": "2026-12-26T23:09:49Z",
   "videos": [
+    {
+      "id": "vid-sdqj-zerocho-boris-cherny-tips-ko",
+      "youtubeId": "SdQjBj0p7VY",
+      "category": "tip",
+      "title": "Boris Cherny의 최신 Claude Code 사용법 비교",
+      "titleEn": "Latest Claude Code usage, December 2026 (feat. Boris Cherny)",
+      "descKo": "1월과 12월 사용법의 차이와 한도 있는 개인이 가져갈 것 (강의 홍보 포함).",
+      "descEn": "What changed from January to December and what suits a limited plan (Korean, includes a course promo).",
+      "channel": "ZeroCho TV",
+      "publishedAt": "2026-12-26T10:53:52Z",
+      "addedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "vid-r7dl-oppadu-what-to-delegate-ko",
+      "youtubeId": "r7DlepCqXs0",
+      "category": "usecase",
+      "title": "AI에게 '맡길 일'부터 찾는 업무 활용법",
+      "titleEn": "Find what to delegate before automating with AI",
+      "descKo": "PC 사용 기록과 메일을 분석해 자동화할 반복 업무 찾기.",
+      "descEn": "Analyse PC activity and email to find repetitive work to automate (Korean).",
+      "channel": "오빠두엑셀",
+      "publishedAt": "2026-12-22T10:00:17Z",
+      "addedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "vid-2jah-arjancodes-agent-patterns",
+      "youtubeId": "2JahoOOwHrQ",
+      "category": "lecture",
+      "title": "AI 에이전트 패턴 15가지",
+      "titleEn": "15 AI Agent Patterns (And Which Ones You Actually Need)",
+      "descKo": "버그 하나로 따라가는 에이전트 패턴과 선택 기준 (영어).",
+      "descEn": "Fifteen agent patterns and when to use them, via one bug.",
+      "channel": "ArjanCodes",
+      "publishedAt": "2026-12-25T16:00:12Z",
+      "addedAt": "2026-12-26T23:09:49Z"
+    },
     {
       "id": "vid-p2sx-aicfo-vibe-security-ko",
       "youtubeId": "P2sx97rEpb0",
@@ -35,18 +71,6 @@
       "descEn": "Whiteboard-to-app, 3D repair guide, games and more (Korean).",
       "channel": "AI하쥬",
       "publishedAt": "2026-12-24T14:29:54Z",
-      "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "vid-uywf-chaebusim-codex-video-editor-ko",
-      "youtubeId": "UyWffkG_lhE",
-      "category": "usecase",
-      "title": "코덱스로 자체 영상 편집 도구를 만든 실사용기",
-      "titleEn": "Saving outsourced editing costs with Claude and Codex",
-      "descKo": "비개발자가 월 5~600만 원 들던 외주 편집을 직접 만든 도구로 바꾼 브이로그.",
-      "descEn": "A non-developer replaces outsourced editing with a self-built tool (Korean vlog).",
-      "channel": "채부심 - 채상욱의 부동산 심부름센터",
-      "publishedAt": "2026-12-24T08:00:13Z",
       "addedAt": "2026-12-25T23:14:16Z"
     },
     {
@@ -110,18 +134,6 @@
       "addedAt": "2026-12-24T23:09:53Z"
     },
     {
-      "id": "vid-bgz5-aishreganti-agent-patterns",
-      "youtubeId": "bGZ5mg6X9cU",
-      "category": "lecture",
-      "title": "프로덕션 AI 에이전트 설계 패턴 8가지",
-      "titleEn": "How to Design AI Agents for Production (8 Patterns Explained)",
-      "descKo": "워크플로·자율·멀티 에이전트 패턴과 선택 기준 (영어).",
-      "descEn": "Workflow, autonomous and multi-agent patterns and when to pick each.",
-      "channel": "Aish Reganti",
-      "publishedAt": "2026-12-24T19:00:31Z",
-      "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
       "id": "vid-fmhk-sologamedev-agentic-coding",
       "youtubeId": "fM-HKRK9nJE",
       "category": "tip",
@@ -132,18 +144,6 @@
       "channel": "A Sologamedev",
       "publishedAt": "2026-12-23T02:18:13Z",
       "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "vid-vtik-nateherk-boris-cherny-tips",
-      "youtubeId": "vtI-k9Zt_LI",
-      "category": "tip",
-      "title": "Claude Code 만든 사람의 사용 팁 12가지 해설",
-      "titleEn": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
-      "descKo": "Projects·클라우드 실행·auto 모드·검증·routines 등 Boris Cherny의 팁을 하나씩 비교 (영어, 홍보 포함).",
-      "descEn": "Boris Cherny’s tips on Projects, cloud sessions, auto mode, verification and routines, reviewed one by one (includes promotion).",
-      "channel": "Nate Herk | AI Automation",
-      "publishedAt": "2026-12-23T21:29:39Z",
-      "addedAt": "2026-12-23T23:07:51Z"
     },
     {
       "id": "vid-qh1i-peteryang-claude-code-35-tips",

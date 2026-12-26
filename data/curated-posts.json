@@ -1,6 +1,71 @@
 {
-  "generatedAt": "2026-12-25T23:14:16Z",
+  "generatedAt": "2026-12-26T23:09:49Z",
   "posts": [
+    {
+      "id": "curated-20261227-yt-zerocho-boris-cherny-jan-vs-dec-ko",
+      "title": "Claude Code 만든 사람의 사용법, 1월과 12월은 이렇게 달라졌다 — 한도 있는 개인이 가져갈 것",
+      "body": "ZeroCho가 Boris Cherny의 두 글을 비교합니다. 플랜 모드로 꼼꼼히 계획하던 방식에서 원하는 결과만 말하는 방식으로, CLAUDE.md는 덜어내고 제품·디자인·보안 원칙 문서를 두는 쪽으로 바뀌었고 검증 수단을 주는 습관만 그대로입니다. 병렬 상시 작업은 개인 요금제로는 부담이니 verify 스킬, 필요한 MCP만 연결, 지침 다이어트부터 따라 해 보세요. 작은 모델에는 여전히 자세한 지시가 필요하다고 하며, 후반에 본인 강의 홍보가 있습니다.",
+      "titleEn": "How Claude Code's creator changed their setup from January to December, and what to copy on a limited plan",
+      "bodyEn": "ZeroCho compares two posts by Boris Cherny: detailed plan-mode work gave way to stating only the desired outcome, and a trimmed CLAUDE.md plus product, design and security principle docs. Giving Claude a way to verify is the one habit that stayed. Always-on parallel agents are costly on a personal plan, so start with a verify skill, only the MCP servers you need and leaner instructions. Smaller models still need detail; the video ends with a course promotion.",
+      "sourceName": "YouTube · ZeroCho TV",
+      "sourceUrl": "https://www.youtube.com/watch?v=SdQjBj0p7VY",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=SdQjBj0p7VY",
+      "createdAt": "2026-12-26T10:53:52Z",
+      "curatedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "curated-20261227-yt-oppadu-find-what-to-delegate-ko",
+      "title": "AI에게 뭘 시킬지 모르겠다면 — PC 사용 기록과 보낸 메일 30일치로 '맡길 일' 찾기",
+      "body": "오빠두엑셀은 먼저 일주일 동안의 PC 사용 기록을 PowerShell 프롬프트로 뽑고, ChatGPT 등에 메일을 연동해 최근 30일 보낸 메일을 분석하게 합니다. 두 자료를 합쳐 '맡길 일 정하기' 프롬프트를 돌리면 견적서·실적 보고 같은 반복 업무가 후보로 나옵니다. 메일 연동이 안 되면 메일함 스크린샷을 붙여 넣어도 됩니다. 회사 PC와 메일은 민감 정보이니 보안 규정부터 확인하세요.",
+      "titleEn": "Not sure what to hand to AI? Mine your PC activity and 30 days of sent mail",
+      "bodyEn": "The channel pulls a week of PC activity with a PowerShell prompt, then connects email to ChatGPT or similar to analyse the last 30 days of sent mail. Feeding both into a 'pick what to delegate' prompt surfaces repetitive work such as quotes and performance reports. Screenshots of the inbox work if you cannot connect it. Work PCs and mail hold sensitive data, so check company policy first.",
+      "sourceName": "YouTube · 오빠두엑셀",
+      "sourceUrl": "https://www.youtube.com/watch?v=r7DlepCqXs0",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=r7DlepCqXs0",
+      "createdAt": "2026-12-22T10:00:17Z",
+      "curatedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "curated-20261227-geeknews-cinetic-motion-video-skill-ko",
+      "title": "Cinetic — 코딩 에이전트에게 제품 출시 영상을 코드로 만들게 하는 MIT 스킬",
+      "body": "Claude Code나 Codex에 원하는 영상을 설명하면 대본, 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 검수까지 진행하도록 돕는 모션 디자인 스킬입니다. 결과 영상과 함께 수정 가능한 소스 코드를 주고, 참고 영상을 주면 움직임과 타이밍을 분석합니다. 기본 출력은 1920×1080 60fps입니다. 설치: npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+      "titleEn": "Cinetic: an MIT skill that lets coding agents make product launch videos in code",
+      "bodyEn": "A motion-design skill for Claude Code and Codex that handles script, animation, transitions, cutting to music and a final check from your description. You get the video plus editable source, and it can analyse motion and timing from a reference clip. Default output is 1920x1080 at 60fps. Install: npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+      "sourceName": "GeekNews",
+      "sourceUrl": "https://news.hada.io/topic?id=39708",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-26T00:00:04Z",
+      "curatedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "curated-20261227-hn-bash-only-coding-agent-en",
+      "title": "코딩 에이전트에 read·edit 도구가 꼭 필요할까 — bash만으로 240회 비교한 결과",
+      "body": "ytimesy 개발자가 작은 과제 10개를 4개 모델로 돌렸더니 도구 4개와 bash 하나 모두 240회 전부 통과했고, bash만 쓸 때 입력 토큰이 20~38% 적었습니다. 본인의 Claude Code 기록에서도 Opus 5.6은 코드 파일에 edit 도구를 한 번도 쓰지 않았습니다. 직접 만든 작은 과제의 결과라 일반화에는 주의가 필요합니다. 글에 있는 스크립트로 내 사용 기록을 세어 볼 수 있습니다.",
+      "titleEn": "Do coding agents still need read and edit tools? 240 runs with bash only",
+      "bodyEn": "The ytimesy developer ran ten small tasks on four models: all 240 runs passed with either four file tools or bash alone, and bash-only used 20 to 38% fewer input tokens. In their own Claude Code history, Opus 5.6 never used the edit tool on code. These are small self-written tasks, so generalise with care. The post links a script that counts tool use in your own history.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://ytimesy.com/blog/bash-only",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-25T00:00:00Z",
+      "curatedAt": "2026-12-26T23:09:49Z"
+    },
+    {
+      "id": "curated-20261227-yt-arjancodes-15-agent-patterns-en",
+      "title": "에이전트 패턴 15가지, 실제로 필요한 건 몇 개일까 — 중복 결제 버그 하나로 설명",
+      "body": "ArjanCodes가 중복 결제 버그를 예로 프롬프트 체이닝, 라우팅, 병렬화, ReAct, 계획-실행, 평가-개선, 가드레일, 재시도까지 차례로 보여 줍니다. 평가자는 모델이 아니라 버그를 재현하는 테스트여도 되고, 결제처럼 멱등성 키 없는 작업은 함부로 재시도하면 안 됩니다. 순서를 알면 코드로 직접 쓰고, 모를 때만 에이전트에게 도구와 테스트를 주라는 결론입니다.",
+      "titleEn": "15 agent patterns and which ones you actually need, explained through one double-charge bug",
+      "bodyEn": "ArjanCodes walks through prompt chaining, routing, parallelisation, ReAct, plan-and-execute, evaluator-optimizer, guardrails and retries using a double-charging bug. The evaluator can be a test that reproduces the bug instead of a model, and payments without an idempotency key must not be blindly retried. Write known steps in code; use an agent, with tools and tests, only when you don't know them.",
+      "sourceName": "YouTube · ArjanCodes",
+      "sourceUrl": "https://www.youtube.com/watch?v=2JahoOOwHrQ",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=2JahoOOwHrQ",
+      "createdAt": "2026-12-25T16:00:12Z",
+      "curatedAt": "2026-12-26T23:09:49Z"
+    },
     {
       "id": "curated-20261226-geeknews-neon-vs-opus-collab-ko",
       "title": "코딩 실력은 비슷한데 Gemini 4 Neon이 더 편하다? — Devin 세션으로 본 협업 성향 차이",
@@ -158,32 +223,6 @@
       "curatedAt": "2026-12-24T23:09:53Z"
     },
     {
-      "id": "curated-20261225-yt-aishreganti-agent-design-patterns-en",
-      "title": "프로덕션 AI 에이전트 설계 패턴 8가지 — 자율성과 통제의 균형부터 정하기",
-      "body": "워크플로, 자율 에이전트, 멀티 에이전트로 나눠 프롬프트 체이닝, 라우팅, 병렬화, 평가-개선 루프, ReAct, 계획-실행 같은 패턴의 장단점을 설명합니다. 결정 경로를 미리 그릴 수 있으면 워크플로를, 앞 결과에 따라 다음 행동이 달라지면 자율 에이전트를 씁니다. 멀티 에이전트는 단일 에이전트가 평가(evals)에서 실제로 실패하거나 병렬화가 필요할 때만 권합니다.",
-      "titleEn": "8 design patterns for production AI agents - decide the agency-control trade-off first",
-      "bodyEn": "Covers workflows, autonomous agents and multi-agent systems, with trade-offs for prompt chaining, routing, parallelisation, evaluator-optimizer loops, ReAct and plan-and-execute. Use a workflow when you can map the decisions in advance and an autonomous agent when each result determines the next action. Go multi-agent only when a single agent demonstrably fails your evals or you need parallelism.",
-      "sourceName": "YouTube · Aish Reganti",
-      "sourceUrl": "https://www.youtube.com/watch?v=bGZ5mg6X9cU",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=bGZ5mg6X9cU",
-      "createdAt": "2026-12-24T19:00:31Z",
-      "curatedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "curated-20261225-yt-sologamedev-agentic-coding-11min-en",
-      "title": "코딩 에이전트 600시간 사용 후 정리한 11분 워크플로 — 계획, 위임, 실행 확인, 적대적 리뷰",
-      "body": "한 줄 프롬프트로 프로젝트를 통째로 시키지 말고, 만들 것과 만들지 않을 것, 완료 기준을 먼저 정합니다. 리드 에이전트 하나가 탐색은 저렴한 모델에 맡기고, 테스트 통과에 그치지 않고 앱을 실행해 로그와 연속 스크린샷으로 확인하게 합니다. 별도 리뷰 에이전트에는 원래 요구사항을 주고 최대 3라운드까지 반복시키는 것도 그대로 따라 할 수 있습니다.",
-      "titleEn": "An 11-minute workflow after 600+ hours with coding agents - plan, delegate, run it, review adversarially",
-      "bodyEn": "Do not launch a whole project from a one-line prompt: define what to build, what to leave out and what done means. One lead agent delegates exploration to cheaper models and must launch the app and check logs and screenshot sequences, not just passing tests. Copy the review loop too: a separate agent gets the original requirements, for at most three rounds.",
-      "sourceName": "YouTube · A Sologamedev",
-      "sourceUrl": "https://www.youtube.com/watch?v=fM-HKRK9nJE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=fM-HKRK9nJE",
-      "createdAt": "2026-12-23T02:18:13Z",
-      "curatedAt": "2026-12-24T23:09:53Z"
-    },
-    {
       "id": "curated-20261225-geeknews-mollick-overnight-delegation-ko",
       "title": "이선 몰릭: 자는 동안 AI가 만든 것들 — 판별 가능한 어려운 과제 하나를 통째로 맡겨 보라",
       "body": "Claude Opus 5.6에 짧은 지시만 주자 8만 7천 줄의 코드로 49분짜리 영화가, 약 3시간 30분 만에 게임이 나왔습니다. API 요금 기준 추정 비용은 게임 약 1,900달러, 영화 약 4,000달러입니다. 806개 직업의 업무 5,327개 실험에서 추가 손질 없이 쓸 만하다는 평가는 일반 과제 52%, 최고 난도 11%였고 채점은 AI가 했습니다. 결과의 좋고 나쁨을 내가 판별할 수 있는 어려운 과제를 높은 추론 강도로 맡겨 보라는 조언이 실용적입니다.",
@@ -197,32 +236,6 @@
       "curatedAt": "2026-12-24T23:09:53Z"
     },
     {
-      "id": "curated-20261224-yt-nateherk-boris-cherny-tips-en",
-      "title": "Claude Code 만든 사람의 최신 사용법 — 작업은 Projects에 크게 맡기고, 클라우드에서 돌리고, 검증 수단을 준다 (Nate Herk 해설)",
-      "body": "Boris Cherny가 공개한 12가지 팁을 Nate Herk가 하나씩 읽으며 자기 방식과 비교합니다. 작업의 95%를 Projects에서 하고, 클라우드에서 실행하며, auto 권한 모드를 쓰고, Claude가 결과를 끝까지 테스트할 수단(시뮬레이터·Chrome 확장·verify 스킬)을 줍니다. 죽은 코드 삭제나 퍼징 같은 반복 작업은 routines에 맡기고, 제품·디자인 원칙과 위협 모델은 저장소 문서로 남기라는 대목은 바로 따라 할 수 있습니다.",
-      "titleEn": "The latest workflow from Claude Code's creator - give Projects big tasks, run in the cloud, provide a way to verify (Nate Herk walkthrough)",
-      "bodyEn": "Nate Herk goes through 12 tips shared by Boris Cherny and compares them with their own habits: 95% of work in Projects, sessions in the cloud, auto permission mode, and an end-to-end way for Claude to check its work (simulator, Chrome extension, a verify skill). You can copy two more right away: hand chores like dead-code removal and fuzzing to routines, and keep product and design principles plus threat models as docs in the repo.",
-      "sourceName": "YouTube · Nate Herk",
-      "sourceUrl": "https://www.youtube.com/watch?v=vtI-k9Zt_LI",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=vtI-k9Zt_LI",
-      "createdAt": "2026-12-23T21:29:39Z",
-      "curatedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "curated-20261224-yt-peteryang-claude-code-35-tips-en",
-      "title": "Peter Yang: 아이용 집안일 앱을 만들며 배우는 Claude Code 팁 35가지 — 완료 기준, 검증, 지침 다이어트 (30분)",
-      "body": "프로젝트 지침에 '완료'의 뜻(핵심 흐름 E2E 테스트, 실행 링크, 스크린샷)을 적고, 테스트는 가짜 데이터를 넣은 복사본에서 별도 스레드로 돌리라고 권합니다. 시연에서는 '점수는 음수가 될 수 없다'는 속성 테스트가 실제 버그를 잡았고, 세 번 고쳐도 실패하면 멈추고 사람에게 묻게 합니다. 마지막 팁은 /doctor 프롬프트 점검으로 낡은 지침 덜어내기입니다. Anthropic 후원 영상입니다.",
-      "titleEn": "Peter Yang: 35 Claude Code tips while building a kids chore app - definition of done, verification, leaner instructions (30 min)",
-      "bodyEn": "Write what 'done' means in the project instructions (end-to-end tests of core flows, a link to try, screenshots) and test on a copy with fake data in a separate thread. In the demo a property test ('points never go negative') caught a real bug, and after three failed tries Claude should stop and ask a human. The last tip is to prune stale instructions with a /doctor prompt audit. The video is sponsored by Anthropic.",
-      "sourceName": "YouTube · Peter Yang",
-      "sourceUrl": "https://www.youtube.com/watch?v=qH1I5qr3PD4",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=qH1I5qr3PD4",
-      "createdAt": "2026-12-23T14:00:33Z",
-      "curatedAt": "2026-12-23T23:07:51Z"
-    },
-    {
       "id": "curated-20261224-yt-heoai-claude-code-token-saving-ko",
       "title": "Claude Code 토큰 아끼는 5가지 — 곁가지 질문은 /btw, 자리 비우기 전 /compact, 대화 중 모델 바꾸지 않기",
       "body": "허드 AI가 직접 쓰며 체감한 절약법입니다. 진행 상황 질문은 /btw로 빼고 갈래가 갈리는 작업은 /fork로 나누며, 한 시간 넘게 비우기 전에는 /compact를 먼저 합니다. 모델을 바꾸면 캐시를 다시 쓰므로 effort를 낮추고, 자료 읽기는 싼 서브에이전트에 맡기고, 코드를 짜기 전에 방향부터 맞추라고 합니다. 설명란의 자가 점검 프롬프트를 붙여 넣으면 최근 14일 세션 로그에서 토큰이 새는 곳을 진단해 줍니다.",
@@ -234,32 +247,6 @@
       "mediaUrl": "https://www.youtube.com/watch?v=g6w09POFk9A",
       "createdAt": "2026-12-23T12:22:17Z",
       "curatedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "curated-20261224-yt-gitjandi-codex-hidden-features-ko",
-      "title": "직장인이 모르는 Codex 꿀기능 10가지 — 키 두 개로 창 통째 보여주기, 한 번 시연해 스킬 만들기 (6분)",
-      "body": "공식 문서로 확인한 기능만 골랐습니다. /side로 작업을 끊지 않고 질문하고, 메일이 오는 것 같은 이벤트가 생기면 자동 작업을 시작하며, Mac에서는 Record & Replay로 한 번 보여준 작업을 스킬로 저장합니다. 앱샷(Mac은 양쪽 Command, Windows는 양쪽 Alt)은 맨 앞 창의 화면과 글자를 통째로 넘깁니다. 메모리는 기본이 꺼짐이라 설정에서 켜야 하고, 요금제·OS 조건이 있는 기능도 있습니다.",
-      "titleEn": "10 overlooked Codex features - send a whole window with two keys, record a task once to make a skill (6 min)",
-      "bodyEn": "Only features checked against the official docs: /side to ask questions without interrupting a task, automations triggered by events such as incoming mail, and Record & Replay on Mac to turn a demonstrated task into a skill. Appshot (both Command keys on Mac, both Alt keys on Windows) sends the front window with its text. Memory is off by default, and some features depend on plan and OS.",
-      "sourceName": "YouTube · 깃잔디",
-      "sourceUrl": "https://www.youtube.com/watch?v=93b28ptyzEQ",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=93b28ptyzEQ",
-      "createdAt": "2026-12-23T04:00:05Z",
-      "curatedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "curated-20261223-yt-ailabs-meta-human-on-the-loop-en",
-      "title": "AI LABS: Meta의 에이전트 개발 방식을 Claude Code 6단계로 — 빈틈없는 계획, 복사본에서 실험, 테스트를 통과해야 완료",
-      "body": "AI LABS가 Meta의 'human on the loop' 글을 Claude Code 워크플로로 다시 만들었습니다. 추측할 것이 없을 때까지 질문받아 계획 문서 만들기, 클릭되는 시안 3개 중 하나를 골라 별도 복사본과 테스트 DB에서 만들기, 브라우저·로그를 열어 주기, 테스트만 쓰는 에이전트를 두고 실패하면 최대 3번 고치게 하기, 앱을 처음 보는 에이전트가 사용자처럼 써 보기, 고친 점을 이유와 함께 규칙으로 저장하기의 6단계입니다. 모든 테스트가 통과한 뒤에도 막히는 지점 8곳을 더 찾았다고 하며, 영상에 후원과 유료 커뮤니티 홍보가 있습니다.",
-      "titleEn": "AI LABS: Meta's agent workflow rebuilt as six Claude Code steps - gapless plan, safe copy, done only when tests pass",
-      "bodyEn": "AI LABS rebuilds Meta's 'human on the loop' article as a Claude Code workflow: get questioned until nothing is left to guess, pick one of three clickable designs and build it in a separate copy with a test database, give the agent a browser and logs, have a test-only agent and allow up to three fix attempts, let agents new to the app use it like real users, and save each correction as a rule with its reason. They say the user-style pass found eight sticking points even after every test passed; the video has a sponsor and promotes a paid community.",
-      "sourceName": "YouTube · AI LABS",
-      "sourceUrl": "https://www.youtube.com/watch?v=ljZqAFnEtDM",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=ljZqAFnEtDM",
-      "createdAt": "2026-12-22T15:54:20Z",
-      "curatedAt": "2026-12-22T23:11:49Z"
     }
   ]
 }
