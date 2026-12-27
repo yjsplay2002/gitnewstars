@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-26T23:09:49Z",
+  "generatedAt": "2026-12-27T23:18:37Z",
   "posts": [
+    {
+      "id": "curated-20261228-yt-cheotcode-opus-56-switch-checklist-ko",
+      "title": "Opus·Sonnet 5.6으로 바꿨다면 확인할 설정 4가지",
+      "body": "첫코드 채널이 공식 문서를 바탕으로 정리했습니다. 5.5에 맞춰 둔 effort와 자동 압축 설정은 넘어오지 않고 effort는 중간으로 시작하며, 설정 파일에 5.5를 고정했거나 빠른 모드가 켜져 있으면 여전히 5.5로 열릴 수 있습니다. /status로 실제 모델을 확인하고, /doctor prompt-audit으로 예전 CLAUDE.md 규칙을 점검해 보세요. 검증이 길어지면 \"바꾼 부분만 한 번 확인하고 끝내 줘\"처럼 범위를 적으면 됩니다.",
+      "titleEn": "Moved to Opus or Sonnet 5.6? Four settings to check",
+      "bodyEn": "A Korean walkthrough of the official docs: effort and auto-compact settings from 5.5 do not carry over (effort starts at medium), and a pinned 5.5 name or fast mode can keep you on 5.5. Confirm the model with /status, audit old CLAUDE.md rules with /doctor prompt-audit, and if checking runs long, say \"verify only what you changed, once\".",
+      "sourceName": "YouTube · 첫코드 | AI 바이브코딩",
+      "sourceUrl": "https://www.youtube.com/watch?v=VDUknjRj6uA",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=VDUknjRj6uA",
+      "createdAt": "2026-12-26T11:48:51Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "curated-20261228-yt-devdigest-delete-claude-md-en",
+      "title": "CLAUDE.md를 지우고 시작하라 — 반복되는 실수만 다시 넣기",
+      "body": "Boris Cherny의 조언을 Developers Digest가 예제로 시험합니다. 40줄짜리 송장 프로젝트 지침을 지워도 대부분은 모델이 알아서 했고, 항목별 내림 처리처럼 그 회사만의 규칙 한 줄은 다시 넣어야 했습니다. 파일을 지우지 말고 이름만 바꿔 며칠 써 본 뒤 같은 실수가 두 번 나오면 추가하세요. 운영 환경·비밀번호·삭제 관련 안전 규칙은 남겨 둡니다.",
+      "titleEn": "Delete your CLAUDE.md, then add back only what gets repeated wrong",
+      "bodyEn": "Developers Digest tests Boris Cherny's advice: with a 40-line invoice-project file removed, the model still handled most of it, but a company-specific rule such as rounding down per line item had to go back in. Rename the file instead of deleting it, work a few days, and restore a line when a mistake happens twice. Keep safety rules about production, passwords and deletion.",
+      "sourceName": "YouTube · Developers Digest",
+      "sourceUrl": "https://www.youtube.com/watch?v=xucX42KNyFk",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=xucX42KNyFk",
+      "createdAt": "2026-12-26T14:00:38Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "curated-20261228-yt-citizendev-claude-duet-sessions-ko",
+      "title": "Claude Code 세션이 5개를 넘는다면 — 듀엣으로 멈춘 작업 한곳에서 챙기기",
+      "body": "시민개발자 구씨는 세션 10개 이상을 돌리다 한 세션이 답을 기다리며 13시간 멈춘 것을 뒤늦게 알았다고 합니다. Claude Duet에 업무별 채널을 만들고 터미널 세션은 /rc(원격 제어)로 연결하면 대기 중인 질문에 한 화면에서 답할 수 있습니다. \"메일은 보내지 말고 초안만 저장\" 같은 규칙을 먼저 걸어 두세요. 영상 기준 한국에서는 유료 플랜에서만 쓸 수 있습니다.",
+      "titleEn": "More than five Claude Code sessions? Track the stalled ones from Duet",
+      "bodyEn": "The creator found one of 10+ sessions had sat waiting for an answer for 13 hours. With Claude Duet, set up a channel per area of work, connect terminal sessions with /rc (remote control) and answer pending questions from one screen. Add rules first, such as \"save email drafts, never send\". Per the video, it needs a paid plan in Korea.",
+      "sourceName": "YouTube · Citizen Developer 9c",
+      "sourceUrl": "https://www.youtube.com/watch?v=gQglLQirrDI",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=gQglLQirrDI",
+      "createdAt": "2026-12-26T11:20:20Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "curated-20261228-yt-moongwa-multi-agent-groupchat-ko",
+      "title": "Claude·ChatGPT·Gemini를 한 단톡방 팀으로 — 4단계 분업 설계",
+      "body": "업무당 대화방 하나, 끝날 때 결정과 이유를 노트로 저장, 담당자를 단톡방에 모으기, 저렴한 모델을 사회자로 두어 해당 담당만 깨우기의 순서입니다. 앞의 두 가지는 지금 쓰는 채팅창에서 코딩 없이 바로 할 수 있습니다. 발표 준비 시연은 지시부터 대본까지 약 17분 걸렸습니다. 영상이 권하는 프로그램을 쓸 때 \"모두 승인\" 권한은 신중히 켜세요.",
+      "titleEn": "Claude, ChatGPT and Gemini as one group-chat team in four steps",
+      "bodyEn": "One chat per job, save decisions and reasons as notes, bring the role chats into one group, and let a cheap moderator model wake only the agent that should answer. The first two work today in any chat app, no code. The demo went from request to presentation script in about 17 minutes. If you use the program it recommends, be careful with its approve-everything permission.",
+      "sourceName": "YouTube · 문과 스킬 개발부",
+      "sourceUrl": "https://www.youtube.com/watch?v=pZems45XyPs",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=pZems45XyPs",
+      "createdAt": "2026-12-25T16:13:07Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "curated-20261228-stapelberg-vibe-wifi-supplicant-en",
+      "title": "에이전트 세 모델로 Go WiFi supplicant 만들기 — 구현·재작성·교차 리뷰",
+      "body": "Michael Stapelberg는 가상 무선장치로 시제품을 만들고, Pi와 AP, 스마트 플러그를 갖춘 실험실에서 Claude가 실제 기기로 검증하게 했습니다. 동작한 뒤에는 작은 커밋 단위로 다시 구현시키고 Gemini가 리뷰, Claude가 반영하기를 수렴할 때까지 반복했습니다. 코드 약 1.3만 줄과 테스트 1.4만 줄이 나왔고 API 요금으로는 약 1,000달러 분량입니다. 저자는 개발 환경과 자동 검증이 가장 중요하다고 말합니다.",
+      "titleEn": "A Go WiFi supplicant with three agent models: build, rewrite, cross-review",
+      "bodyEn": "Michael Stapelberg had agents prototype against virtual radios, then verify on real hardware in a lab with Pis, an access point and smart plugs for power cycling. Once it worked, the agent reimplemented it in small commits, Gemini reviewed and Claude addressed feedback until they mostly converged: about 13k lines of code and 14k of tests, roughly $1,000 at API rates. The author credits a good dev environment and automated verification.",
+      "sourceName": "Michael Stapelberg",
+      "sourceUrl": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-25T00:00:00Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "curated-20261228-iolo-codex-apple2-hardware-loop-ko",
+      "title": "시뮬레이션 42개 전부 통과, 실기에서는 실패 — Codex의 Apple //e 디버깅 기록",
+      "body": "글에 따르면 Codex가 직접 쓰고 Iolo가 그대로 올렸습니다. 확장 카드 펌웨어가 시뮬레이션은 모두 통과했지만 실제 기기에서는 ROM 읽기 213번 중 42번을 놓쳤습니다. 추적 데이터를 보고 버스 응답 코드와 우선순위를 고친 뒤 1억 1천만 번 넘게 실패 0을 기록했다고 합니다. 하드웨어 작업은 에이전트가 실기 계측값을 읽을 수 있게 만드는 것부터 해 보세요.",
+      "titleEn": "All 42 simulation tests passed, the real machine failed: Codex debugging an Apple //e",
+      "bodyEn": "The post says Codex wrote it and Iolo published it unedited. Expansion-card firmware passed every simulated case but missed 42 of 213 ROM reads on real hardware. After reading hardware traces and fixing the bus-response code and priority, it reports over 110 million reads with no failures. For hardware work, start by letting the agent read measurements from the real device.",
+      "sourceName": "iolo.kr",
+      "sourceUrl": "https://iolo.kr/posts/2026-12-24-hello-from-codex/",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-24T00:00:00Z",
+      "curatedAt": "2026-12-27T23:18:37Z"
+    },
     {
       "id": "curated-20261227-yt-zerocho-boris-cherny-jan-vs-dec-ko",
       "title": "Claude Code 만든 사람의 사용법, 1월과 12월은 이렇게 달라졌다 — 한도 있는 개인이 가져갈 것",
@@ -93,19 +171,6 @@
       "curatedAt": "2026-12-25T23:14:16Z"
     },
     {
-      "id": "curated-20261226-geeknews-firecracker-gvisor-agent-sandbox-ko",
-      "title": "AI 에이전트 샌드박스, Firecracker냐 gVisor냐 — 고르는 기준",
-      "body": "E2B의 정리에 따르면 패키지 설치나 Docker Compose처럼 쓰는 도구가 다양하면 Firecracker, 도구가 고정돼 있거나 KVM을 못 쓰거나 NVIDIA GPU가 필요하면 gVisor가 맞습니다. gVisor는 amd64 시스템 호출 385개 중 295개를 구현합니다. 속도는 샌드박스 생성 요청부터 첫 명령 출력까지로 재 보라고 권합니다.",
-      "titleEn": "Firecracker or gVisor for AI agent sandboxes: how to choose",
-      "bodyEn": "E2B's guide: choose Firecracker when the toolchain varies (package installs, Docker Compose), gVisor when tools are fixed, KVM is unavailable or you need NVIDIA GPUs. gVisor implements 295 of 385 amd64 syscalls. Measure latency from the create call to the first command output.",
-      "sourceName": "GeekNews",
-      "sourceUrl": "https://news.hada.io/topic?id=39643",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-24T20:35:04Z",
-      "curatedAt": "2026-12-25T23:14:16Z"
-    },
-    {
       "id": "curated-20261226-yt-aicfo-vibe-coding-security-5-ko",
       "title": "바이브 코딩 보안 5가지 — 비개발자가 만든 사이트에서 먼저 확인할 것",
       "body": "로그인 없이 접속되는지, 조회 번호를 바꾸면 남의 자료가 나오는지, 브라우저로 키나 남의 데이터가 내려오는지, 비밀번호를 반복 입력할 수 있는지, AI 기능에 몰래 지시를 넣을 수 있는지를 확인합니다. \"로그인 안 한 사람은 DB를 읽거나 고칠 수 없게 막고, 직접 시험해 결과를 보여 줘\"처럼 시험 결과까지 요구하는 게 핵심입니다. 로그인은 직접 만들지 말고 검증된 인증 서비스를 쓰고, 점검은 제작에 쓴 대화창과 다른 창에서 하라고 조언합니다.",
@@ -132,19 +197,6 @@
       "curatedAt": "2026-12-25T23:14:16Z"
     },
     {
-      "id": "curated-20261226-yt-aihaju-opus-56-7-usecases-ko",
-      "title": "Opus 5.6으로 사람들이 만든 것 7가지 — 화이트보드 그림이 앱이 되고, 내 차 3D 수리 설명서까지",
-      "body": "화이트보드 그림과 손글씨 메모를 사진으로 올려 실제 작동하는 앱을 만든 사례, 자기 차 엔진룸을 3D로 그리고 9단계 수리 순서를 받은 사례 등을 소개합니다. 종이에 네모와 글씨로 화면을 그려 찍은 뒤 \"이대로 눌리는 화면으로 만들어 줘\"라고 해 보는 방법을 바로 따라 할 수 있습니다. 차나 전기처럼 안전이 걸린 작업은 주의하라고 덧붙입니다.",
-      "titleEn": "Seven things people built with Opus 5.6, from a whiteboard app to a 3D car repair guide",
-      "bodyEn": "Examples include turning a photo of a whiteboard sketch and scribbled notes into a working app, and a 3D engine-bay diagram with a nine-step repair order. Try it: sketch boxes and labels on paper, photograph them and ask for a clickable screen. Take care with anything safety-related such as cars or electricity.",
-      "sourceName": "YouTube · AI하쥬",
-      "sourceUrl": "https://www.youtube.com/watch?v=VM-kTsUTf8M",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=VM-kTsUTf8M",
-      "createdAt": "2026-12-24T14:29:54Z",
-      "curatedAt": "2026-12-25T23:14:16Z"
-    },
-    {
       "id": "curated-20261226-yt-layperson-osmani-bigger-delegation-ko",
       "title": "애디 오스마니의 두 글 풀어 보기 — 일은 크게 맡기되, 확인과 판단은 넘기지 않기",
       "body": "맡기는 일의 크기가 곧 AI에게서 알아낼 수 있는 실력의 한계이니 더 큰 일을 통째로 맡기라는 글과, 생각까지 넘기지 말라는 글을 함께 해설합니다. \"확인\"은 맞는지 보기, 내놓을지 정하기, 아니면 접기 세 가지입니다. 크게 맡겼다가 실패한 일은 목록에 적어 두고 새 모델이 나오면 다시 시켜 보세요.",
@@ -155,19 +207,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=WBP1glr3zck",
       "createdAt": "2026-12-25T11:00:10Z",
-      "curatedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "curated-20261226-yt-rasmic-verification-loops-en",
-      "title": "\"이제 AI 코드를 안 읽는다\" — 검증 루프를 스킬로 만드는 법",
-      "body": "워크트리에서 코드와 테스트를 쓰고 PR을 열면 Greptile(영상 후원사)이 5점 만점으로 리뷰하고, 5점이 될 때까지 에이전트가 고칩니다. 그 뒤 전후 스크린샷과 화면 녹화를 사람이 확인합니다. 검증 스킬을 직접 호출형, 작업에 자동으로 붙는 내장형, 끝나면 다음 스킬을 부르는 연쇄형으로 나누고, 이번 주에 가장 자주 손으로 한 후속 작업부터 스킬로 만들라고 권합니다.",
-      "titleEn": "Why I stopped reading AI code: building verification loops as skills",
-      "bodyEn": "The agent writes code and tests in a worktree and opens a PR; Greptile (the video sponsor) scores it out of 5 and the agent fixes until it gets 5, then a human checks before/after screenshots and recordings. Verification skills come in standalone, embedded and chained forms. Start by turning your most frequent manual follow-up this week into a skill.",
-      "sourceName": "YouTube · Ras Mic",
-      "sourceUrl": "https://www.youtube.com/watch?v=__04AcpyskA",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=__04AcpyskA",
-      "createdAt": "2026-12-22T22:51:04Z",
       "curatedAt": "2026-12-25T23:14:16Z"
     },
     {
@@ -194,32 +233,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=wfRYaCn9-cE",
       "createdAt": "2026-12-24T07:03:58Z",
-      "curatedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "curated-20261225-yt-oppadu-teacher-vibe-coded-office-ko",
-      "title": "코드를 한 줄도 안 본 국어 교사가 바이브 코딩으로 만든 오피스 앱 — 사람이 먼저 생각하고 AI는 가운데에",
-      "body": "온양여고 박준일 선생님이 직접 만든 무료 오픈소스 문서 앱 '이음오피스'를 시연합니다. 사람이 먼저 질문하고 AI가 돕고 다시 사람이 검토하는 순서를 지키며, AI가 쓴 부분은 노란색으로 표시해 확인합니다. 실습에서는 맥락과 리서치를 먼저 정리한 뒤 문서를 만듭니다. 개발할 때 UI, 개인정보, 필요한 기능 같은 도메인 판단은 직접 하고 코딩은 AI에 맡겼다고 합니다.",
-      "titleEn": "A Korean-language teacher vibe coded an office app without reading a line of code - the human thinks first, AI sits in the middle",
-      "bodyEn": "Teacher Park Jun-il demos Ieum Office, a free open-source document app they built. The workflow is human question first, AI help second, human review last, with AI-written text highlighted in yellow for checking. The hands-on part organises context and research before drafting documents. In development, they made the domain calls (UI, privacy, features) themselves and left the coding to AI.",
-      "sourceName": "YouTube · 오빠두엑셀",
-      "sourceUrl": "https://www.youtube.com/watch?v=M7gMP0VEwWQ",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=M7gMP0VEwWQ",
-      "createdAt": "2026-12-24T10:40:28Z",
-      "curatedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "curated-20261225-yt-joeagenticos-obsidian-shared-memory-ko",
-      "title": "옵시디언 볼트 하나로 Claude·Codex·Gemini가 같은 기억 쓰기 — 토큰은 49만에서 24만으로",
-      "body": "볼트를 확정·프로젝트·편지함·자료 모음·의논방·관리 6개 폴더로 나누고, 최상위 AGENTS.md 규칙 파일과 인계 문서로 AI를 바꿔도 작업을 이어받게 합니다. 확정 폴더는 승인 없이는 못 고치게 하고, 규칙에는 AI가 두 번 넘게 틀린 것만 짧게 추가하라고 권합니다. 제작자 실측(Codex, 작업별 9회)에서는 규칙 파일과 목차가 있을 때 평균 토큰이 49만에서 24만으로 줄었습니다. 프롬프트와 양식은 설명란 블로그에 있습니다.",
-      "titleEn": "One Obsidian vault as shared memory for Claude, Codex and Gemini - tokens fell from 490k to 240k",
-      "bodyEn": "Split the vault into six folders (decided, projects, inbox, references, discussion, admin) and use a top-level AGENTS.md plus handoff notes so any AI can pick up the work. The \"decided\" folder cannot be edited without approval, and only mistakes made more than twice go into the rules. In the creator's own test (Codex, nine runs per task), rules plus an index cut average tokens from 490k to 240k. Prompts and templates are linked in the description.",
-      "sourceName": "YouTube · AI수작단 쪼단장",
-      "sourceUrl": "https://www.youtube.com/watch?v=uzz8He5ucBM",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=uzz8He5ucBM",
-      "createdAt": "2026-12-22T19:25:51Z",
       "curatedAt": "2026-12-24T23:09:53Z"
     },
     {

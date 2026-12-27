@@ -1,17 +1,77 @@
 {
-  "generatedAt": "2026-12-26T23:09:49Z",
+  "generatedAt": "2026-12-27T23:18:37Z",
   "videos": [
     {
-      "id": "vid-sdqj-zerocho-boris-cherny-tips-ko",
-      "youtubeId": "SdQjBj0p7VY",
+      "id": "vid-vduk-cheotcode-opus56-switch-ko",
+      "youtubeId": "VDUknjRj6uA",
       "category": "tip",
-      "title": "Boris Cherny의 최신 Claude Code 사용법 비교",
-      "titleEn": "Latest Claude Code usage, December 2026 (feat. Boris Cherny)",
-      "descKo": "1월과 12월 사용법의 차이와 한도 있는 개인이 가져갈 것 (강의 홍보 포함).",
-      "descEn": "What changed from January to December and what suits a limited plan (Korean, includes a course promo).",
-      "channel": "ZeroCho TV",
-      "publishedAt": "2026-12-26T10:53:52Z",
-      "addedAt": "2026-12-26T23:09:49Z"
+      "title": "Opus·Sonnet 5.6 전환 시 바꿀 설정",
+      "titleEn": "Claude Opus and Sonnet 5.6: real differences and settings to change",
+      "descKo": "effort 초기화, 모델 고정, /doctor 점검까지.",
+      "descEn": "Effort reset, pinned models and /doctor checks (Korean).",
+      "channel": "첫코드 | AI 바이브코딩",
+      "publishedAt": "2026-12-26T11:48:51Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-xucx-devdigest-delete-claude-md",
+      "youtubeId": "xucX42KNyFk",
+      "category": "tip",
+      "title": "CLAUDE.md 지우고 다시 쌓기",
+      "titleEn": "Claude Code's Creator: Delete Your CLAUDE.md",
+      "descKo": "지침 파일을 비우고 반복 실수만 다시 넣는 법 (영어).",
+      "descEn": "Strip the instruction file and add back only repeated mistakes.",
+      "channel": "Developers Digest",
+      "publishedAt": "2026-12-26T14:00:38Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-gqgl-citizendev-claude-duet-ko",
+      "youtubeId": "gQglLQirrDI",
+      "category": "usecase",
+      "title": "Claude 듀엣으로 여러 세션 관리",
+      "titleEn": "Managing five or more Claude sessions with Claude Duet",
+      "descKo": "메일·캘린더 확인, 세션 지시, 규칙 설정 시연.",
+      "descEn": "Mail and calendar checks, session hand-offs and rules (Korean).",
+      "channel": "Citizen Developer 9c",
+      "publishedAt": "2026-12-26T11:20:20Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-pzem-moongwa-agent-groupchat-ko",
+      "youtubeId": "pZems45XyPs",
+      "category": "usecase",
+      "title": "AI 단톡방 에이전트 팀 만들기",
+      "titleEn": "Putting Claude, ChatGPT and Gemini in one group chat",
+      "descKo": "역할 분담, 노트, 사회자 모델로 만드는 분업 팀.",
+      "descEn": "Roles, shared notes and a moderator model (Korean).",
+      "channel": "문과 스킬 개발부",
+      "publishedAt": "2026-12-25T16:13:07Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-v5uq-bytebytego-harness-engineering",
+      "youtubeId": "v5Uqw_HnVL4",
+      "category": "lecture",
+      "title": "하네스 엔지니어링이란",
+      "titleEn": "What Is Harness Engineering?",
+      "descKo": "루프·컨텍스트·도구·메모리·권한·검증 6요소 (영어, 후원 포함).",
+      "descEn": "Loop, context, tools, memory, permissions and verification (sponsored).",
+      "channel": "ByteByteGo",
+      "publishedAt": "2026-12-22T16:30:30Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-7rye-aiunboxing-gemini4-antigravity-ko",
+      "youtubeId": "7ryeO4zv_hw",
+      "category": "tip",
+      "title": "제미나이 4 · 안티그래비티 무료 세팅과 스킬",
+      "titleEn": "Gemini 4 in Antigravity: free setup and essential skills",
+      "descKo": "로컬 폴더 연결, 내장 명령어 3종, SKILL.md, 보안 점검.",
+      "descEn": "Local folders, three built-in commands, SKILL.md and security settings (Korean).",
+      "channel": "AI 언박싱",
+      "publishedAt": "2026-12-24T09:00:32Z",
+      "addedAt": "2026-12-27T23:18:37Z"
     },
     {
       "id": "vid-r7dl-oppadu-what-to-delegate-ko",
@@ -62,18 +122,6 @@
       "addedAt": "2026-12-25T23:14:16Z"
     },
     {
-      "id": "vid-vmkt-aihaju-opus56-usecases-ko",
-      "youtubeId": "VM-kTsUTf8M",
-      "category": "usecase",
-      "title": "Opus 5.6 활용 사례 7가지",
-      "titleEn": "Seven Claude Opus 5.6 use cases",
-      "descKo": "화이트보드 앱, 3D 수리 설명서, 게임 등 실제 결과물.",
-      "descEn": "Whiteboard-to-app, 3D repair guide, games and more (Korean).",
-      "channel": "AI하쥬",
-      "publishedAt": "2026-12-24T14:29:54Z",
-      "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
       "id": "vid-04ac-rasmic-verification-loops",
       "youtubeId": "__04AcpyskA",
       "category": "tip",
@@ -110,42 +158,6 @@
       "addedAt": "2026-12-24T23:09:53Z"
     },
     {
-      "id": "vid-m7gm-oppadu-teacher-office-ko",
-      "youtubeId": "M7gMP0VEwWQ",
-      "category": "usecase",
-      "title": "국어 교사가 바이브 코딩으로 만든 이음오피스",
-      "titleEn": "\"I Never Read a Line of Code\": Ieum Office, Vibe Coded by a Korean-Language Teacher",
-      "descKo": "코드를 안 보고 만든 오픈소스 문서 앱 시연과 작업 원칙.",
-      "descEn": "A teacher demos an open-source office app built without reading code (Korean).",
-      "channel": "오빠두엑셀",
-      "publishedAt": "2026-12-24T10:40:28Z",
-      "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "vid-uzz8-joe-obsidian-second-brain-ko",
-      "youtubeId": "uzz8He5ucBM",
-      "category": "tip",
-      "title": "옵시디언으로 AI끼리 기억 공유하기",
-      "titleEn": "Obsidian + Claude Code AI Second Brain: Keep Your Memory When You Switch to Codex",
-      "descKo": "6개 폴더, AGENTS.md, 인계 문서로 AI를 바꿔도 작업 이어가기.",
-      "descEn": "Six folders, AGENTS.md and handoff notes so any AI resumes the work (Korean).",
-      "channel": "AI수작단 쪼단장",
-      "publishedAt": "2026-12-22T19:25:51Z",
-      "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
-      "id": "vid-fmhk-sologamedev-agentic-coding",
-      "youtubeId": "fM-HKRK9nJE",
-      "category": "tip",
-      "title": "11분에 정리한 에이전트 코딩 워크플로",
-      "titleEn": "Agentic Coding, but I Respect Your Time",
-      "descKo": "계획, 컨텍스트 관리, 위임, 실행 검증, 적대적 리뷰 (영어).",
-      "descEn": "Planning, context, delegation, runtime verification and adversarial review.",
-      "channel": "A Sologamedev",
-      "publishedAt": "2026-12-23T02:18:13Z",
-      "addedAt": "2026-12-24T23:09:53Z"
-    },
-    {
       "id": "vid-qh1i-peteryang-claude-code-35-tips",
       "youtubeId": "qH1I5qr3PD4",
       "category": "lecture",
@@ -167,18 +179,6 @@
       "descEn": "/btw and /fork, cache and /compact, subagent delegation and a self-audit prompt (13 minutes, Korean).",
       "channel": "허드 AI",
       "publishedAt": "2026-12-23T12:22:17Z",
-      "addedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "vid-93b2-gitjandi-codex-hidden-features-ko",
-      "youtubeId": "93b28ptyzEQ",
-      "category": "tip",
-      "title": "직장인이 모르는 코덱스 꿀기능 TOP 10",
-      "titleEn": "Top 10 Codex Features Office Workers Miss",
-      "descKo": "앱샷, Record & Replay, 이벤트 자동 작업 등 공식 문서 기준 기능 정리 (6분, 한국어).",
-      "descEn": "Appshot, Record & Replay, event-triggered automations and more, checked against the docs (6 minutes, Korean).",
-      "channel": "깃잔디",
-      "publishedAt": "2026-12-23T04:00:05Z",
       "addedAt": "2026-12-23T23:07:51Z"
     }
   ]
