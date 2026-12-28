@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-27T23:18:37Z",
+  "generatedAt": "2026-12-28T23:09:30Z",
   "videos": [
+    {
+      "id": "vid-ni4l-devbro-agentic-workflows-ko",
+      "youtubeId": "nI4lWqif6fg",
+      "category": "usecase",
+      "title": "에이전틱 워크플로우 9가지",
+      "titleEn": "Nine agentic workflows a developer actually uses",
+      "descKo": "메모리, 코디네이터, intent.md, 리뷰 레이어, AI 비서.",
+      "descEn": "Memory, coordinator, intent.md, review layers and assistants (Korean).",
+      "channel": "개발동생",
+      "publishedAt": "2026-12-28T14:21:53Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
+    {
+      "id": "vid-5ulv-benai-claude-always-on",
+      "youtubeId": "5ulv7Ca1y5M",
+      "category": "usecase",
+      "title": "Claude를 24시간 일하게 하는 4가지",
+      "titleEn": "Anthropic Just Revealed How to Make Claude Work 24/7",
+      "descKo": "듀엣, 예약 작업, 웹훅 트리거, 프로젝트 설정 (영어, 홍보 포함).",
+      "descEn": "Duet, scheduled tasks, webhook triggers and Projects (includes promotion).",
+      "channel": "Ben AI",
+      "publishedAt": "2026-12-28T12:08:13Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
+    {
+      "id": "vid-u7hs-taeo-ai-employee-ko",
+      "youtubeId": "u7hSbYyUbTg",
+      "category": "usecase",
+      "title": "병목 하나를 맡는 AI 직원 세팅",
+      "titleEn": "Setting up an AI employee for one bottleneck",
+      "descKo": "역할, 예시, 피드백 고리로 반복 업무 맡기기.",
+      "descEn": "Role, examples and a feedback loop (Korean).",
+      "channel": "태오의 실행 비즈니스 | AI 에이전트",
+      "publishedAt": "2026-12-27T05:30:30Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
+    {
+      "id": "vid-bb97-googlecloud-antigravity-multi-agent",
+      "youtubeId": "BB97hQ1RvMQ",
+      "category": "tip",
+      "title": "Antigravity 멀티 에이전트 모드 고르기",
+      "titleEn": "Subagents, Boost, Workflows, Swarm, or Teamwork? Antigravity multi-agent guide",
+      "descKo": "세 가지 질문으로 고르는 다섯 가지 모드 (4분, 영어).",
+      "descEn": "Five modes chosen with three questions (4 minutes).",
+      "channel": "Google Cloud Tech",
+      "publishedAt": "2026-12-26T17:00:12Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
+    {
+      "id": "vid-93b2-gitjandi-codex-hidden-10-ko",
+      "youtubeId": "93b28ptyzEQ",
+      "category": "tip",
+      "title": "직장인을 위한 코덱스 숨은 기능 10가지",
+      "titleEn": "Ten lesser-known Codex features for office work",
+      "descKo": "/side, 앱샷, 메모리, 이벤트 자동화, 녹화해서 스킬 만들기.",
+      "descEn": "/side, appshots, memory, event automations and record-to-skill (Korean).",
+      "channel": "깃잔디",
+      "publishedAt": "2026-12-23T04:00:05Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
     {
       "id": "vid-vduk-cheotcode-opus56-switch-ko",
       "youtubeId": "VDUknjRj6uA",
@@ -50,18 +110,6 @@
       "addedAt": "2026-12-27T23:18:37Z"
     },
     {
-      "id": "vid-v5uq-bytebytego-harness-engineering",
-      "youtubeId": "v5Uqw_HnVL4",
-      "category": "lecture",
-      "title": "하네스 엔지니어링이란",
-      "titleEn": "What Is Harness Engineering?",
-      "descKo": "루프·컨텍스트·도구·메모리·권한·검증 6요소 (영어, 후원 포함).",
-      "descEn": "Loop, context, tools, memory, permissions and verification (sponsored).",
-      "channel": "ByteByteGo",
-      "publishedAt": "2026-12-22T16:30:30Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
       "id": "vid-7rye-aiunboxing-gemini4-antigravity-ko",
       "youtubeId": "7ryeO4zv_hw",
       "category": "tip",
@@ -72,18 +120,6 @@
       "channel": "AI 언박싱",
       "publishedAt": "2026-12-24T09:00:32Z",
       "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-r7dl-oppadu-what-to-delegate-ko",
-      "youtubeId": "r7DlepCqXs0",
-      "category": "usecase",
-      "title": "AI에게 '맡길 일'부터 찾는 업무 활용법",
-      "titleEn": "Find what to delegate before automating with AI",
-      "descKo": "PC 사용 기록과 메일을 분석해 자동화할 반복 업무 찾기.",
-      "descEn": "Analyse PC activity and email to find repetitive work to automate (Korean).",
-      "channel": "오빠두엑셀",
-      "publishedAt": "2026-12-22T10:00:17Z",
-      "addedAt": "2026-12-26T23:09:49Z"
     },
     {
       "id": "vid-2jah-arjancodes-agent-patterns",
@@ -122,40 +158,16 @@
       "addedAt": "2026-12-25T23:14:16Z"
     },
     {
-      "id": "vid-04ac-rasmic-verification-loops",
-      "youtubeId": "__04AcpyskA",
-      "category": "tip",
-      "title": "검증 루프로 AI 코드 맡기기",
-      "titleEn": "I stopped reading AI code...",
-      "descKo": "PR 리뷰 점수를 통과할 때까지 반복하는 검증 스킬 구성.",
-      "descEn": "Standalone, embedded and chained verification skills.",
-      "channel": "Ras Mic",
-      "publishedAt": "2026-12-22T22:51:04Z",
-      "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "vid-uwyk-gregisenberg-agent-masterclass",
-      "youtubeId": "UWYktifEeEc",
+      "id": "vid-v5uq-bytebytego-harness-engineering",
+      "youtubeId": "v5Uqw_HnVL4",
       "category": "lecture",
-      "title": "2027년 AI 에이전트 마스터클래스",
-      "titleEn": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
-      "descKo": "지시·메모리·스킬·평가·안전까지 (영어).",
-      "descEn": "Briefs, memory, skills, evals and safety.",
-      "channel": "Greg Isenberg",
-      "publishedAt": "2026-12-23T21:00:07Z",
-      "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "vid-wfry-makerevan-malicious-skills-ko",
-      "youtubeId": "wfRYaCn9-cE",
-      "category": "tip",
-      "title": "악성 스킬 감염 여부 확인하는 법",
-      "titleEn": "Using Claude Code Skills? Check Your Folders Today",
-      "descKo": "약 1만 개 악성 스킬 사건의 구조와 내 컴퓨터 점검 3단계.",
-      "descEn": "How the malicious-skill campaign worked and how to check your machine (Korean).",
-      "channel": "메이커 에반 | Maker Evan",
-      "publishedAt": "2026-12-24T07:03:58Z",
-      "addedAt": "2026-12-24T23:09:53Z"
+      "title": "하네스 엔지니어링이란",
+      "titleEn": "What Is Harness Engineering?",
+      "descKo": "루프·컨텍스트·도구·메모리·권한·검증 6요소 (영어, 후원 포함).",
+      "descEn": "Loop, context, tools, memory, permissions and verification (sponsored).",
+      "channel": "ByteByteGo",
+      "publishedAt": "2026-12-22T16:30:30Z",
+      "addedAt": "2026-12-27T23:18:37Z"
     },
     {
       "id": "vid-qh1i-peteryang-claude-code-35-tips",
@@ -167,18 +179,6 @@
       "descEn": "Builds a kids app through setup, design, iteration, verification and automation (30 minutes; sponsored by Anthropic).",
       "channel": "Peter Yang",
       "publishedAt": "2026-12-23T14:00:33Z",
-      "addedAt": "2026-12-23T23:07:51Z"
-    },
-    {
-      "id": "vid-g6w0-heoai-claude-code-token-saving-ko",
-      "youtubeId": "g6w09POFk9A",
-      "category": "tip",
-      "title": "클로드 코드 토큰 아끼는 방법 5가지",
-      "titleEn": "5 Ways to Save Claude Code Tokens",
-      "descKo": "/btw·/fork, 캐시와 /compact, 서브에이전트 위임, 자가 점검 프롬프트 (13분, 한국어).",
-      "descEn": "/btw and /fork, cache and /compact, subagent delegation and a self-audit prompt (13 minutes, Korean).",
-      "channel": "허드 AI",
-      "publishedAt": "2026-12-23T12:22:17Z",
       "addedAt": "2026-12-23T23:07:51Z"
     }
   ]
