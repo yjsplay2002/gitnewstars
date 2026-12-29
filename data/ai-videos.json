@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-12-28T23:09:30Z",
+  "generatedAt": "2026-12-29T23:09:29Z",
   "videos": [
+    {
+      "id": "vid-92vp-marinawyss-local-agent",
+      "youtubeId": "92vpwLJ1nts",
+      "category": "usecase",
+      "title": "무료 로컬 모델로 에이전트 돌려 보기",
+      "titleEn": "I Ran My AI Agent on a Free Local Model (Honest Results)",
+      "descKo": "Claude와 비교, 라우터 구성, 비용 (영어).",
+      "descEn": "Compared with Claude, with a router setup and costs.",
+      "channel": "Marina Wyss - AI & Machine Learning",
+      "publishedAt": "2026-12-29T15:00:31Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
+    {
+      "id": "vid-6hnf-codeoldman-skill-code-ko",
+      "youtubeId": "6hnfj-wT5j8",
+      "category": "tip",
+      "title": "스킬에 코드 넣어 토큰 줄이기",
+      "titleEn": "Cutting AI automation token costs by 90%",
+      "descKo": "코드와 AI의 역할 나누기, 메일 300통 실험.",
+      "descEn": "Split work between code and model, with a 300-email test (Korean).",
+      "channel": "코드깎는노인",
+      "publishedAt": "2026-12-29T11:57:02Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
+    {
+      "id": "vid-cmoz-fairley-construction",
+      "youtubeId": "CMoZMdesMFM",
+      "category": "usecase",
+      "title": "건설 업무에 Claude Code 세팅하기",
+      "titleEn": "How I Set Up Claude Code for Construction Work",
+      "descKo": "결과를 믿기 위한 폴더·맥락·검증 설계 (영어).",
+      "descEn": "Folders, context and checks for trustworthy output.",
+      "channel": "Tim Fairley",
+      "publishedAt": "2026-12-29T05:30:27Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
+    {
+      "id": "vid-7rye-aiunboxing-gemini4-antigravity-ko",
+      "youtubeId": "7ryeO4zv_hw",
+      "category": "tip",
+      "title": "제미나이 4 · 안티그래비티 무료 세팅과 스킬",
+      "titleEn": "Gemini 4 in Antigravity: free setup and essential skills",
+      "descKo": "로컬 폴더 연결, 내장 명령어 3종, SKILL.md, 보안 점검.",
+      "descEn": "Local folders, three built-in commands, SKILL.md and security settings (Korean).",
+      "channel": "AI 언박싱",
+      "publishedAt": "2026-12-24T09:00:32Z",
+      "addedAt": "2026-12-27T23:18:37Z"
+    },
+    {
+      "id": "vid-lxg4-github-self-testing",
+      "youtubeId": "lXG4i35W9-E",
+      "category": "lecture",
+      "title": "스스로 테스트하는 웹앱 만들기",
+      "titleEn": "Building a self-testing web app with GitHub Copilot automations",
+      "descKo": "루프·그래프·팩토리 개념과 버그 자동화 3단계.",
+      "descEn": "Loops, graphs and factories, then a three-step bug pipeline.",
+      "channel": "GitHub",
+      "publishedAt": "2026-12-28T15:00:01Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
+    {
+      "id": "vid-ljgg-moongwa-agent-terms-ko",
+      "youtubeId": "lJGGDq8Yb7o",
+      "category": "lecture",
+      "title": "회사 생활로 배우는 AI 에이전트 용어",
+      "titleEn": "AI agent terms explained through office life",
+      "descKo": "컨텍스트, 스킬, 서브에이전트, MCP, 권한.",
+      "descEn": "Context, skills, subagents, MCP and permissions (Korean).",
+      "channel": "문과 스킬 개발부",
+      "publishedAt": "2026-12-28T13:48:47Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
+    {
+      "id": "vid-93b2-gitjandi-codex-hidden-10-ko",
+      "youtubeId": "93b28ptyzEQ",
+      "category": "tip",
+      "title": "직장인을 위한 코덱스 숨은 기능 10가지",
+      "titleEn": "Ten lesser-known Codex features for office work",
+      "descKo": "/side, 앱샷, 메모리, 이벤트 자동화, 녹화해서 스킬 만들기.",
+      "descEn": "/side, appshots, memory, event automations and record-to-skill (Korean).",
+      "channel": "깃잔디",
+      "publishedAt": "2026-12-23T04:00:05Z",
+      "addedAt": "2026-12-28T23:09:30Z"
+    },
+    {
+      "id": "vid-rufc-prompic-claude-projects-ko",
+      "youtubeId": "rufC3tWVc6k",
+      "category": "tip",
+      "title": "새 Claude 프로젝트 활용법 5가지",
+      "titleEn": "Five ways to use the new Claude Projects at work",
+      "descKo": "결과 요청, 자동 모드, 자체 확인, 예약 작업.",
+      "descEn": "Outcomes, auto mode, self-checks and schedules (Korean).",
+      "channel": "프롬픽",
+      "publishedAt": "2026-12-28T02:24:02Z",
+      "addedAt": "2026-12-29T23:09:29Z"
+    },
     {
       "id": "vid-ni4l-devbro-agentic-workflows-ko",
       "youtubeId": "nI4lWqif6fg",
@@ -38,30 +134,6 @@
       "addedAt": "2026-12-28T23:09:30Z"
     },
     {
-      "id": "vid-bb97-googlecloud-antigravity-multi-agent",
-      "youtubeId": "BB97hQ1RvMQ",
-      "category": "tip",
-      "title": "Antigravity 멀티 에이전트 모드 고르기",
-      "titleEn": "Subagents, Boost, Workflows, Swarm, or Teamwork? Antigravity multi-agent guide",
-      "descKo": "세 가지 질문으로 고르는 다섯 가지 모드 (4분, 영어).",
-      "descEn": "Five modes chosen with three questions (4 minutes).",
-      "channel": "Google Cloud Tech",
-      "publishedAt": "2026-12-26T17:00:12Z",
-      "addedAt": "2026-12-28T23:09:30Z"
-    },
-    {
-      "id": "vid-93b2-gitjandi-codex-hidden-10-ko",
-      "youtubeId": "93b28ptyzEQ",
-      "category": "tip",
-      "title": "직장인을 위한 코덱스 숨은 기능 10가지",
-      "titleEn": "Ten lesser-known Codex features for office work",
-      "descKo": "/side, 앱샷, 메모리, 이벤트 자동화, 녹화해서 스킬 만들기.",
-      "descEn": "/side, appshots, memory, event automations and record-to-skill (Korean).",
-      "channel": "깃잔디",
-      "publishedAt": "2026-12-23T04:00:05Z",
-      "addedAt": "2026-12-28T23:09:30Z"
-    },
-    {
       "id": "vid-vduk-cheotcode-opus56-switch-ko",
       "youtubeId": "VDUknjRj6uA",
       "category": "tip",
@@ -83,42 +155,6 @@
       "descEn": "Strip the instruction file and add back only repeated mistakes.",
       "channel": "Developers Digest",
       "publishedAt": "2026-12-26T14:00:38Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-gqgl-citizendev-claude-duet-ko",
-      "youtubeId": "gQglLQirrDI",
-      "category": "usecase",
-      "title": "Claude 듀엣으로 여러 세션 관리",
-      "titleEn": "Managing five or more Claude sessions with Claude Duet",
-      "descKo": "메일·캘린더 확인, 세션 지시, 규칙 설정 시연.",
-      "descEn": "Mail and calendar checks, session hand-offs and rules (Korean).",
-      "channel": "Citizen Developer 9c",
-      "publishedAt": "2026-12-26T11:20:20Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-pzem-moongwa-agent-groupchat-ko",
-      "youtubeId": "pZems45XyPs",
-      "category": "usecase",
-      "title": "AI 단톡방 에이전트 팀 만들기",
-      "titleEn": "Putting Claude, ChatGPT and Gemini in one group chat",
-      "descKo": "역할 분담, 노트, 사회자 모델로 만드는 분업 팀.",
-      "descEn": "Roles, shared notes and a moderator model (Korean).",
-      "channel": "문과 스킬 개발부",
-      "publishedAt": "2026-12-25T16:13:07Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-7rye-aiunboxing-gemini4-antigravity-ko",
-      "youtubeId": "7ryeO4zv_hw",
-      "category": "tip",
-      "title": "제미나이 4 · 안티그래비티 무료 세팅과 스킬",
-      "titleEn": "Gemini 4 in Antigravity: free setup and essential skills",
-      "descKo": "로컬 폴더 연결, 내장 명령어 3종, SKILL.md, 보안 점검.",
-      "descEn": "Local folders, three built-in commands, SKILL.md and security settings (Korean).",
-      "channel": "AI 언박싱",
-      "publishedAt": "2026-12-24T09:00:32Z",
       "addedAt": "2026-12-27T23:18:37Z"
     },
     {
@@ -144,42 +180,6 @@
       "channel": "회계사의 AI 업무 자동화 | AICFOLab",
       "publishedAt": "2026-12-24T14:10:58Z",
       "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "vid-iltf-rain-claude-dashboard-ko",
-      "youtubeId": "iLTf-UtoJ-w",
-      "category": "tip",
-      "title": "Claude로 AI 티 안 나는 대시보드 만들기",
-      "titleEn": "Domain-driven AI dashboard design with Claude",
-      "descKo": "상황별 차트 6가지와 배치, 인터랙티브 HTML까지.",
-      "descEn": "Six chart types by situation, layout and interactive HTML (Korean).",
-      "channel": "Rain | AI Vibe Coding",
-      "publishedAt": "2026-12-24T07:56:26Z",
-      "addedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "vid-v5uq-bytebytego-harness-engineering",
-      "youtubeId": "v5Uqw_HnVL4",
-      "category": "lecture",
-      "title": "하네스 엔지니어링이란",
-      "titleEn": "What Is Harness Engineering?",
-      "descKo": "루프·컨텍스트·도구·메모리·권한·검증 6요소 (영어, 후원 포함).",
-      "descEn": "Loop, context, tools, memory, permissions and verification (sponsored).",
-      "channel": "ByteByteGo",
-      "publishedAt": "2026-12-22T16:30:30Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-qh1i-peteryang-claude-code-35-tips",
-      "youtubeId": "qH1I5qr3PD4",
-      "category": "lecture",
-      "title": "30분에 배우는 Claude Code 팁 35가지 (Opus 5.6 기준)",
-      "titleEn": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
-      "descKo": "아이용 앱을 처음부터 만들며 설정·디자인·반복·검증·자동화 5단계를 안내 (30분, 영어, Anthropic 후원).",
-      "descEn": "Builds a kids app through setup, design, iteration, verification and automation (30 minutes; sponsored by Anthropic).",
-      "channel": "Peter Yang",
-      "publishedAt": "2026-12-23T14:00:33Z",
-      "addedAt": "2026-12-23T23:07:51Z"
     }
   ]
 }
