@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-29T23:09:29Z",
+  "generatedAt": "2026-12-30T23:09:47Z",
   "posts": [
+    {
+      "id": "curated-20261231-yt-aicheatkey-verify-system-ko",
+      "title": "\"다음부터 조심해\" 대신 검사를 남기기 — 바이브 코딩 검증 시스템",
+      "body": "AI가 다 됐다고 해도 안 되는 문제는 지시문보다 자동 검사로 막으라고 합니다. 버그를 고칠 때 \"다시 나오면 실패하는 시험을 만들고, 고치기 전에는 실패하고 고친 뒤 통과하는 것까지 보여 줘\"라고 요청하세요. 고치기 전후 증거 파일이 없으면 완료로 넘기지 않고, 일부러 기능을 망가뜨려 검사가 잡는지도 확인합니다. 영상에 유료 강의 홍보가 있습니다.",
+      "titleEn": "Leave a test behind, not \"be careful next time\": a verification system for vibe coding",
+      "bodyEn": "When the AI says done but it is not, an automated check beats another instruction. Ask: \"write a test that fails if this bug returns, and show it failing before the fix and passing after.\" Require before/after evidence files to mark work complete, and break a feature on purpose to see that the test catches it. The video promotes a paid course.",
+      "sourceName": "YouTube · AI 치트키",
+      "sourceUrl": "https://www.youtube.com/watch?v=YZZH8KLdKUw",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=YZZH8KLdKUw",
+      "createdAt": "2026-12-30T00:01:39Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "curated-20261231-yt-workgenie-gemini-tasks-free-ko",
+      "title": "한국에서도 무료가 된 제미나이 태스크 — 비서 일 4가지 맡기기",
+      "body": "메일에서 구독료 찾기, 휴일에 여는 병원을 찾아 캘린더 등록, 매일 밤 메일 속 할 일 정리, 최저가 추적을 직접 시연합니다. 지시에는 기간·장소, 원하는 결과 형태, 하면 안 되는 일(\"메일은 지우거나 답장하지 마\")을 넣으세요. 개인 구글 계정(만 18세 이상)이 필요하고 무료 예약은 10개까지입니다. 메일 보내기는 \"항상 확인\"으로 바꿔 두라고 합니다.",
+      "titleEn": "Gemini Tasks is now free in Korea: four assistant chores to hand off",
+      "bodyEn": "A walkthrough: find subscription charges in Gmail, find clinics open on holidays and add them to Calendar, turn new mail into to-dos every night and track prices. State the time and place, the output you want and what it must not do (\"do not delete or reply to mail\"). It needs a personal Google account (18+), allows 10 scheduled tasks free, and email sending should be set to always confirm.",
+      "sourceName": "YouTube · 워크지니",
+      "sourceUrl": "https://www.youtube.com/watch?v=JLBeL_2w1OU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=JLBeL_2w1OU",
+      "createdAt": "2026-12-28T10:45:25Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "curated-20261231-yt-devdigest-proactive-agent-6-parts-en",
+      "title": "먼저 알려주는 에이전트 만들기 — 필요한 부품 6가지",
+      "body": "타이머나 이벤트(하트비트), 감시 대상(눈), 판단, 기억, 실행 환경(손), 허가의 6가지로 나눕니다. 상태 확인은 일반 코드로 하고 신경 쓸 변화가 있을 때만 모델을 부르며, 대부분의 경우 정답은 \"아무 말 안 하기\"입니다. 새벽 작업은 승인할 사람이 없으니 Slack처럼 답할 수 있는 곳으로 질문을 보내세요. 설명란의 프롬프트를 코딩 에이전트에 붙여 한 부품씩 만들 수 있습니다.",
+      "titleEn": "Build an agent that speaks first: the six parts you need",
+      "bodyEn": "Heartbeat, eyes, judgment, memory, hands and permission. Check state with plain code and only call the model when something you care about changes; most of the time the right answer is to stay quiet. A 3am job has nobody to approve it, so send the question somewhere you can answer, such as Slack. The description has a prompt that builds it with your coding agent one part at a time.",
+      "sourceName": "YouTube · Developers Digest",
+      "sourceUrl": "https://www.youtube.com/watch?v=xYSToANWbRE",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=xYSToANWbRE",
+      "createdAt": "2026-12-28T23:06:41Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "curated-20261231-yt-apunlisted-agents-talk-en",
+      "title": "여러 기기의 에이전트가 서로 일을 주고받게 하기",
+      "body": "PC, MacBook, 상시 켜 둔 VPS를 Tailscale로 묶고, T3 Code 채팅 하나에서 코딩 에이전트와 Grok Bot·Muse 같은 개인 비서에게 일을 보냅니다. 기기 간 전달은 제작자가 직접 만든 오픈소스 Cohall이 맡고, MCP는 Executor 한곳에 모아 둡니다. 핵심은 개인 비서에게 시키는 것뿐 아니라 코딩 에이전트도 비서에게 되물을 수 있는 양방향 연결입니다.",
+      "titleEn": "Make agents on different machines pass work to each other",
+      "bodyEn": "A PC, a MacBook and an always-on VPS are joined with Tailscale, and one T3 Code chat sends work to coding agents and personal agents like Grok Bot and Muse. Cohall, the creator's own open-source tool, relays between devices and Executor holds the MCP servers in one place. The point is two-way traffic: coding agents can also ask the personal agents back.",
+      "sourceName": "YouTube · apunlisted",
+      "sourceUrl": "https://www.youtube.com/watch?v=uPf8WzeiB5s",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=uPf8WzeiB5s",
+      "createdAt": "2026-12-28T02:03:29Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "curated-20261231-yt-aisyncclub-boris-verify-prompt-ko",
+      "title": "Claude Code 창시자의 새 방식 — 순서 대신 완료 기준을 적기",
+      "body": "Boris Cherny의 12가지를 직접 돌려 봅니다. \"불안정한 테스트를 모두 찾아 근본 원인을 고쳐 줘. 20번 연달아 통과하면 끝, 테스트를 지우거나 건너뛰지 말고 확인 못 한 건 따로 적어 줘\"처럼 쓰자 목록만 내밀고 멈추지 않고 고쳤습니다. 저장소에 화면까지 직접 확인하는 verify 스킬을 만들고, CLAUDE.md에는 잔소리 대신 이유를 남기라고 합니다.",
+      "titleEn": "How Claude Code's creator works now: write the finish line, not the steps",
+      "bodyEn": "Boris Cherny's 12 habits, tried on a demo app. A prompt like \"find every flaky test and fix the root cause; done when 20 runs in a row pass; do not delete or skip tests; list what you could not check\" produced fixes instead of a list and a pause. Add a verify skill that exercises the real screen, and keep reasons rather than nagging rules in CLAUDE.md.",
+      "sourceName": "YouTube · AI싱크클럽",
+      "sourceUrl": "https://www.youtube.com/watch?v=mMmQsSfualg",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=mMmQsSfualg",
+      "createdAt": "2026-12-27T11:30:21Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "curated-20261231-geeknews-bash-only-coding-agent-ko",
+      "title": "코딩 에이전트 파일 작업은 Bash 하나로 충분할까 — 240회 실험",
+      "body": "ytimesy 개발자가 read·write·edit 도구를 빼고 bash만 남겨 모델 4개로 과제 10개를 반복했더니 240회 모두 통과했고 입력 토큰은 20~38% 줄었습니다. 네 도구를 모두 준 120회에서 read는 한 번도 쓰이지 않았습니다. 직접 에이전트를 만든다면 도구 수를 줄여 실패율과 토큰을 비교해 보세요. 작은 과제 기준의 결과입니다.",
+      "titleEn": "Is bash enough for a coding agent's file work? A 240-run test",
+      "bodyEn": "The ytimesy author removed read, write and edit, leaving only bash, and ran ten tasks across four models: all 240 runs passed and input tokens fell 20 to 38%. In the 120 runs with all four tools, read was never called. If you build agents, try trimming the tool list and compare pass rate and tokens. The tasks were small.",
+      "sourceName": "GeekNews",
+      "sourceUrl": "https://news.hada.io/topic?id=39819",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-27T21:53:30Z",
+      "curatedAt": "2026-12-30T23:09:47Z"
+    },
     {
       "id": "curated-20261230-yt-marinawyss-local-model-router-en",
       "title": "로컬 모델과 Claude를 나눠 쓰기 — 계획은 Claude, 실행은 Qwen",
@@ -145,32 +223,6 @@
       "curatedAt": "2026-12-28T23:09:30Z"
     },
     {
-      "id": "curated-20261229-yt-taeo-ai-employee-bottleneck-ko",
-      "title": "AI를 쓸수록 일이 는다면 — 병목 하나를 맡는 'AI 직원' 세팅",
-      "body": "도구를 늘리기 전에 가장 막힌 곳 하나를 찾아 AI에게 역할, 따라 할 예시, 피드백 반복을 주라는 내용입니다. \"이 AI 직원은 어떤 병목을, 어떤 예시를 보고, 누구의 피드백으로 매번 고친다\" 한 문장부터 채우고, '꼼꼼히' 대신 시간과 행동을 숫자로 적으세요. 결과를 평가해 지침서에 다시 반영하는 것이 핵심입니다. 영상 끝에 원데이 클래스 안내가 있습니다.",
-      "titleEn": "More AI, more work? Set up an 'AI employee' for one bottleneck",
-      "bodyEn": "Before adding tools, find the single bottleneck and give the AI a role, examples to copy and a feedback loop. Fill in one sentence: which bottleneck, which examples, whose feedback fixes it each time, using times and actions instead of words like 'carefully'. Feed your reviews back into its instructions. The video ends by announcing a class.",
-      "sourceName": "YouTube · 태오의 실행 비즈니스",
-      "sourceUrl": "https://www.youtube.com/watch?v=u7hSbYyUbTg",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=u7hSbYyUbTg",
-      "createdAt": "2026-12-27T05:30:30Z",
-      "curatedAt": "2026-12-28T23:09:30Z"
-    },
-    {
-      "id": "curated-20261229-yt-googlecloud-antigravity-multi-agent-modes-en",
-      "title": "멀티 에이전트 모드 고르는 법 — 가장 가벼운 것부터 (Antigravity)",
-      "body": "Google Cloud Tech의 4분 안내입니다. 곁가지 조사는 서브에이전트, 어려운 버그 하나는 /boost, 반복 가능한 절차는 /run-workflow, 서로 맞춰 가며 병렬 작업할 때는 /swarm, 며칠짜리 프로젝트는 /teamwork를 씁니다. 큰 이전 작업을 가볍게 처리하면 컨텍스트가 무너지고, 작은 일을 무겁게 처리하면 토큰만 탑니다. 이 구분법은 다른 도구에서도 참고할 만합니다.",
-      "titleEn": "Picking a multi-agent mode: start with the lightest (Antigravity)",
-      "bodyEn": "A four-minute Google Cloud Tech guide: subagents for side lookups, /boost for one hard bug, /run-workflow for repeatable steps, /swarm for parallel work that must stay aligned and /teamwork for multi-day projects. Too light on a big migration degrades context; too heavy on a small task just burns tokens. The questions carry over to other tools.",
-      "sourceName": "YouTube · Google Cloud Tech",
-      "sourceUrl": "https://www.youtube.com/watch?v=BB97hQ1RvMQ",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=BB97hQ1RvMQ",
-      "createdAt": "2026-12-26T17:00:12Z",
-      "curatedAt": "2026-12-28T23:09:30Z"
-    },
-    {
       "id": "curated-20261228-yt-cheotcode-opus-56-switch-checklist-ko",
       "title": "Opus·Sonnet 5.6으로 바꿨다면 확인할 설정 4가지",
       "body": "첫코드 채널이 공식 문서를 바탕으로 정리했습니다. 5.5에 맞춰 둔 effort와 자동 압축 설정은 넘어오지 않고 effort는 중간으로 시작하며, 설정 파일에 5.5를 고정했거나 빠른 모드가 켜져 있으면 여전히 5.5로 열릴 수 있습니다. /status로 실제 모델을 확인하고, /doctor prompt-audit으로 예전 CLAUDE.md 규칙을 점검해 보세요. 검증이 길어지면 \"바꾼 부분만 한 번 확인하고 끝내 줘\"처럼 범위를 적으면 됩니다.",
@@ -184,45 +236,6 @@
       "curatedAt": "2026-12-27T23:18:37Z"
     },
     {
-      "id": "curated-20261228-yt-devdigest-delete-claude-md-en",
-      "title": "CLAUDE.md를 지우고 시작하라 — 반복되는 실수만 다시 넣기",
-      "body": "Boris Cherny의 조언을 Developers Digest가 예제로 시험합니다. 40줄짜리 송장 프로젝트 지침을 지워도 대부분은 모델이 알아서 했고, 항목별 내림 처리처럼 그 회사만의 규칙 한 줄은 다시 넣어야 했습니다. 파일을 지우지 말고 이름만 바꿔 며칠 써 본 뒤 같은 실수가 두 번 나오면 추가하세요. 운영 환경·비밀번호·삭제 관련 안전 규칙은 남겨 둡니다.",
-      "titleEn": "Delete your CLAUDE.md, then add back only what gets repeated wrong",
-      "bodyEn": "Developers Digest tests Boris Cherny's advice: with a 40-line invoice-project file removed, the model still handled most of it, but a company-specific rule such as rounding down per line item had to go back in. Rename the file instead of deleting it, work a few days, and restore a line when a mistake happens twice. Keep safety rules about production, passwords and deletion.",
-      "sourceName": "YouTube · Developers Digest",
-      "sourceUrl": "https://www.youtube.com/watch?v=xucX42KNyFk",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=xucX42KNyFk",
-      "createdAt": "2026-12-26T14:00:38Z",
-      "curatedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "curated-20261228-yt-citizendev-claude-duet-sessions-ko",
-      "title": "Claude Code 세션이 5개를 넘는다면 — 듀엣으로 멈춘 작업 한곳에서 챙기기",
-      "body": "시민개발자 구씨는 세션 10개 이상을 돌리다 한 세션이 답을 기다리며 13시간 멈춘 것을 뒤늦게 알았다고 합니다. Claude Duet에 업무별 채널을 만들고 터미널 세션은 /rc(원격 제어)로 연결하면 대기 중인 질문에 한 화면에서 답할 수 있습니다. \"메일은 보내지 말고 초안만 저장\" 같은 규칙을 먼저 걸어 두세요. 영상 기준 한국에서는 유료 플랜에서만 쓸 수 있습니다.",
-      "titleEn": "More than five Claude Code sessions? Track the stalled ones from Duet",
-      "bodyEn": "The creator found one of 10+ sessions had sat waiting for an answer for 13 hours. With Claude Duet, set up a channel per area of work, connect terminal sessions with /rc (remote control) and answer pending questions from one screen. Add rules first, such as \"save email drafts, never send\". Per the video, it needs a paid plan in Korea.",
-      "sourceName": "YouTube · Citizen Developer 9c",
-      "sourceUrl": "https://www.youtube.com/watch?v=gQglLQirrDI",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=gQglLQirrDI",
-      "createdAt": "2026-12-26T11:20:20Z",
-      "curatedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "curated-20261228-stapelberg-vibe-wifi-supplicant-en",
-      "title": "에이전트 세 모델로 Go WiFi supplicant 만들기 — 구현·재작성·교차 리뷰",
-      "body": "Michael Stapelberg는 가상 무선장치로 시제품을 만들고, Pi와 AP, 스마트 플러그를 갖춘 실험실에서 Claude가 실제 기기로 검증하게 했습니다. 동작한 뒤에는 작은 커밋 단위로 다시 구현시키고 Gemini가 리뷰, Claude가 반영하기를 수렴할 때까지 반복했습니다. 코드 약 1.3만 줄과 테스트 1.4만 줄이 나왔고 API 요금으로는 약 1,000달러 분량입니다. 저자는 개발 환경과 자동 검증이 가장 중요하다고 말합니다.",
-      "titleEn": "A Go WiFi supplicant with three agent models: build, rewrite, cross-review",
-      "bodyEn": "Michael Stapelberg had agents prototype against virtual radios, then verify on real hardware in a lab with Pis, an access point and smart plugs for power cycling. Once it worked, the agent reimplemented it in small commits, Gemini reviewed and Claude addressed feedback until they mostly converged: about 13k lines of code and 14k of tests, roughly $1,000 at API rates. The author credits a good dev environment and automated verification.",
-      "sourceName": "Michael Stapelberg",
-      "sourceUrl": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-25T00:00:00Z",
-      "curatedAt": "2026-12-27T23:18:37Z"
-    },
-    {
       "id": "curated-20261226-geeknews-homefield-repo-benchmark-ko",
       "title": "Homefield: 내 저장소 git 히스토리로 코딩 에이전트 비교하기",
       "body": "부모 커밋에서는 실패하고 해당 커밋에서는 통과하는 테스트를 과제로 뽑아 Claude Code, Codex, Antigravity, OpenCode를 채점하는 CLI입니다. 작성자 측정은 Codex 32/32, Claude Code 30/32로 우열을 말할 수 없는 수준(p=0.50)이었습니다. 커밋 메시지만 주면 6/15, 실패하는 테스트를 함께 주면 15/15였으니, 맡길 때 실패 테스트를 같이 주는 것부터 해 보세요. 설치는 npm install -g homefield (Node.js 24 이상).",
@@ -233,19 +246,6 @@
       "mediaType": "none",
       "mediaUrl": "",
       "createdAt": "2026-12-25T01:23:37Z",
-      "curatedAt": "2026-12-25T23:14:16Z"
-    },
-    {
-      "id": "curated-20261226-yt-aicfo-vibe-coding-security-5-ko",
-      "title": "바이브 코딩 보안 5가지 — 비개발자가 만든 사이트에서 먼저 확인할 것",
-      "body": "로그인 없이 접속되는지, 조회 번호를 바꾸면 남의 자료가 나오는지, 브라우저로 키나 남의 데이터가 내려오는지, 비밀번호를 반복 입력할 수 있는지, AI 기능에 몰래 지시를 넣을 수 있는지를 확인합니다. \"로그인 안 한 사람은 DB를 읽거나 고칠 수 없게 막고, 직접 시험해 결과를 보여 줘\"처럼 시험 결과까지 요구하는 게 핵심입니다. 로그인은 직접 만들지 말고 검증된 인증 서비스를 쓰고, 점검은 제작에 쓴 대화창과 다른 창에서 하라고 조언합니다.",
-      "titleEn": "Five security checks for vibe-coded sites",
-      "bodyEn": "Check: access without login, other people's records by changing an ID, keys or others' data sent to the browser, unlimited password attempts, and prompt injection into AI features. Ask for proof, e.g. 'block all DB reads and writes without login, test it and show me the result.' Use a proven auth service instead of building login, and review in a different chat from the one that built it.",
-      "sourceName": "YouTube · 회계사의 AI 업무 자동화",
-      "sourceUrl": "https://www.youtube.com/watch?v=P2sx97rEpb0",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=P2sx97rEpb0",
-      "createdAt": "2026-12-24T14:10:58Z",
       "curatedAt": "2026-12-25T23:14:16Z"
     },
     {

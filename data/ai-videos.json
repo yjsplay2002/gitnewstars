@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-29T23:09:29Z",
+  "generatedAt": "2026-12-30T23:09:47Z",
   "videos": [
+    {
+      "id": "vid-yzzh-aicheatkey-verify-ko",
+      "youtubeId": "YZZH8KLdKUw",
+      "category": "tip",
+      "title": "바이브 코딩 검증 시스템 만들기",
+      "titleEn": "The hardest part of shipping a vibe-coded product",
+      "descKo": "증거 파일, 회귀 테스트, 단계별 반영 (강의 홍보 포함).",
+      "descEn": "Evidence files, regression tests and staged release (Korean, promotes a course).",
+      "channel": "AI 치트키",
+      "publishedAt": "2026-12-30T00:01:39Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "vid-xyst-devdigest-proactive-agent",
+      "youtubeId": "xYSToANWbRE",
+      "category": "lecture",
+      "title": "먼저 움직이는 AI 에이전트 만들기",
+      "titleEn": "How to Build a Proactive AI Agent",
+      "descKo": "하트비트부터 승인까지 6가지 부품 (영어).",
+      "descEn": "Six parts from heartbeat to permission.",
+      "channel": "Developers Digest",
+      "publishedAt": "2026-12-28T23:06:41Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "vid-jlbe-workgenie-gemini-tasks-ko",
+      "youtubeId": "JLBeL_2w1OU",
+      "category": "usecase",
+      "title": "제미나이 태스크 무료 활용 4가지",
+      "titleEn": "Four ways to use the free Gemini Tasks assistant",
+      "descKo": "구독료 찾기, 일정 등록, 할 일 정리, 가격 추적.",
+      "descEn": "Subscriptions, calendar, to-dos and price tracking (Korean).",
+      "channel": "워크지니",
+      "publishedAt": "2026-12-28T10:45:25Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "vid-upf8-apunlisted-agents-talk",
+      "youtubeId": "uPf8WzeiB5s",
+      "category": "usecase",
+      "title": "에이전트끼리 대화하는 작업 환경",
+      "titleEn": "How I Got My AI Agents to Talk to Each Other (Full Setup)",
+      "descKo": "Tailscale과 Cohall로 기기 간 위임 (영어).",
+      "descEn": "Cross-device delegation with Tailscale and Cohall.",
+      "channel": "apunlisted",
+      "publishedAt": "2026-12-28T02:03:29Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "vid-mmmq-aisyncclub-boris-12-ko",
+      "youtubeId": "mMmQsSfualg",
+      "category": "tip",
+      "title": "클로드 코드 창시자의 12가지 사용법",
+      "titleEn": "12 ways Claude Code's creator uses it now",
+      "descKo": "자동 모드, 자체 검증, 예약, 목표 중심 프롬프트 실습.",
+      "descEn": "Auto mode, self-checks, schedules and goal prompts, tried live (Korean).",
+      "channel": "AI싱크클럽",
+      "publishedAt": "2026-12-27T11:30:21Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
+    {
+      "id": "vid-g6w0-heodeul-token-saving-ko",
+      "youtubeId": "g6w09POFk9A",
+      "category": "tip",
+      "title": "클로드 코드 토큰 아끼는 5가지",
+      "titleEn": "Five ways to save Claude Code tokens",
+      "descKo": "사이드챗, 캐시, 서브에이전트, 파일 경로, 방향 먼저 맞추기.",
+      "descEn": "Side chats, caching, subagents, file paths and agreeing on direction first (Korean).",
+      "channel": "허드 AI",
+      "publishedAt": "2026-12-23T12:22:17Z",
+      "addedAt": "2026-12-30T23:09:47Z"
+    },
     {
       "id": "vid-92vp-marinawyss-local-agent",
       "youtubeId": "92vpwLJ1nts",
@@ -38,18 +110,6 @@
       "addedAt": "2026-12-29T23:09:29Z"
     },
     {
-      "id": "vid-7rye-aiunboxing-gemini4-antigravity-ko",
-      "youtubeId": "7ryeO4zv_hw",
-      "category": "tip",
-      "title": "제미나이 4 · 안티그래비티 무료 세팅과 스킬",
-      "titleEn": "Gemini 4 in Antigravity: free setup and essential skills",
-      "descKo": "로컬 폴더 연결, 내장 명령어 3종, SKILL.md, 보안 점검.",
-      "descEn": "Local folders, three built-in commands, SKILL.md and security settings (Korean).",
-      "channel": "AI 언박싱",
-      "publishedAt": "2026-12-24T09:00:32Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
       "id": "vid-lxg4-github-self-testing",
       "youtubeId": "lXG4i35W9-E",
       "category": "lecture",
@@ -72,18 +132,6 @@
       "channel": "문과 스킬 개발부",
       "publishedAt": "2026-12-28T13:48:47Z",
       "addedAt": "2026-12-29T23:09:29Z"
-    },
-    {
-      "id": "vid-93b2-gitjandi-codex-hidden-10-ko",
-      "youtubeId": "93b28ptyzEQ",
-      "category": "tip",
-      "title": "직장인을 위한 코덱스 숨은 기능 10가지",
-      "titleEn": "Ten lesser-known Codex features for office work",
-      "descKo": "/side, 앱샷, 메모리, 이벤트 자동화, 녹화해서 스킬 만들기.",
-      "descEn": "/side, appshots, memory, event automations and record-to-skill (Korean).",
-      "channel": "깃잔디",
-      "publishedAt": "2026-12-23T04:00:05Z",
-      "addedAt": "2026-12-28T23:09:30Z"
     },
     {
       "id": "vid-rufc-prompic-claude-projects-ko",
@@ -122,18 +170,6 @@
       "addedAt": "2026-12-28T23:09:30Z"
     },
     {
-      "id": "vid-u7hs-taeo-ai-employee-ko",
-      "youtubeId": "u7hSbYyUbTg",
-      "category": "usecase",
-      "title": "병목 하나를 맡는 AI 직원 세팅",
-      "titleEn": "Setting up an AI employee for one bottleneck",
-      "descKo": "역할, 예시, 피드백 고리로 반복 업무 맡기기.",
-      "descEn": "Role, examples and a feedback loop (Korean).",
-      "channel": "태오의 실행 비즈니스 | AI 에이전트",
-      "publishedAt": "2026-12-27T05:30:30Z",
-      "addedAt": "2026-12-28T23:09:30Z"
-    },
-    {
       "id": "vid-vduk-cheotcode-opus56-switch-ko",
       "youtubeId": "VDUknjRj6uA",
       "category": "tip",
@@ -144,42 +180,6 @@
       "channel": "첫코드 | AI 바이브코딩",
       "publishedAt": "2026-12-26T11:48:51Z",
       "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-xucx-devdigest-delete-claude-md",
-      "youtubeId": "xucX42KNyFk",
-      "category": "tip",
-      "title": "CLAUDE.md 지우고 다시 쌓기",
-      "titleEn": "Claude Code's Creator: Delete Your CLAUDE.md",
-      "descKo": "지침 파일을 비우고 반복 실수만 다시 넣는 법 (영어).",
-      "descEn": "Strip the instruction file and add back only repeated mistakes.",
-      "channel": "Developers Digest",
-      "publishedAt": "2026-12-26T14:00:38Z",
-      "addedAt": "2026-12-27T23:18:37Z"
-    },
-    {
-      "id": "vid-2jah-arjancodes-agent-patterns",
-      "youtubeId": "2JahoOOwHrQ",
-      "category": "lecture",
-      "title": "AI 에이전트 패턴 15가지",
-      "titleEn": "15 AI Agent Patterns (And Which Ones You Actually Need)",
-      "descKo": "버그 하나로 따라가는 에이전트 패턴과 선택 기준 (영어).",
-      "descEn": "Fifteen agent patterns and when to use them, via one bug.",
-      "channel": "ArjanCodes",
-      "publishedAt": "2026-12-25T16:00:12Z",
-      "addedAt": "2026-12-26T23:09:49Z"
-    },
-    {
-      "id": "vid-p2sx-aicfo-vibe-security-ko",
-      "youtubeId": "P2sx97rEpb0",
-      "category": "tip",
-      "title": "바이브 코딩 보안 다섯 가지",
-      "titleEn": "Vibe coding security: five checks for non-developers",
-      "descKo": "로그인·권한·API 키·비밀번호·AI 기능 점검법.",
-      "descEn": "Login, permissions, API keys, passwords and AI-feature checks (Korean).",
-      "channel": "회계사의 AI 업무 자동화 | AICFOLab",
-      "publishedAt": "2026-12-24T14:10:58Z",
-      "addedAt": "2026-12-25T23:14:16Z"
     }
   ]
 }
