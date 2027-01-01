@@ -1,6 +1,97 @@
 {
-  "generatedAt": "2026-12-31T23:09:33Z",
+  "generatedAt": "2027-01-01T23:13:01Z",
   "posts": [
+    {
+      "id": "curated-20270102-yt-ailabs-microsoft-agent-loop-en",
+      "title": "마이크로소프트식 에이전트 루프를 Claude Code에 옮기기",
+      "body": "루프만 돌리면 고친 버그가 되살아나므로, 시제품 3개 중 고르기(prototype), 여러 사용자를 흉내 낸 실사용 검사(test mode), 버그를 가장 이른 단계의 테스트로 옮기기를 스킬로 만듭니다. 한 관점만 맡은 리뷰 에이전트 6개를 검사 전에 돌립니다. 성능 개선 주장은 새 서브에이전트가 지표를 고르고 전후를 3번씩 재서 확인하세요. 영상에 스폰서와 유료 커뮤니티 홍보가 있습니다.",
+      "titleEn": "Porting Microsoft's agent loop to Claude Code",
+      "bodyEn": "A bare loop keeps reintroducing fixed bugs, so make skills for: choosing among three working prototypes, a test mode where agents act as several users at once, and shifting each bug into the earliest test that could catch it. Run six single-concern review agents first. For speed claims, have a fresh subagent pick the metric and measure old and new three times each. Contains a sponsor and a paid community plug.",
+      "sourceName": "YouTube · AI LABS",
+      "sourceUrl": "https://www.youtube.com/watch?v=tKdhFh9WP8g",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=tKdhFh9WP8g",
+      "createdAt": "2027-01-01T15:00:14Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-yt-chaseai-claude-3-basics-en",
+      "title": "Claude 5분 기본기 — 결과·맥락·제약, 스킬, 커넥터",
+      "body": "프롬프트에는 원하는 최종 상태, AI가 알아야 할 배경과 이유, 시간·사용량 제약 3가지를 넣으라고 합니다. 아침 브리핑처럼 한 번 해 본 일은 \"스킬로 만들어 줘\"라고 한 뒤 예약 탭에서 매일 돌리세요. 새 프로젝트를 시작할 때는 쓸 만한 커넥터·플러그인·CLI·MCP가 있는지 Claude에게 먼저 물어보면 됩니다. 영상에 유료 강의 홍보가 있습니다.",
+      "titleEn": "Claude basics in five minutes: outcome, context, constraints, skills, connectors",
+      "bodyEn": "Give every prompt the end state, the background and why, and your time or usage limits. After doing a chore such as a morning brief once, ask Claude to turn it into a skill and schedule it daily. When starting a project, ask whether a connector, plugin, CLI or MCP server would help. Promotes a paid course.",
+      "sourceName": "YouTube · Chase AI",
+      "sourceUrl": "https://www.youtube.com/watch?v=UPQXEq3k2Zo",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=UPQXEq3k2Zo",
+      "createdAt": "2026-12-30T21:07:57Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-yt-hypekevin-clean-vibe-code-en",
+      "title": "바이브 코딩 코드 청소 — 한 번에 하나만 제안받기",
+      "body": "\"아무것도 바꾸지 말고 정리할 것 1개만 찾아. 아직 필요하다는 걸 먼저 증명해 보고, 100단어 안에 파일·변경 이유·위험·확인 방법을 보여 준 뒤 내 결정을 기다려\"라고 붙여 넣으세요. 옛 모델이 남긴 규칙, 반복 복사한 코드, 기능이 깨져도 통과하는 테스트가 대상입니다. 테스트는 구현이 아니라 사용자가 겪는 동작을 확인해야 합니다.",
+      "titleEn": "Cleaning a vibe-coded codebase, one proposal at a time",
+      "bodyEn": "Paste: \"change nothing, find one thing worth cleaning up, try to prove we still need it, then show the file, the change and why, the risk and the check in 100 words, and wait for my decision.\" Look for rules you outgrew, copied code and tests that pass when the feature breaks. Test user-visible behaviour, not implementation.",
+      "sourceName": "YouTube · The Hype Kevin",
+      "sourceUrl": "https://www.youtube.com/watch?v=j72bfpzIREs",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=j72bfpzIREs",
+      "createdAt": "2026-12-29T17:00:20Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-yt-lifeofgaurz-4part-prompt-en",
+      "title": "Claude Code 1,000시간 — 기능 요청을 4칸으로 쓰기",
+      "body": "작은 기능 하나, 내가 어떻게 확인할지, 따를 코드 규칙, 하지 말 것(가짜 데이터 금지, 테스트 삭제 금지)의 4칸으로 요청합니다. 계획할 때 \"동작하는 가장 작은 버전만 만들어\"를 덧붙이고, 새 컴포넌트를 만들기 전에 공용 폴더부터 보게 하세요. 파일 삭제는 목록을 먼저 받고, DB 변경은 계획을 검토한 뒤 맡기라고 합니다.",
+      "titleEn": "1,000 hours of Claude Code: a four-part feature prompt",
+      "bodyEn": "Ask with four parts: one small thing, how you will test it, your code rules, and what not to do (no fake data, do not delete tests). Add \"build only the smallest version that works\" and make it check the shared folder before creating a component. Have it list files before deleting, and review the plan before any database change.",
+      "sourceName": "YouTube · Life Of Gaurz",
+      "sourceUrl": "https://www.youtube.com/watch?v=mnb-Y0s4vao",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=mnb-Y0s4vao",
+      "createdAt": "2026-12-29T13:30:10Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-yt-booupnuna-5box-prompt-ko",
+      "title": "한 줄 요청과 5칸 요청 — 같은 Claude로 게임·앱 만들어 비교",
+      "body": "핵심 재미 하나, 만들 것, 지킬 것, 하지 말 것, 끝나기 전에 할 일의 5칸으로 요청합니다. 한 줄 요청은 약 5분, 5칸은 약 17분이 걸렸고, Claude는 60개 경로를 돌려 보다 10개가 도착 불가인 것을 찾아 고쳤습니다. 수정 요청은 \"어디가, 왜 불편한지, 어떻게\" 순서로 쓰고 \"다른 데는 건드리지 마\"를 붙이세요. 영상에 오픈채팅방 홍보가 있습니다.",
+      "titleEn": "One line versus five boxes: the same Claude builds a game and an app",
+      "bodyEn": "The five boxes are the one core fun, what to build, what to keep, what not to do and what to verify before finishing. The one-line ask took about 5 minutes, the structured one 17, and Claude ran 60 levels, found 10 unfinishable and fixed them. Request fixes as where, why and what, plus \"touch nothing else.\" Promotes a chat group.",
+      "sourceName": "YouTube · 부업하는 누나",
+      "sourceUrl": "https://www.youtube.com/watch?v=4cJZfuYH4Wc",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=4cJZfuYH4Wc",
+      "createdAt": "2026-12-28T09:00:52Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-yt-gamjanara-codex-skills-ko",
+      "title": "비개발자의 Codex 사용법 — 프롬프트 대신 스킬로 저장",
+      "body": "결과를 먼저 시험해 보고 마음에 들면 \"이 작업 과정을 워크플로우로 정리해 줘\" → \"스킬로 만들어 줘\" 순서로 저장합니다. 이후에는 $ 뒤에 스킬 이름을 붙이고 주제와 기간만 넣으면 됩니다. 단어가 빠지면 스킬이 자동 호출되지 않을 수 있어 직접 부르는 편이 정확합니다. 남의 스킬은 내용을 확인하고 설치하세요. 영상 설명란에 유료 강의 홍보가 있습니다.",
+      "titleEn": "Codex for non-developers: save skills, not prompts",
+      "bodyEn": "Try the output first, then ask Codex to write the session up as a workflow and turn it into a skill. Afterwards call it with $name and give only the topic and period. Automatic invocation can miss when a keyword is absent, so calling it by name is safer. Check what a third-party skill does before installing it. The description promotes paid classes.",
+      "sourceName": "YouTube · 감자나라ai",
+      "sourceUrl": "https://www.youtube.com/watch?v=xrzGa_0Z8vU",
+      "mediaType": "video",
+      "mediaUrl": "https://www.youtube.com/watch?v=xrzGa_0Z8vU",
+      "createdAt": "2026-12-28T02:19:50Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
+    {
+      "id": "curated-20270102-codex-desktop-diff-analytics-en",
+      "title": "Codex 데스크톱이 분석을 꺼도 git diff를 전송한다는 제보",
+      "body": "openai/codex 이슈 #71902의 작성자는 Linux ARM64용 26.1218 버전에서 분석 설정과 학습 허용을 모두 꺼도, 작업 전부터 수정·미추적 상태였던 파일의 원문 diff가 전송됐다고 재현했습니다. 가짜 API 키 형식 문자열도 그대로 담겼고, .gitignore로 제외한 대조 파일은 빠졌습니다. 에이전트를 열기 전에 비밀값 파일이 무시 목록에 있는지 확인하세요.",
+      "titleEn": "Report: Codex Desktop sends Git diffs even with analytics disabled",
+      "bodyEn": "The author of openai/codex issue #71902 reproduced, on version 26.1218 for Linux ARM64, raw diffs of already modified and untracked files being sent with analytics and model training both off. Fake API-key-shaped strings went through verbatim; the git-ignored control file did not. Before opening an agent, make sure files holding secrets are ignored.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://github.com/openai/codex/issues/71902",
+      "mediaType": "none",
+      "mediaUrl": "",
+      "createdAt": "2026-12-31T08:33:54Z",
+      "curatedAt": "2027-01-01T23:13:01Z"
+    },
     {
       "id": "curated-20270101-yt-ibm-skills-vs-subagents-en",
       "title": "스킬과 서브에이전트, 무엇을 언제 쓸까 — 기준은 컨텍스트",
@@ -41,19 +132,6 @@
       "curatedAt": "2026-12-31T23:09:33Z"
     },
     {
-      "id": "curated-20270101-yt-makerevan-ai-assistants-ko",
-      "title": "AI 비서는 하나만 — 피클·뮤즈·닷츠·듀엣 고르고 시키는 법",
-      "body": "생활 심부름은 피클, 인스타그램 저장물 활용은 뮤즈, ChatGPT 유료 사용자는 닷츠, Claude 사용자는 듀엣을 권합니다. 첫 지시는 \"매일 아침 8시에 오늘 일정과 답장할 메일을 정리해 줘. 메일은 보내지 말고 먼저 보여 줘\"처럼 멈출 지점까지 적으세요. 처음에는 캘린더 1개와 메일 1개만 연결하고 예약 날짜와 금액은 직접 확인하세요. 설명란에 유료 강의 홍보가 있습니다.",
-      "titleEn": "Pick one AI assistant: Pickle, Muse, Dots or Duet, and how to brief it",
-      "bodyEn": "Suggested fit: Pickle for daily errands in Korea, Muse for saved Instagram posts, Dots for paying ChatGPT users, Duet for Claude. Write the stopping point into the first task: \"every day at 8 summarize my schedule and mail to answer; do not send, show me first.\" Connect one calendar and one inbox to start, and check booking dates and amounts yourself. Promotes a paid course.",
-      "sourceName": "YouTube · 메이커 에반",
-      "sourceUrl": "https://www.youtube.com/watch?v=Bee8SZkfAnE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=Bee8SZkfAnE",
-      "createdAt": "2026-12-30T07:08:55Z",
-      "curatedAt": "2026-12-31T23:09:33Z"
-    },
-    {
       "id": "curated-20270101-yt-pytube-idea-md-interview-ko",
       "title": "\"이런 서비스 만들어 줘\" 전에 — IDEA.md부터 인터뷰로 쓰기",
       "body": "한 줄 요청으로 시작하면 정하지 않은 부분을 AI가 마음대로 정합니다. Claude 데스크톱 Code 탭에서 질문을 주고받으며 IDEA.md를 쓰고, 코드는 만들지 말라고 한 채 클라이언트·서버·외부 서비스로 나눈 구조도를 먼저 받으세요. \"모르는 건 추측하지 말고 물어봐, 애매하면 기본값을 제안해\"를 넣는 것이 핵심입니다. 3부작 중 1편입니다.",
@@ -67,32 +145,6 @@
       "curatedAt": "2026-12-31T23:09:33Z"
     },
     {
-      "id": "curated-20270101-geeknews-google-70-ai-tips-ko",
-      "title": "구글이 정리한 2026년 AI 활용 팁과 프롬프트 70가지",
-      "body": "코딩에서는 Antigravity의 /swarm으로 작업 공간을 나눠 여러 에이전트가 동시에 마이그레이션하고 검증 에이전트가 테스트와 변경을 확인합니다. 구글의 4월 평가에서는 Gemini Docs MCP와 Agent Skills를 함께 쓰자 통과율 96.3%, 정답당 토큰이 63% 줄었습니다. Chrome은 자주 쓰는 프롬프트를 Skills로 저장해 /나 +로 불러옵니다.",
-      "titleEn": "Google's 70 AI tips and prompts from 2026",
-      "bodyEn": "For coding, /swarm in Antigravity splits workspaces so agents migrate files in parallel while a verifier checks tests and changes. In Google's April evaluation, Gemini Docs MCP plus Agent Skills reached a 96.3% pass rate with 63% fewer tokens per correct answer. Chrome can save reusable prompts as Skills, run with / or +.",
-      "sourceName": "GeekNews",
-      "sourceUrl": "https://news.hada.io/topic?id=39829",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-28T00:00:00Z",
-      "curatedAt": "2026-12-31T23:09:33Z"
-    },
-    {
-      "id": "curated-20270101-yt-bytebytego-6-agent-patterns-en",
-      "title": "멀티 에이전트 조율 패턴 6가지 — 가장 단순한 것부터",
-      "body": "순차, 핸드오프, 오케스트레이터-워커, 생성자-검증자, 그룹 채팅, 블랙보드를 언제 쓰는지 비교합니다. 고민되면 리드가 일을 나눠 서브에이전트에 맡기는 오케스트레이터-워커부터 시작하세요. 통과 기준을 테스트나 채점표로 쓸 수 있으면 새 컨텍스트의 검증 에이전트를 붙이고, 그룹 채팅은 3개 이하를 권합니다. 영상에는 Antigravity 광고가 있습니다.",
-      "titleEn": "Six multi-agent patterns, starting with the simplest",
-      "bodyEn": "Sequential, handoff, orchestrator-workers, generator-verifier, group chat and blackboard, with when to use each. If unsure, start with orchestrator-workers. When you can state what passing looks like, add a verifier with fresh context; keep group chats to three agents or fewer. The video is sponsored by Antigravity.",
-      "sourceName": "YouTube · ByteByteGo",
-      "sourceUrl": "https://www.youtube.com/watch?v=6dutPp422mE",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=6dutPp422mE",
-      "createdAt": "2026-12-26T16:00:33Z",
-      "curatedAt": "2026-12-31T23:09:33Z"
-    },
-    {
       "id": "curated-20261231-yt-aicheatkey-verify-system-ko",
       "title": "\"다음부터 조심해\" 대신 검사를 남기기 — 바이브 코딩 검증 시스템",
       "body": "AI가 다 됐다고 해도 안 되는 문제는 지시문보다 자동 검사로 막으라고 합니다. 버그를 고칠 때 \"다시 나오면 실패하는 시험을 만들고, 고치기 전에는 실패하고 고친 뒤 통과하는 것까지 보여 줘\"라고 요청하세요. 고치기 전후 증거 파일이 없으면 완료로 넘기지 않고, 일부러 기능을 망가뜨려 검사가 잡는지도 확인합니다. 영상에 유료 강의 홍보가 있습니다.",
@@ -103,19 +155,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=YZZH8KLdKUw",
       "createdAt": "2026-12-30T00:01:39Z",
-      "curatedAt": "2026-12-30T23:09:47Z"
-    },
-    {
-      "id": "curated-20261231-yt-workgenie-gemini-tasks-free-ko",
-      "title": "한국에서도 무료가 된 제미나이 태스크 — 비서 일 4가지 맡기기",
-      "body": "메일에서 구독료 찾기, 휴일에 여는 병원을 찾아 캘린더 등록, 매일 밤 메일 속 할 일 정리, 최저가 추적을 직접 시연합니다. 지시에는 기간·장소, 원하는 결과 형태, 하면 안 되는 일(\"메일은 지우거나 답장하지 마\")을 넣으세요. 개인 구글 계정(만 18세 이상)이 필요하고 무료 예약은 10개까지입니다. 메일 보내기는 \"항상 확인\"으로 바꿔 두라고 합니다.",
-      "titleEn": "Gemini Tasks is now free in Korea: four assistant chores to hand off",
-      "bodyEn": "A walkthrough: find subscription charges in Gmail, find clinics open on holidays and add them to Calendar, turn new mail into to-dos every night and track prices. State the time and place, the output you want and what it must not do (\"do not delete or reply to mail\"). It needs a personal Google account (18+), allows 10 scheduled tasks free, and email sending should be set to always confirm.",
-      "sourceName": "YouTube · 워크지니",
-      "sourceUrl": "https://www.youtube.com/watch?v=JLBeL_2w1OU",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=JLBeL_2w1OU",
-      "createdAt": "2026-12-28T10:45:25Z",
       "curatedAt": "2026-12-30T23:09:47Z"
     },
     {
@@ -184,19 +223,6 @@
       "curatedAt": "2026-12-29T23:09:29Z"
     },
     {
-      "id": "curated-20261230-yt-prompic-claude-projects-5-ways-ko",
-      "title": "새 Claude 프로젝트에 일 맡기는 5가지 — 비개발자용",
-      "body": "Boris Cherny의 조언 중 코딩이 필요 없는 5가지입니다. 방법 대신 결과를 말하고, 클라우드에서 돌리고, 자동 모드를 쓰되 예약·결제처럼 되돌리기 어려운 일은 먼저 묻도록 지침에 적습니다. \"합계와 마감일을 스스로 확인하고 결과도 알려 줘\"를 덧붙이고 반복 업무는 예약하세요. 스레드가 동시에 돌아 한도가 빨리 줄며, 새 버전은 Pro부터 열리는 베타입니다.",
-      "titleEn": "Five ways to delegate in the new Claude Projects, no coding needed",
-      "bodyEn": "Five of Boris Cherny's tips: state the outcome, let it run in the cloud, use auto mode but write in the instructions that hard-to-undo actions such as bookings and payments need approval, ask it to verify totals and deadlines itself, and schedule recurring work. Parallel threads burn limits faster; the new version is a beta rolling out from Pro.",
-      "sourceName": "YouTube · 프롬픽",
-      "sourceUrl": "https://www.youtube.com/watch?v=rufC3tWVc6k",
-      "mediaType": "video",
-      "mediaUrl": "https://www.youtube.com/watch?v=rufC3tWVc6k",
-      "createdAt": "2026-12-28T02:24:02Z",
-      "curatedAt": "2026-12-29T23:09:29Z"
-    },
-    {
       "id": "curated-20261229-yt-devbro-9-agentic-workflows-ko",
       "title": "에이전틱 워크플로우 9가지 — 메모리, 코디네이터, intent.md부터",
       "body": "개발동생이 올해 바꾼 일하는 방식을 화면과 함께 정리했습니다. 세션이 끝날 때 Stop 훅으로 결정과 맥락을 마크다운 파일 하나에 저장하고, 여러 세션은 코디네이터 에이전트에게 맡기며, 프로젝트마다 intent.md에 왜 만드는지를 남깁니다. 리뷰는 구현자 자체 확인, 다른 에이전트의 코드·보안 리뷰, CI를 겹겹이 쌓으라고 합니다. 후반의 Mac mini 추천에는 제휴 링크가 있습니다.",
@@ -207,19 +233,6 @@
       "mediaType": "video",
       "mediaUrl": "https://www.youtube.com/watch?v=nI4lWqif6fg",
       "createdAt": "2026-12-28T14:21:53Z",
-      "curatedAt": "2026-12-28T23:09:30Z"
-    },
-    {
-      "id": "curated-20261229-fastapi-native-mcp-server-en",
-      "title": "FastAPI가 MCP를 기본 지원 — app.mcp() 한 줄, 단 인증은 따로",
-      "body": "공식 문서에 따르면 app.mcp()로 /mcp 경로에 MCP 서버를 붙이고 @mcp.tool로 함수를 도구로 등록합니다. @mcp.tool과 @app.get을 겹쳐 쓰면 같은 함수가 도구이자 API가 됩니다. 주의할 점은 전역 인증 같은 FastAPI 의존성이 MCP 도구에는 적용되지 않는다는 것입니다. 외부에 열기 전에 app.mcp(auth=...)를 꼭 설정하세요. 설치: uv add \"fastapi[standard,mcp]\"",
-      "titleEn": "FastAPI now serves MCP natively: one app.mcp() call, but auth is separate",
-      "bodyEn": "Per the official docs, app.mcp() mounts an MCP server at /mcp and @mcp.tool registers functions as tools; stack it over @app.get and one function is both a tool and a route. The catch: FastAPI dependencies, including global auth, do not apply to MCP tools, so pass app.mcp(auth=...) before exposing it. Install: uv add \"fastapi[standard,mcp]\"",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-28T12:43:26Z",
       "curatedAt": "2026-12-28T23:09:30Z"
     },
     {
@@ -234,19 +247,6 @@
       "mediaUrl": "",
       "createdAt": "2026-12-28T01:00:00Z",
       "curatedAt": "2026-12-28T23:09:30Z"
-    },
-    {
-      "id": "curated-20261226-geeknews-homefield-repo-benchmark-ko",
-      "title": "Homefield: 내 저장소 git 히스토리로 코딩 에이전트 비교하기",
-      "body": "부모 커밋에서는 실패하고 해당 커밋에서는 통과하는 테스트를 과제로 뽑아 Claude Code, Codex, Antigravity, OpenCode를 채점하는 CLI입니다. 작성자 측정은 Codex 32/32, Claude Code 30/32로 우열을 말할 수 없는 수준(p=0.50)이었습니다. 커밋 메시지만 주면 6/15, 실패하는 테스트를 함께 주면 15/15였으니, 맡길 때 실패 테스트를 같이 주는 것부터 해 보세요. 설치는 npm install -g homefield (Node.js 24 이상).",
-      "titleEn": "Homefield: benchmark coding agents on your own git history",
-      "bodyEn": "A CLI that turns commits whose tests fail on the parent and pass on the commit into tasks, then scores Claude Code, Codex, Antigravity and OpenCode. The author measured Codex 32/32 and Claude Code 30/32, not a significant gap (p=0.50). With only the commit message agents solved 6/15; with a failing test too, 15/15 - so hand over the failing test. Install with npm install -g homefield (Node.js 24+).",
-      "sourceName": "GeekNews",
-      "sourceUrl": "https://news.hada.io/topic?id=39657",
-      "mediaType": "none",
-      "mediaUrl": "",
-      "createdAt": "2026-12-25T01:23:37Z",
-      "curatedAt": "2026-12-25T23:14:16Z"
     },
     {
       "id": "curated-20261225-yt-makerevan-malicious-skills-check-ko",
